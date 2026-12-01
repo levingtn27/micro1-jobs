@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T08:30:10Z",
-  "count": 347,
+  "updated_at": "2026-12-01T12:30:02Z",
+  "count": 346,
   "jobs": [
     {
       "job_id": "7d28a472-ad90-4ab3-aa2d-d881a35ffcbe",
@@ -1372,29 +1372,6 @@
       "pay_unit": "hour",
       "location_raw": "United States (Remote)",
       "referral_url": "https://jobs.micro1.ai/post/3caa66c3-ef7a-42d6-be2d-1b0b7dc778cf?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "9f1e63d5-0494-4124-9a1f-94be2378c42b",
-      "title": "Autodesk Fusion CAM Expert",
-      "domain_slug": "skilled-trades-construction",
-      "date_posted": "2026-11-23 20:48:29",
-      "skills": [
-        "Autodesk Fusion",
-        "Fusion360",
-        "CAM",
-        "Computer-Aided Manufacturing",
-        "CNC"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Fully Remote-Open Worldwide",
-      "referral_url": "https://jobs.micro1.ai/post/9f1e63d5-0494-4124-9a1f-94be2378c42b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "3ed0c9b9-2bb6-4fdc-8923-21f4a3dc9b7e",
