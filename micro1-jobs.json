@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T06:42:23Z",
-  "count": 342,
+  "updated_at": "2026-12-01T08:30:10Z",
+  "count": 347,
   "jobs": [
     {
       "job_id": "7d28a472-ad90-4ab3-aa2d-d881a35ffcbe",
@@ -6252,6 +6252,56 @@
       "referral_url": "https://jobs.micro1.ai/post/01569fb2-dd8c-47e7-b410-342f5f7c92d9?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "b07a34c5-1ab7-48f1-b819-de71092f4886",
+      "title": "Senior Forward Deployed Engineer, U.S. Government",
+      "domain_slug": "ai-machine-learning",
+      "date_posted": "2026-10-30 20:05:16",
+      "skills": [
+        "Agentic AI & LLM Systems Engineering",
+        "Python & Production Software Engineering",
+        "ML Infrastructure & Model Evaluation",
+        "Technical Leadership & Forward Deployment"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 60,
+      "monthly_min": "5000.00",
+      "monthly_max": "7000.00",
+      "yearly": {
+        "max": 500000,
+        "min": 300000
+      },
+      "pay_min": 300000.0,
+      "pay_max": 500000.0,
+      "pay_unit": "year",
+      "location_raw": "Greater Washington DC area (onsite requirement 3-4x per week)",
+      "referral_url": "https://jobs.micro1.ai/post/b07a34c5-1ab7-48f1-b819-de71092f4886?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "98a71aa7-8755-4092-aca1-e92e26774c24",
+      "title": "Forward Deployed Engineer, U.S. Government",
+      "domain_slug": "ai-machine-learning",
+      "date_posted": "2026-10-30 19:43:39",
+      "skills": [
+        "Agentic AI & LLM Development",
+        "Python Software Engineering",
+        "ML Infrastructure & Data Pipelines",
+        "Forward Deployment & Technical Problem-Solving"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 60,
+      "monthly_min": "5000.00",
+      "monthly_max": "7000.00",
+      "yearly": {
+        "max": 300000,
+        "min": 200000
+      },
+      "pay_min": 200000.0,
+      "pay_max": 300000.0,
+      "pay_unit": "year",
+      "location_raw": "Greater Washington DC area (onsite requirement 3-4x per week)",
+      "referral_url": "https://jobs.micro1.ai/post/98a71aa7-8755-4092-aca1-e92e26774c24?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "51b59eaf-48a6-427c-94d0-7a125b25425c",
       "title": "Tax Practitioner, Federal Individual Income Tax (CPA/EA/Tax Attorney)",
       "domain_slug": "other",
@@ -6398,6 +6448,56 @@
       "pay_unit": "hour",
       "location_raw": "Remote, global",
       "referral_url": "https://jobs.micro1.ai/post/00ad74df-491a-4327-a38c-5dc7d484ad77?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "0e5cfd61-fe27-4955-ad5c-952e6e5d8198",
+      "title": "Member of Technical Staff, Data Engineering",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-10-24 10:27:27",
+      "skills": [
+        "Data Platform Architecture & Engineering",
+        "ETL/ELT Pipelines & Data Orchestration",
+        "AI Agents & Agent-Ready Data Systems",
+        "Technical Leadership & Systems Architecture"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 450000,
+        "min": 280000
+      },
+      "pay_min": 280000.0,
+      "pay_max": 450000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/0e5cfd61-fe27-4955-ad5c-952e6e5d8198?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "c4d9c64f-c30e-44fe-a32b-8ee6569b47b8",
+      "title": "Member of Technical Staff, Infrastructure",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-10-24 10:16:20",
+      "skills": [
+        "Cloud Infrastructure & DevOps Engineering",
+        "SRE & Observability",
+        "AI Agents & Agent-Ready Data Systems",
+        "Technical Leadership & Systems Architecture"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 500000,
+        "min": 320000
+      },
+      "pay_min": 320000.0,
+      "pay_max": 500000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/c4d9c64f-c30e-44fe-a32b-8ee6569b47b8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "b41b55bc-97ef-473f-ad12-f7434a652fda",
@@ -8160,6 +8260,31 @@
       "pay_unit": "year",
       "location_raw": "Remote / Travel-required",
       "referral_url": "https://jobs.micro1.ai/post/44668e06-3191-4b5f-a41c-b19e05f46eb7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "d2321880-8435-45d5-98c6-c8340aae8c9f",
+      "title": "Domain Researcher, Finance",
+      "domain_slug": "finance",
+      "date_posted": "2026-09-11 20:50:33",
+      "skills": [
+        "Financial Research",
+        "Enterprise AI",
+        "Benchmarking",
+        "Agentic Finance Workflows"
+      ],
+      "hourly_min": 6,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 800000,
+        "min": 400000
+      },
+      "pay_min": 400000.0,
+      "pay_max": 800000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/d2321880-8435-45d5-98c6-c8340aae8c9f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "c37ac96c-2116-4c5e-92c7-180da9b502db",
