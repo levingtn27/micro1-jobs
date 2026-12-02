@@ -1,7 +1,76 @@
 {
-  "updated_at": "2026-12-02T00:30:33Z",
-  "count": 377,
+  "updated_at": "2026-12-02T04:30:07Z",
+  "count": 380,
   "jobs": [
+    {
+      "job_id": "daac54d5-b42f-4cc5-ae82-5a0da117e3e4",
+      "title": "5-Axis & Mill-Turn CAM Expert (Autodesk Fusion)",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-12-02 01:48:01",
+      "skills": [
+        "Autodesk Fusion",
+        "Fusion 360",
+        "CAM Programming",
+        "5-axis"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/daac54d5-b42f-4cc5-ae82-5a0da117e3e4?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "1d9074a2-6be1-4692-9563-d93b9ff4b8c0",
+      "title": "Parking Compliance and Citation Review Specialist",
+      "domain_slug": "other",
+      "date_posted": "2026-12-02 00:40:37",
+      "skills": [
+        "parking citation adjudication",
+        "curb marking and signage interpretation",
+        "meter and permit rules",
+        "micromobility compliance",
+        "vehicle scene photography"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 40.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/1d9074a2-6be1-4692-9563-d93b9ff4b8c0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "57cf5d76-733c-46c9-a6b9-0a6457ec775f",
+      "title": "Travel Agent",
+      "domain_slug": "retail-hospitality",
+      "date_posted": "2026-12-02 00:37:19",
+      "skills": [
+        "Communication",
+        "Customer Service",
+        "Travel Planning",
+        "Booking & Reservations",
+        "Sales",
+        "Product Recommendations"
+      ],
+      "hourly_min": 16,
+      "hourly_max": 44,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 16.0,
+      "pay_max": 44.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/57cf5d76-733c-46c9-a6b9-0a6457ec775f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "029dcd58-c46c-4e47-80cb-c5532910189f",
       "title": "Parcel Delivery Claims Specialist ",
