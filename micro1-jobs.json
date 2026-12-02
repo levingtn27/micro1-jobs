@@ -1,7 +1,76 @@
 {
-  "updated_at": "2026-12-01T20:30:14Z",
-  "count": 361,
+  "updated_at": "2026-12-02T00:30:33Z",
+  "count": 377,
   "jobs": [
+    {
+      "job_id": "029dcd58-c46c-4e47-80cb-c5532910189f",
+      "title": "Parcel Delivery Claims Specialist ",
+      "domain_slug": "other",
+      "date_posted": "2026-12-02 00:27:02",
+      "skills": [
+        "delivery scan and GPS analysis",
+        "written claim determinations",
+        "delivery drop staging",
+        "parcel claim adjudication",
+        "proof-of-delivery photo review"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 40.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/029dcd58-c46c-4e47-80cb-c5532910189f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "c7a39a1c-3daf-4d73-991d-e5da6f6fd9ec",
+      "title": "Grocery Store Associate",
+      "domain_slug": "retail-hospitality",
+      "date_posted": "2026-12-01 21:31:37",
+      "skills": [
+        "Communication",
+        "Customer Service",
+        "Product Recommendations",
+        "Grocery Products & Categories",
+        "- Retail Operations"
+      ],
+      "hourly_min": 16,
+      "hourly_max": 44,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 16.0,
+      "pay_max": 44.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/c7a39a1c-3daf-4d73-991d-e5da6f6fd9ec?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "906b9e01-1234-48ce-a089-1917b67fdaef",
+      "title": "Electronics Sales Associate",
+      "domain_slug": "retail-hospitality",
+      "date_posted": "2026-12-01 21:22:28",
+      "skills": [
+        "Communication",
+        "Customer Service",
+        "Product Recommendations",
+        "Consumer Electronics",
+        "Tech Troubleshooting"
+      ],
+      "hourly_min": 16,
+      "hourly_max": 44,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 16.0,
+      "pay_max": 44.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/906b9e01-1234-48ce-a089-1917b67fdaef?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "78470ecc-df82-45fc-9d4f-f0a3d5600f60",
       "title": "Combat Arms & Targeting SME",
@@ -6245,29 +6314,6 @@
       "referral_url": "https://jobs.micro1.ai/post/c1d5df60-1832-4527-9241-9fa9503030bf?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "9e458805-3508-4fba-b7c7-2429565ea971",
-      "title": "Data Analyst (AI Evaluation)",
-      "domain_slug": "data-analysis",
-      "date_posted": "2026-11-02 21:57:31",
-      "skills": [
-        "Data Analysis",
-        "Data Review",
-        "Attention to detail",
-        "Handling ambiguity",
-        "Error spotting"
-      ],
-      "hourly_min": 30,
-      "hourly_max": 60,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 30.0,
-      "pay_max": 60.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based.",
-      "referral_url": "https://jobs.micro1.ai/post/9e458805-3508-4fba-b7c7-2429565ea971?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "f8a26c82-1526-4939-aaa2-bc94a321c16f",
       "title": "Software Engineering Headhunter",
       "domain_slug": "finance",
@@ -6294,34 +6340,6 @@
       "pay_unit": null,
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/f8a26c82-1526-4939-aaa2-bc94a321c16f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "5d87f34f-80f5-40c9-bceb-031d2c881d82",
-      "title": "Photographer ",
-      "domain_slug": "arts-design",
-      "date_posted": "2026-11-02 21:04:35",
-      "skills": [
-        "photography",
-        "digital imaging",
-        "photo editing",
-        "image quality assessment",
-        "attention to detail",
-        "written communication",
-        "image annotation",
-        "quality assurance",
-        "collaboration",
-        "creative insight"
-      ],
-      "hourly_min": 21,
-      "hourly_max": 65,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 21.0,
-      "pay_max": 65.0,
-      "pay_unit": "hour",
-      "location_raw": "United States (Remote)",
-      "referral_url": "https://jobs.micro1.ai/post/5d87f34f-80f5-40c9-bceb-031d2c881d82?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "497a483d-c737-4f77-b2a1-776391a0f8cb",
@@ -6434,63 +6452,6 @@
       "pay_unit": null,
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/894b570e-8408-4e50-a8ee-af302ee09f8c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "006906b8-8418-4c24-ba6c-bf5bb2f751c4",
-      "title": "Finance Research Expert",
-      "domain_slug": "finance",
-      "date_posted": "2026-11-02 16:19:38",
-      "skills": [
-        "Equity Research",
-        "FP&A",
-        "Corporate Finance",
-        "Accounting or Audit",
-        "Investor Relations",
-        "Credit Analysis"
-      ],
-      "hourly_min": 30,
-      "hourly_max": 85,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 30.0,
-      "pay_max": 85.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/006906b8-8418-4c24-ba6c-bf5bb2f751c4?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "fc778864-9bfa-4750-95da-4859df2e8caf",
-      "title": " Godot Game Developer",
-      "domain_slug": "other",
-      "date_posted": "2026-11-02 12:50:37",
-      "skills": [
-        "godot engine",
-        "gdscript",
-        "c#",
-        "gameplay systems design",
-        "scene management",
-        "asset integration",
-        "visual scripting",
-        "game debugging",
-        "code review",
-        "performance optimization",
-        "playtesting",
-        "documentation",
-        "written communication",
-        "problem-solving",
-        "mentorship"
-      ],
-      "hourly_min": 20,
-      "hourly_max": 60,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 20.0,
-      "pay_max": 60.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/fc778864-9bfa-4750-95da-4859df2e8caf?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "01569fb2-dd8c-47e7-b410-342f5f7c92d9",
@@ -6758,6 +6719,73 @@
       "referral_url": "https://jobs.micro1.ai/post/8d2f7ffc-121b-46a2-aef6-fcd1b53f96ff?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "08cc8487-57fd-40a2-bf0b-5447a71f876e",
+      "title": "Senior Flight Operations Expert",
+      "domain_slug": "other",
+      "date_posted": "2026-10-28 20:28:02",
+      "skills": [
+        "Instrument approach plate and procedure briefing",
+        "Flight planning and operational documentation review",
+        "Regulatory operations compliance (Part 121 - 135 - ICAO)"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global-Remote",
+      "referral_url": "https://jobs.micro1.ai/post/08cc8487-57fd-40a2-bf0b-5447a71f876e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "de78ac45-2d2c-44f2-ae53-a0f6cd617a17",
+      "title": "Senior Technical Documentation, Parts and Annotation Specialist",
+      "domain_slug": "other",
+      "date_posted": "2026-10-28 20:22:56",
+      "skills": [
+        "Assembly manual authoring from engineering drawings and BOMs",
+        "Industrial parts identification and fitment quoting from photos and catalogs",
+        "Production pattern and marker interpretation",
+        "Image annotation QA"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/de78ac45-2d2c-44f2-ae53-a0f6cd617a17?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "f893f8d3-c965-4e92-860d-f534d8b54884",
+      "title": "Senior Industrial Trades and Maintenance Expert",
+      "domain_slug": "other",
+      "date_posted": "2026-10-28 20:18:19",
+      "skills": [
+        "Millwright and mechanical installation drawing interpretation",
+        "Field diagram and inspection sketch interpretation",
+        "Pest control and site layouts",
+        "Specialty trade plan reading",
+        "Stage lighting plots",
+        "Textile production"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global-Remote",
+      "referral_url": "https://jobs.micro1.ai/post/f893f8d3-c965-4e92-860d-f534d8b54884?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "07eb95d9-2a5a-421e-ac18-c7df55561163",
       "title": "Military Operations & IHL Expert",
       "domain_slug": "other",
@@ -6778,6 +6806,137 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/07eb95d9-2a5a-421e-ac18-c7df55561163?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "833e0bd5-9b5a-44af-a173-bd62210a68f5",
+      "title": "Senior Advanced NDT and Imaging Specialist",
+      "domain_slug": "other",
+      "date_posted": "2026-10-28 20:11:03",
+      "skills": [
+        "Industrial CT interpretation",
+        "X-ray image interpretation",
+        "Ultrasonic data analysis",
+        "Specialty imaging interpretation",
+        "Shearography",
+        "Fiber optic inspection"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global-Remote",
+      "referral_url": "https://jobs.micro1.ai/post/833e0bd5-9b5a-44af-a173-bd62210a68f5?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "592578fa-213a-4f31-a03b-dfc077c63245",
+      "title": "Senior Cargo Condition and Securing Surveyor",
+      "domain_slug": "other",
+      "date_posted": "2026-10-28 20:02:50",
+      "skills": [
+        "Refrigerated and temperature-controlled cargo condition assessment",
+        "Finished-vehicle and food transport damage and compliance review",
+        "Container surveying",
+        "Cargo securing surveying"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global-Remote",
+      "referral_url": "https://jobs.micro1.ai/post/592578fa-213a-4f31-a03b-dfc077c63245?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "c6de85cd-3286-41cf-a9f9-99cfb123d706",
+      "title": "Senior Specialty Inspection Expert, Crop, Auction and Rental",
+      "domain_slug": "other",
+      "date_posted": "2026-10-28 19:42:57",
+      "skills": [
+        "Crop condition and loss assessment from field and aerial imagery",
+        "Auction and pre-sale vehicle",
+        "equipment condition grading",
+        "Return damage inspection"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global-Remote",
+      "referral_url": "https://jobs.micro1.ai/post/c6de85cd-3286-41cf-a9f9-99cfb123d706?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "99276d85-ae7f-4778-8833-0cf33210b973",
+      "title": "Senior Claims Investigation and Evidence Review Expert",
+      "domain_slug": "other",
+      "date_posted": "2026-10-28 19:39:50",
+      "skills": [
+        "Special investigations and staged-loss",
+        "fraud detection from claim evidence"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global-Remote",
+      "referral_url": "https://jobs.micro1.ai/post/99276d85-ae7f-4778-8833-0cf33210b973?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "bbc4f744-7e2e-4b1c-9e23-a241bcdfb86d",
+      "title": "Senior Property Damage and Restoration Expert",
+      "domain_slug": "other",
+      "date_posted": "2026-10-28 19:32:20",
+      "skills": [
+        "Homeowners desk adjusting",
+        "coverage application",
+        "Restoration estimating in Xactimate",
+        "Property damage scoping"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global-Remote",
+      "referral_url": "https://jobs.micro1.ai/post/bbc4f744-7e2e-4b1c-9e23-a241bcdfb86d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "cc9ebbec-5710-47cb-a503-d3ee95cc691a",
+      "title": "Senior Vehicle Damage and Condition Expert",
+      "domain_slug": "other",
+      "date_posted": "2026-10-28 18:16:53",
+      "skills": [
+        "Auto damage estimating",
+        "Vehicle condition and damage inspection",
+        "Accident quality auditing"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global-Remote",
+      "referral_url": "https://jobs.micro1.ai/post/cc9ebbec-5710-47cb-a503-d3ee95cc691a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "8e9b3e88-5bdc-4bbd-92bb-09a5a36b4e40",
@@ -7135,28 +7294,6 @@
       "referral_url": "https://jobs.micro1.ai/post/36174963-012b-4a8d-b955-12d48aac7b6f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "e9f8e23d-b13f-46d1-9e7c-01f56a2c0450",
-      "title": "Intelligence Analyst ",
-      "domain_slug": "other",
-      "date_posted": "2026-10-23 18:47:52",
-      "skills": [
-        "Analytic rigor",
-        "Source handling",
-        "Over-refusal detection",
-        "All-Source Intelligence Analysis"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/e9f8e23d-b13f-46d1-9e7c-01f56a2c0450?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "1031bd16-b859-454b-a97c-a3b8ce1c606c",
       "title": "Lawyer",
       "domain_slug": "law",
@@ -7185,6 +7322,27 @@
       "referral_url": "https://jobs.micro1.ai/post/1031bd16-b859-454b-a97c-a3b8ce1c606c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "dc341efb-fab5-4d87-8916-e0f6fdb283fa",
+      "title": "Senior Marine Cargo and Draft Surveyor",
+      "domain_slug": "other",
+      "date_posted": "2026-10-22 20:34:35",
+      "skills": [
+        "Container & Cargo Condition Survey",
+        "Draft Survey & Cargo Quantity Determination",
+        "Marine Survey Reporting & Standards"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/dc341efb-fab5-4d87-8916-e0f6fdb283fa?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "fb90c558-6459-4695-aea3-9a5959526f67",
       "title": "Senior Cargo and Parcel Claims Examiner",
       "domain_slug": "other",
@@ -7207,6 +7365,28 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/fb90c558-6459-4695-aea3-9a5959526f67?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "fd986cf9-2c5e-4945-ba63-da6b5b9e06d4",
+      "title": "Senior Insurance Claims Expert (Liability, Property, Contents)",
+      "domain_slug": "other",
+      "date_posted": "2026-10-22 20:26:39",
+      "skills": [
+        "Auto Liability",
+        "Comparative Fault Determination",
+        "Property & Catastrophe Damage Assessment",
+        "Contents Identification"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/fd986cf9-2c5e-4945-ba63-da6b5b9e06d4?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "0e78e401-56d5-423c-8b26-bcf85bab25ff",
@@ -8236,6 +8416,31 @@
       "referral_url": "https://jobs.micro1.ai/post/b7222393-60d2-4a14-b038-52eb7493c50b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "cf33e75a-c1e5-4255-a96c-81f2b7a52947",
+      "title": "Head of Communications",
+      "domain_slug": "sales-marketing",
+      "date_posted": "2026-10-04 09:16:01",
+      "skills": [
+        "PR",
+        "Vendor Management",
+        "Partnerships",
+        "Communications Strategy"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 400000,
+        "min": 250000
+      },
+      "pay_min": 250000.0,
+      "pay_max": 400000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/cf33e75a-c1e5-4255-a96c-81f2b7a52947?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "09891468-1722-465f-b47e-f420c9f1e154",
       "title": "Research Marketing Lead",
       "domain_slug": "sales-marketing",
@@ -8339,6 +8544,123 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/36e1b1f6-b8bf-4273-a09a-94116a1f4b39?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "6d278a40-0028-4b33-b2f0-5db4348e9297",
+      "title": "QA & Source Inspection",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-09-29 12:13:24",
+      "skills": [
+        "First Article Inspection (AS9102)",
+        "Cosmetic Defect Acceptance",
+        "Web/Line Inspection Disposition",
+        "Hull & Marine Survey",
+        "Government Source Inspection (DCMA & FAR Part 46)"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 40.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/6d278a40-0028-4b33-b2f0-5db4348e9297?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "0407022a-eead-4195-95b1-fa8c7682b5d8",
+      "title": "Senior Machinist / Construction & Field Ops Lead",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-09-29 12:11:45",
+      "skills": [
+        "Machining Drawing & GD&T Reading",
+        "CNC Setup & Programming",
+        "Construction Plan Sheet Reading",
+        "Drilling & Mine Plan Interpretation",
+        "Fire & Building Plan Review"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 40.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/0407022a-eead-4195-95b1-fa8c7682b5d8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "520ccd84-b67d-45cd-b1e4-3fcadf357f73",
+      "title": "Senior Aviation Maintenance Inspector",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-09-29 12:10:04",
+      "skills": [
+        "FAA A&P Maintenance & Inspection",
+        "Borescope Engine Inspection",
+        "Aircraft Maintenance Manual & IPC Reading",
+        "Composite Structure Inspection",
+        "Approach Plate & Flight Ops Briefing"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 40.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/520ccd84-b67d-45cd-b1e4-3fcadf357f73?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "acdf36e4-73a7-48a6-86e6-68a8d26d8cfe",
+      "title": "Senior Metallurgist / Welding Inspector",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-09-29 12:08:35",
+      "skills": [
+        "Metallographic Microstructure Evaluation",
+        "Heat Treatment Acceptance (AMS 2750",
+        "ASTM E112)",
+        "Weld Macro Etch & CWI Acceptance",
+        "Coating Inspection (NACE/AMPP",
+        "SSPC)",
+        "Additive Manufacturing (LPBF) Defect Disposition"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 40.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/acdf36e4-73a7-48a6-86e6-68a8d26d8cfe?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "397c7dd8-62cd-4068-a572-7addcd8a5fb2",
+      "title": "Senior Electronics Quality Engineer",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-09-29 12:07:02",
+      "skills": [
+        "IPC 610 & IPC 620 Inspection",
+        "PCB CAM & Gerber Review",
+        "SMT/AOI Defect Analysis",
+        "Counterfeit Parts Detection (AS6081)",
+        "Semiconductor Package Inspection (C SAM and X ray)"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/397c7dd8-62cd-4068-a572-7addcd8a5fb2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "482ee7a8-ec42-4dd7-9b90-1f3186fcb0ef",
@@ -8625,6 +8947,32 @@
       "pay_unit": "hour",
       "location_raw": "Remote (US Based)",
       "referral_url": "https://jobs.micro1.ai/post/d01b226a-f47e-4c65-b4ef-4245b4d4ea37?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "4010d2c5-4a3d-41fe-9e33-28bc218626e5",
+      "title": "Sr. Full-Stack Software Engineer",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-09-16 03:29:54",
+      "skills": [
+        "Python",
+        "React",
+        "JavaScript",
+        "JAVA",
+        "Node.js",
+        "Rust",
+        "GoLang",
+        "Typescript"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 100,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 100.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/4010d2c5-4a3d-41fe-9e33-28bc218626e5?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "b1316606-46fb-4c3d-a4f9-5a2368e88d70",
