@@ -1,7 +1,90 @@
 {
-  "updated_at": "2026-12-03T16:30:14Z",
-  "count": 407,
+  "updated_at": "2026-12-03T20:30:09Z",
+  "count": 408,
   "jobs": [
+    {
+      "job_id": "3d7c88d3-4730-42a8-9f40-a1bdf3803318",
+      "title": " Elevator and Escalator Adjuster",
+      "domain_slug": "other",
+      "date_posted": "2026-12-03 20:19:24",
+      "skills": [
+        "elevator controller schematics and relay logic",
+        "hoistway door and safety circuits",
+        "hydraulic elevator circuits",
+        "fault diagnosis from logs and photos",
+        "service reports"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 40.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/3d7c88d3-4730-42a8-9f40-a1bdf3803318?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "90d85253-97f4-4a31-bb5c-11352ae7fe38",
+      "title": "GRC Engineer",
+      "domain_slug": "cybersecurity",
+      "date_posted": "2026-12-03 17:40:42",
+      "skills": [
+        "grc platforms (drata",
+        "compliance automation",
+        "network security",
+        "security awareness training",
+        "regulatory compliance",
+        "security framework implementation"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 300000,
+        "min": 250000
+      },
+      "pay_min": 250000.0,
+      "pay_max": 300000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote (US)",
+      "referral_url": "https://jobs.micro1.ai/post/90d85253-97f4-4a31-bb5c-11352ae7fe38?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "915f8f0e-567a-49c0-aa3a-f2f37f325644",
+      "title": "Senior Book Editor",
+      "domain_slug": "other",
+      "date_posted": "2026-12-03 16:54:25",
+      "skills": [
+        "manuscript editing",
+        "line editing",
+        "copyediting",
+        "editorial feedback",
+        "narrative structure analysis",
+        "english grammar",
+        "literary style",
+        "content restructuring",
+        "editorial guidelines development",
+        "remote collaboration",
+        "written communication",
+        "verbal communication",
+        "quality control",
+        "stakeholder communication",
+        "market alignment analysis"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/915f8f0e-567a-49c0-aa3a-f2f37f325644?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "d3577355-f4c1-4efa-853e-a87063455423",
       "title": "Computational Neuroscientist (AI Training)",
@@ -118,7 +201,7 @@
     },
     {
       "job_id": "823d82cc-fdf0-4c6d-9c21-d14241c38f2e",
-      "title": "Materials Science Expert (Coding)",
+      "title": "Materials Science Expert",
       "domain_slug": "other",
       "date_posted": "2026-12-03 14:28:08",
       "skills": [
@@ -1256,6 +1339,34 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/9d176b25-4fdc-452e-8a49-febf8383c01a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "bba4fe71-5914-4d83-9d18-b2eb19bcffd6",
+      "title": "Civilian Intelligence Agency Expert – U.S. & Allied Government",
+      "domain_slug": "other",
+      "date_posted": "2026-12-02 05:20:12",
+      "skills": [
+        "intelligence analysis",
+        "program management",
+        "organizational decision-making",
+        "cybersecurity",
+        "strategic planning",
+        "scenario evaluation",
+        "written communication",
+        "feedback delivery",
+        "national security expertise",
+        "interagency coordination"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/bba4fe71-5914-4d83-9d18-b2eb19bcffd6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "60fbba4d-0df7-4327-8d9f-4c0ce993c153",
@@ -5732,28 +5843,6 @@
       "referral_url": "https://jobs.micro1.ai/post/172b81f5-b398-4f2a-8949-15b2dae8bd5c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "39b344d9-4774-4c9e-8220-620084da3df5",
-      "title": "AI Video Editor (Premiere Pro & After Effects)",
-      "domain_slug": "generalist",
-      "date_posted": "2026-11-09 23:36:57",
-      "skills": [
-        "Adobe Premiere Pro",
-        "Adobe After Effects",
-        "Professional Video Editing",
-        "Motion Graphics"
-      ],
-      "hourly_min": 20,
-      "hourly_max": 40,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 20.0,
-      "pay_max": 40.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/39b344d9-4774-4c9e-8220-620084da3df5?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "4e0beed7-fd35-4d80-8392-0d3531784fc2",
       "title": "Emerging Technology Threat / Strategic Competition Advisor",
       "domain_slug": "other",
@@ -9223,29 +9312,6 @@
       "referral_url": "https://jobs.micro1.ai/post/7c09cefc-fd08-4ee4-b792-48e3a4753e9c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "b7222393-60d2-4a14-b038-52eb7493c50b",
-      "title": "Litigation Attorney",
-      "domain_slug": "law",
-      "date_posted": "2026-10-05 18:03:12",
-      "skills": [
-        "Litigation Strategy",
-        "Legal Writing",
-        "Issue Spotting",
-        "Legal Research",
-        "Civil Procedure"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/b7222393-60d2-4a14-b038-52eb7493c50b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "cf33e75a-c1e5-4255-a96c-81f2b7a52947",
       "title": "Head of Communications",
       "domain_slug": "sales-marketing",
@@ -9992,29 +10058,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, New York, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming.",
       "referral_url": "https://jobs.micro1.ai/post/8944ed79-063d-43e2-a244-bd3185fbfb43?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "b97e5024-93da-4f54-bf63-4b42230d729a",
-      "title": "General Counsel",
-      "domain_slug": "law",
-      "date_posted": "2026-08-19 17:39:04",
-      "skills": [
-        "Contract Redlining",
-        "Contract Drafting",
-        "Contract Review",
-        "Technology Transactions",
-        "In-house Experience"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 105,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 105.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/b97e5024-93da-4f54-bf63-4b42230d729a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "a1ecbac3-a024-4732-bce7-7ac2e447571d",
