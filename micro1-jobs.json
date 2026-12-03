@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T04:30:07Z",
-  "count": 398,
+  "updated_at": "2026-12-03T08:30:07Z",
+  "count": 401,
   "jobs": [
     {
       "job_id": "ff24bfd0-7ba8-431a-851a-3b7ae37c54dc",
@@ -7511,6 +7511,82 @@
       "pay_unit": "hour",
       "location_raw": "Global-Remote",
       "referral_url": "https://jobs.micro1.ai/post/cc9ebbec-5710-47cb-a503-d3ee95cc691a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "ab040b63-3e78-47d4-87b5-319193171cc2",
+      "title": "Member of Technical Staff, Model Training (infra & platform)",
+      "domain_slug": "sciences-research",
+      "date_posted": "2026-10-27 21:36:34",
+      "skills": [
+        "Distributed ML Training Infrastructure",
+        "GPU Performance & Inference Optimization",
+        "Distributed Systems & Platform Architecture",
+        "Technical Leadership & System Ownership"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 1800000,
+        "min": 600000
+      },
+      "pay_min": 600000.0,
+      "pay_max": 1800000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/ab040b63-3e78-47d4-87b5-319193171cc2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "cfaf2d70-673a-4edb-aeba-558fcf33eb9a",
+      "title": "Member of Technical Staff, Model Training (applied research)",
+      "domain_slug": "sciences-research",
+      "date_posted": "2026-10-27 21:33:18",
+      "skills": [
+        "Model Training & Adaptation",
+        "Multimodal AI",
+        "Robotics & Agent Learning",
+        "Applied ML Evaluation",
+        "Inference Optimization & Model Deployment"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 1800000,
+        "min": 600000
+      },
+      "pay_min": 600000.0,
+      "pay_max": 1800000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/cfaf2d70-673a-4edb-aeba-558fcf33eb9a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "0a40f373-eb85-4269-a115-07d75e7e59a2",
+      "title": "Member of Technical Staff, Model Training (post-training research)",
+      "domain_slug": "sciences-research",
+      "date_posted": "2026-10-27 21:28:43",
+      "skills": [
+        "Reinforcement Learning & Optimization",
+        "Post-Training Algorithms",
+        "Training Data Strategy & Curriculum Learning",
+        "ML Research & Experimental Design"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 1800000,
+        "min": 600000
+      },
+      "pay_min": 600000.0,
+      "pay_max": 1800000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/0a40f373-eb85-4269-a115-07d75e7e59a2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "8e9b3e88-5bdc-4bbd-92bb-09a5a36b4e40",
