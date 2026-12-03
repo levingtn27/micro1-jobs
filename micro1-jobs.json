@@ -1,7 +1,165 @@
 {
-  "updated_at": "2026-12-03T12:30:02Z",
-  "count": 401,
+  "updated_at": "2026-12-03T16:30:14Z",
+  "count": 407,
   "jobs": [
+    {
+      "job_id": "d3577355-f4c1-4efa-853e-a87063455423",
+      "title": "Computational Neuroscientist (AI Training)",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-03 15:59:17",
+      "skills": [
+        "PhD",
+        "Neuroscience",
+        "Neural coding",
+        "spiking neural networks",
+        "postdoctoral researcher",
+        "Python",
+        "MATLAB",
+        "PyTorch"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/d3577355-f4c1-4efa-853e-a87063455423?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "eaee6e74-1609-46df-ad41-8ac0bf5f7bd7",
+      "title": "Workflows and Integrations (SWE)",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-12-03 15:38:08",
+      "skills": [
+        "claims",
+        "billing",
+        "invoicing",
+        "payment reconciliation",
+        "logistics",
+        "shipping",
+        "WMS",
+        "TMS",
+        "Backend",
+        "Python",
+        "Rust",
+        "Typescript",
+        "AI training"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote, anywhere in the world",
+      "referral_url": "https://jobs.micro1.ai/post/eaee6e74-1609-46df-ad41-8ac0bf5f7bd7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "bd135bc3-c23e-4498-93f7-ea6d620a6fd8",
+      "title": "Large Codebases and Frameworks (SWE)",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-12-03 15:29:59",
+      "skills": [
+        "Large Codebase",
+        "Frameworks",
+        "Codebases",
+        "Python",
+        "Open Source maintainer",
+        "systems engineer",
+        "LLMs",
+        "compiler engineer",
+        "infrastructure engineer",
+        "developer tools engineer",
+        "open source",
+        "CI/CD",
+        "debugging",
+        "performance profiling"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote, anywhere in the world",
+      "referral_url": "https://jobs.micro1.ai/post/bd135bc3-c23e-4498-93f7-ea6d620a6fd8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "6d21038d-2c8a-4ad9-afd8-080ab4c72f36",
+      "title": " Security Engineer – AI & Autonomous Security Operations",
+      "domain_slug": "cybersecurity",
+      "date_posted": "2026-12-03 14:51:43",
+      "skills": [
+        "typescript",
+        "threat intelligence analysis",
+        "security automation",
+        "offensive/defensive security"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 350000,
+        "min": 250000
+      },
+      "pay_min": 250000.0,
+      "pay_max": 350000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/6d21038d-2c8a-4ad9-afd8-080ab4c72f36?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "823d82cc-fdf0-4c6d-9c21-d14241c38f2e",
+      "title": "Materials Science Expert (Coding)",
+      "domain_slug": "other",
+      "date_posted": "2026-12-03 14:28:08",
+      "skills": [
+        "Python",
+        "Materials Science"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/823d82cc-fdf0-4c6d-9c21-d14241c38f2e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "d159c27a-f44c-47eb-b915-86d23e3dd028",
+      "title": "Life Sciences Research Expert (Python)",
+      "domain_slug": "sciences-research",
+      "date_posted": "2026-12-03 14:27:23",
+      "skills": [
+        "Python",
+        "Biology",
+        "Medicine",
+        "Materials",
+        "Neuroscience",
+        "Astronomy"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/d159c27a-f44c-47eb-b915-86d23e3dd028?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "ff24bfd0-7ba8-431a-851a-3b7ae37c54dc",
       "title": "Inpatient Medical Coder",
@@ -5358,32 +5516,6 @@
       "referral_url": "https://jobs.micro1.ai/post/b73fa23f-4011-464f-89a2-8e8d8e72d8b9?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "03ef0cc7-8c09-466f-9b37-b4d8b3c97de5",
-      "title": "Sr. Full-Stack Software Engineer",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-11-11 03:22:13",
-      "skills": [
-        "Python",
-        "React",
-        "JavaScript",
-        "JAVA",
-        "Node.js",
-        "Rust",
-        "GoLang",
-        "Typescript"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 100,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 100.0,
-      "pay_unit": "hour",
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/03ef0cc7-8c09-466f-9b37-b4d8b3c97de5?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "f773a48d-1b5f-4bb6-8b56-a6d72f3fb9c5",
       "title": "Software Engineer -  Open Source Contributions",
       "domain_slug": "software-engineering",
@@ -5803,6 +5935,26 @@
       "referral_url": "https://jobs.micro1.ai/post/0e0727e3-482b-4c4a-a26e-ef8ade369688?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "5f4dd97e-3976-4203-b1c7-9415a9305a98",
+      "title": "AI Trainer (SWE)",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-11-09 15:50:52",
+      "skills": [
+        "Software Engineering",
+        "AI training"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/5f4dd97e-3976-4203-b1c7-9415a9305a98?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "1f738cfe-c245-4f5c-991e-eb3bedc55705",
       "title": "AI Trainer (ML Engineering)",
       "domain_slug": "ai-machine-learning",
@@ -6115,6 +6267,34 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/2739201f-5d2b-4cec-ac30-62f232196b6f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "4576465c-1e27-4f52-b18b-be3c85a9fc10",
+      "title": "Senior Software Engineer",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-11-08 17:32:15",
+      "skills": [
+        "Python3",
+        "JAVA",
+        "Rust",
+        "Algorithms",
+        "Basics C++",
+        "Typescript",
+        "bug fixing",
+        "feature implementation",
+        "codebase refactoring",
+        "performance optimization"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote (Globally)",
+      "referral_url": "https://jobs.micro1.ai/post/4576465c-1e27-4f52-b18b-be3c85a9fc10?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "c0b41da0-767e-4640-8afa-f6a98ee6dc7c",
@@ -9457,30 +9637,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/81bef975-1ec5-404c-a1a6-7efe49dec2a3?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "15fe5ebb-b057-4a33-b0c3-14510fe1065e",
-      "title": "General Counsel",
-      "domain_slug": "law",
-      "date_posted": "2026-09-22 14:03:11",
-      "skills": [
-        "Contract Negotiation",
-        "Contract Redlining",
-        "Contract Drafting",
-        "NDAs",
-        "MSAs",
-        "ISDAs"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 110,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 110.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/15fe5ebb-b057-4a33-b0c3-14510fe1065e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "4510e771-d8d4-4c2f-8326-4f6de96d2ce8",
