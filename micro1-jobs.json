@@ -1,7 +1,63 @@
 {
-  "updated_at": "2026-12-03T00:30:11Z",
-  "count": 395,
+  "updated_at": "2026-12-03T04:30:07Z",
+  "count": 398,
   "jobs": [
+    {
+      "job_id": "ff24bfd0-7ba8-431a-851a-3b7ae37c54dc",
+      "title": "Inpatient Medical Coder",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-03 03:15:08",
+      "skills": [
+        "icd-10-cm coding",
+        "icd-10-pcs coding",
+        "drg assignment",
+        "ehr systems",
+        "medical documentation review",
+        "ahima or aapc certification (ccs or cic)",
+        "quality assurance in medical coding",
+        "medical record auditing",
+        "written and verbal communication",
+        "attention to detail"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 70,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 70.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/ff24bfd0-7ba8-431a-851a-3b7ae37c54dc?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "e058ab4f-219c-4f5e-8d32-fd439f7e34c4",
+      "title": "Military Operations Advisor - South Korea",
+      "domain_slug": "other",
+      "date_posted": "2026-12-03 01:51:33",
+      "skills": [
+        "Military Operations Expertise",
+        "Operational Planning",
+        "Military Doctrine Development",
+        "Training Evaluation",
+        "Analytical Reasoning",
+        "Written Communication (English)",
+        "Scenario Development",
+        "Evaluation Rubric Development",
+        "After-Action Review",
+        "Attention to Detail"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote - South Korea Based",
+      "referral_url": "https://jobs.micro1.ai/post/e058ab4f-219c-4f5e-8d32-fd439f7e34c4?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "8fcb7a1b-6c06-4a7f-98e1-e89199ab0f3a",
       "title": "Clinical / Health Domain Expert",
@@ -2493,6 +2549,30 @@
       "referral_url": "https://jobs.micro1.ai/post/53b35cc0-377e-4c11-b23f-289b0cf02a72?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "da78bff7-a5ae-44ba-b8d0-b7422b07ba5d",
+      "title": "Greenhouse ATS Specialist",
+      "domain_slug": "business-operations",
+      "date_posted": "2026-11-25 05:48:13",
+      "skills": [
+        "Greenhouse",
+        "Applicant Tracking Systems",
+        "Recruitment",
+        "Talent Acquisition",
+        "Candidate Management",
+        "Interview Scheduling"
+      ],
+      "hourly_min": 90,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 90.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/da78bff7-a5ae-44ba-b8d0-b7422b07ba5d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "1a0d6a4e-8993-49cf-aaed-447a1374cdcb",
       "title": "Federal Budget Analyst",
       "domain_slug": "other",
@@ -3735,7 +3815,7 @@
     },
     {
       "job_id": "24119d95-0db7-463e-9137-ee958c847c6e",
-      "title": "Professional Photographer – Sony A1 II (Remote, Project-Based)",
+      "title": "Professional Photographer – Sony A1 II or a7R VI (Remote, Project-Based)",
       "domain_slug": "arts-design",
       "date_posted": "2026-11-17 22:24:15",
       "skills": [
