@@ -1,7 +1,54 @@
 {
-  "updated_at": "2026-12-04T12:30:08Z",
+  "updated_at": "2026-12-04T16:30:07Z",
   "count": 397,
   "jobs": [
+    {
+      "job_id": "ef8f456c-dbba-4194-8568-20f4347ad7c3",
+      "title": "Lawyer",
+      "domain_slug": "law",
+      "date_posted": "2026-12-04 14:31:11",
+      "skills": [
+        "Contract Drafting",
+        "Contract Redlining",
+        "Contract Negotiation",
+        "NDA's",
+        "MSA's",
+        "DPA's"
+      ],
+      "hourly_min": 90,
+      "hourly_max": 130,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 90.0,
+      "pay_max": 130.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/ef8f456c-dbba-4194-8568-20f4347ad7c3?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "7a9a3982-00c0-4dbf-9d7d-14fb9d83b103",
+      "title": "Derivatives Counsel",
+      "domain_slug": "law",
+      "date_posted": "2026-12-04 13:59:35",
+      "skills": [
+        "ISDA's",
+        "Derivatives",
+        "Contract Negotiation",
+        "Contract Redlining",
+        "Contract Drafting"
+      ],
+      "hourly_min": 90,
+      "hourly_max": 130,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 90.0,
+      "pay_max": 130.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/7a9a3982-00c0-4dbf-9d7d-14fb9d83b103?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "1122cd88-bdf7-4289-951d-c5ce2fd67e0f",
       "title": "Technical Recruiter / Talent Acquisition Specialist",
@@ -2009,7 +2056,7 @@
     },
     {
       "job_id": "cdedef83-de80-4201-a659-7a88496f1212",
-      "title": "Funds Attorney",
+      "title": "Investment Funds Attorney",
       "domain_slug": "law",
       "date_posted": "2026-12-01 01:28:07",
       "skills": [
@@ -3255,6 +3302,28 @@
       "pay_unit": "hour",
       "location_raw": "Remote, US-based only",
       "referral_url": "https://jobs.micro1.ai/post/b7894c37-b541-4141-839f-7b61e2265243?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "caa9bbfd-abff-468c-b3ad-f8fdcb1ad288",
+      "title": "Recruiter",
+      "domain_slug": "other",
+      "date_posted": "2026-11-24 10:04:17",
+      "skills": [
+        "Sourcing",
+        "Recruitment pipeline",
+        "Remote work self-management",
+        "Stakeholder communication"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 55,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 40.0,
+      "pay_max": 55.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote (US Only)",
+      "referral_url": "https://jobs.micro1.ai/post/caa9bbfd-abff-468c-b3ad-f8fdcb1ad288?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "fa161b1d-6445-4a93-8f54-4b0cdd2771ca",
@@ -9375,77 +9444,6 @@
       "pay_unit": "year",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/d83eb4ea-612b-4232-a83d-896364625827?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "0936cd2a-a0a9-4105-802a-a4ec81cbf466",
-      "title": "In-House Counsel",
-      "domain_slug": "law",
-      "date_posted": "2026-09-22 14:55:42",
-      "skills": [
-        "Contract Redlining",
-        "Contract Drafting",
-        "Contract Negotiation",
-        "ISDA's",
-        "MSA's",
-        "NDA's"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 130,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 130.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/0936cd2a-a0a9-4105-802a-a4ec81cbf466?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "81bef975-1ec5-404c-a1a6-7efe49dec2a3",
-      "title": "Investment Funds Attorney",
-      "domain_slug": "law",
-      "date_posted": "2026-09-22 14:13:15",
-      "skills": [
-        "Contract Redlining",
-        "Contract Negotiation",
-        "Fund Formation",
-        "Fund Management",
-        "LPA's",
-        "ISDA's",
-        "M&A"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/81bef975-1ec5-404c-a1a6-7efe49dec2a3?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "4510e771-d8d4-4c2f-8326-4f6de96d2ce8",
-      "title": "Recruiter",
-      "domain_slug": "other",
-      "date_posted": "2026-09-19 18:56:11",
-      "skills": [
-        "Sourcing",
-        "Recruitment pipeline",
-        "Remote work self-management",
-        "Stakeholder communication"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 50,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 50.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote (US Only)",
-      "referral_url": "https://jobs.micro1.ai/post/4510e771-d8d4-4c2f-8326-4f6de96d2ce8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "6edb7bba-063e-423e-bc2d-40758b70092f",
