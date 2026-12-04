@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-04T04:30:03Z",
-  "count": 393,
+  "updated_at": "2026-12-04T08:30:04Z",
+  "count": 394,
   "jobs": [
+    {
+      "job_id": "9aefedea-c430-4791-a229-0266c300bcbb",
+      "title": "Mental Health Professional",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-04 05:45:41",
+      "skills": [
+        "mental health expertise",
+        "content review",
+        "empathy",
+        "written communication",
+        "verbal communication",
+        "cultural sensitivity",
+        "critical thinking",
+        "remote collaboration tools",
+        "attention to detail",
+        "ethical practice"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 70,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 70.0,
+      "pay_unit": "hour",
+      "location_raw": "US-based, remote",
+      "referral_url": "https://jobs.micro1.ai/post/9aefedea-c430-4791-a229-0266c300bcbb?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "d4fe336c-9063-4171-889a-726c00db127a",
       "title": "Protective Coatings Inspector",
