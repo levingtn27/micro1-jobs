@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T08:30:11Z",
-  "count": 413,
+  "updated_at": "2026-12-07T12:30:02Z",
+  "count": 412,
   "jobs": [
     {
       "job_id": "791239c6-d495-4ad0-bbce-d07bd41bfc73",
@@ -3964,28 +3964,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/19dd49c8-27c4-4fd7-a171-6f7626c17de1?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "10d08059-db58-47b3-8456-be749e353a08",
-      "title": "Principal Research Scientist (Computer Science / Computational Physics)",
-      "domain_slug": "sciences-research",
-      "date_posted": "2026-11-25 12:31:24",
-      "skills": [
-        "Novelty judgment",
-        "Research direction",
-        "Computational rigor",
-        "Complex problem solving - Research"
-      ],
-      "hourly_min": 100,
-      "hourly_max": 400,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 100.0,
-      "pay_max": 400.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/10d08059-db58-47b3-8456-be749e353a08?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "53b35cc0-377e-4c11-b23f-289b0cf02a72",
