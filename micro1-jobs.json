@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T04:30:03Z",
-  "count": 410,
+  "updated_at": "2026-12-07T08:30:11Z",
+  "count": 413,
   "jobs": [
     {
       "job_id": "791239c6-d495-4ad0-bbce-d07bd41bfc73",
@@ -103,62 +103,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote (US & Canada)",
       "referral_url": "https://jobs.micro1.ai/post/9ffd6617-ba8a-4bda-afed-d8e0eec203da?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "23a93151-7197-48a2-a48a-f563c69daa02",
-      "title": " Independent Consultant/Entrepreneur, Sales, Marketing & Business Strategy (Domain Expert)",
-      "domain_slug": "business-operations",
-      "date_posted": "2026-12-06 05:42:00",
-      "skills": [
-        "sales strategy",
-        "marketing strategy",
-        "business strategy",
-        "crm systems",
-        "saas tools",
-        "market analysis",
-        "client communication",
-        "workflow optimization",
-        "automation",
-        "consulting",
-        "critical thinking",
-        "commercial acumen",
-        "written communication",
-        "verbal communication",
-        "data-driven decision making"
-      ],
-      "hourly_min": 40,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 40.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote (US & Canada)",
-      "referral_url": "https://jobs.micro1.ai/post/23a93151-7197-48a2-a48a-f563c69daa02?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "d26663ea-89b6-4838-8d2a-695b4db944be",
-      "title": "Independent Professional & Solopreneur (Domain Expert)",
-      "domain_slug": "business-operations",
-      "date_posted": "2026-12-06 05:41:53",
-      "skills": [
-        "domain-expertise",
-        "client-relationship-management",
-        "written-communication",
-        "analytical-thinking",
-        "ai-content-evaluation"
-      ],
-      "hourly_min": 40,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 40.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote (US & Canada)",
-      "referral_url": "https://jobs.micro1.ai/post/d26663ea-89b6-4838-8d2a-695b4db944be?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "2833e768-0210-425f-a27e-07bf6c8cde8e",
@@ -4065,30 +4009,6 @@
       "referral_url": "https://jobs.micro1.ai/post/53b35cc0-377e-4c11-b23f-289b0cf02a72?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "da78bff7-a5ae-44ba-b8d0-b7422b07ba5d",
-      "title": "Greenhouse ATS Specialist",
-      "domain_slug": "business-operations",
-      "date_posted": "2026-11-25 05:48:13",
-      "skills": [
-        "Greenhouse",
-        "Applicant Tracking Systems",
-        "Recruitment",
-        "Talent Acquisition",
-        "Candidate Management",
-        "Interview Scheduling"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/da78bff7-a5ae-44ba-b8d0-b7422b07ba5d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "1a0d6a4e-8993-49cf-aaed-447a1374cdcb",
       "title": "Federal Budget Analyst",
       "domain_slug": "other",
@@ -7654,6 +7574,79 @@
       "referral_url": "https://jobs.micro1.ai/post/1c418fa2-c6b7-4b6c-8914-324ffab753c2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "cf110600-66a3-4af3-841c-1304a747f929",
+      "title": "Paid Photo Contributor Opportunity",
+      "domain_slug": "robotics",
+      "date_posted": "2026-11-06 05:17:20",
+      "skills": [
+        "digital photography",
+        "video recording",
+        "attention to detail",
+        "following instructions",
+        "independent work",
+        "image and video quality assessment",
+        "issue reporting"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": null,
+      "pay_max": null,
+      "pay_unit": null,
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/cf110600-66a3-4af3-841c-1304a747f929?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "8857fa5a-9199-41bc-b7b5-69df5e3b443e",
+      "title": "Paid Photo Contributor Opportunity (Twins) ",
+      "domain_slug": "robotics",
+      "date_posted": "2026-11-06 05:15:54",
+      "skills": [
+        "digital photography",
+        "video recording",
+        "attention to detail",
+        "following instructions",
+        "independent work",
+        "issue reporting",
+        "data submission",
+        "smartphone operation"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": null,
+      "pay_max": null,
+      "pay_unit": null,
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/8857fa5a-9199-41bc-b7b5-69df5e3b443e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "716d0624-7779-48c3-a3f9-30e7ceb4298f",
+      "title": "Paid Photo Contributor Opportunity (Siblings)",
+      "domain_slug": "generalist",
+      "date_posted": "2026-11-06 05:12:09",
+      "skills": [
+        "Selfies",
+        "Video Recordings",
+        "Attention to Detail",
+        "Follow Instructions"
+      ],
+      "hourly_min": 384,
+      "hourly_max": 385,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 384.0,
+      "pay_max": 385.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/716d0624-7779-48c3-a3f9-30e7ceb4298f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "6afa96e2-251a-4c87-b4a7-ad5142b87a8a",
       "title": "Senior MBSE Engineer - SysML v2",
       "domain_slug": "other",
@@ -8260,6 +8253,31 @@
       "pay_unit": "hour",
       "location_raw": "US - Remote",
       "referral_url": "https://jobs.micro1.ai/post/8e9b3e88-5bdc-4bbd-92bb-09a5a36b4e40?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "57f7606f-5b4f-42a5-af38-e4b148f2c06a",
+      "title": "Paid Photo Contributor Opportunity (Egypt-based)",
+      "domain_slug": "robotics",
+      "date_posted": "2026-10-26 08:43:53",
+      "skills": [
+        "digital photography",
+        "video recording",
+        "attention to detail",
+        "following instructions",
+        "independent work",
+        "image and video quality assessment",
+        "issue reporting"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": null,
+      "pay_max": null,
+      "pay_unit": null,
+      "location_raw": "Egypt, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/57f7606f-5b4f-42a5-af38-e4b148f2c06a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "00ad74df-491a-4327-a38c-5dc7d484ad77",
@@ -9564,6 +9582,56 @@
       "pay_unit": "hour",
       "location_raw": "United States, Remote",
       "referral_url": "https://jobs.micro1.ai/post/865bada5-304f-4f28-aa8d-5b0331975b16?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "15258a67-70c6-418b-aabc-af3bb643a336",
+      "title": "Paid Photo Contributor Opportunity (Alaska-based)",
+      "domain_slug": "robotics",
+      "date_posted": "2026-10-07 14:05:59",
+      "skills": [
+        "digital photography",
+        "video recording",
+        "attention to detail",
+        "following instructions",
+        "independent work",
+        "image and video quality assessment",
+        "issue reporting"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": null,
+      "pay_max": null,
+      "pay_unit": null,
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/15258a67-70c6-418b-aabc-af3bb643a336?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "6fb2682b-0443-47ad-a9e4-dc56e26d053b",
+      "title": "Paid Photo Contributor Opportunity (Hawaii-based)",
+      "domain_slug": "robotics",
+      "date_posted": "2026-10-07 14:04:56",
+      "skills": [
+        "digital photography",
+        "video recording",
+        "attention to detail",
+        "following instructions",
+        "independent work",
+        "image and video quality assessment",
+        "issue reporting"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": null,
+      "pay_max": null,
+      "pay_unit": null,
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/6fb2682b-0443-47ad-a9e4-dc56e26d053b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "9a648ee0-2d83-4453-89f5-19df3deb295c",
