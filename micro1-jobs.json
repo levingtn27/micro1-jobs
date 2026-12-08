@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-08T16:30:06Z",
-  "count": 406,
+  "updated_at": "2026-12-08T20:30:04Z",
+  "count": 407,
   "jobs": [
+    {
+      "job_id": "d2db82d2-e25e-44d4-bccd-27d674932903",
+      "title": "Military Intelligence & Surveillance Expert - Romanian Speaking",
+      "domain_slug": "other",
+      "date_posted": "2026-12-08 17:58:13",
+      "skills": [
+        "intelligence analysis",
+        "surveillance",
+        "analytical reasoning",
+        "english (excellent written communication)",
+        "intelligence reporting standards",
+        "source evaluation",
+        "development of evaluation rubrics",
+        "identifying inaccuracies and gaps in reasoning",
+        "counterintelligence",
+        "all-source intelligence",
+        "training and assessing intelligence personnel",
+        "reviewing intelligence products",
+        "structured analytical methodologies",
+        "Russian language fluency"
+      ],
+      "hourly_min": 90,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 90.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/d2db82d2-e25e-44d4-bccd-27d674932903?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "7fe94441-482e-4f42-96f7-daf1b1957b54",
       "title": "Pathologist",
@@ -5283,7 +5315,7 @@
     },
     {
       "job_id": "e4103061-f0e7-49a2-8fb2-e1a81e762cd0",
-      "title": "Visual Content Evaluator",
+      "title": "Generalist AI trainer (Visual Evaluator)",
       "domain_slug": "generalist",
       "date_posted": "2026-11-17 16:28:32",
       "skills": [
