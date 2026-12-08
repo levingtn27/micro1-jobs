@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T12:30:05Z",
-  "count": 408,
+  "updated_at": "2026-12-08T16:30:06Z",
+  "count": 406,
   "jobs": [
     {
       "job_id": "7fe94441-482e-4f42-96f7-daf1b1957b54",
@@ -3728,50 +3728,6 @@
       "referral_url": "https://jobs.micro1.ai/post/a8a0b814-85d6-413e-9da9-1efc8a4f9576?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "0e33ea1f-c688-4d5e-a6c0-609aa8a2db27",
-      "title": "Image Evaluation (US only)",
-      "domain_slug": "generalist",
-      "date_posted": "2026-11-27 21:10:57",
-      "skills": [
-        "image evaluation",
-        "attention to visual detail",
-        "image editing software",
-        "constructive feedback"
-      ],
-      "hourly_min": 21,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 21.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, United States",
-      "referral_url": "https://jobs.micro1.ai/post/0e33ea1f-c688-4d5e-a6c0-609aa8a2db27?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "d5a85608-940b-47b8-9b48-0c81944867cf",
-      "title": "Image Annotator",
-      "domain_slug": "generalist",
-      "date_posted": "2026-11-26 18:48:12",
-      "skills": [
-        "Image Annotation",
-        "Image Evaluation",
-        "Visual Content",
-        "Constructive Feedback"
-      ],
-      "hourly_min": 21,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 21.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, United States only",
-      "referral_url": "https://jobs.micro1.ai/post/d5a85608-940b-47b8-9b48-0c81944867cf?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "b98b37ac-2973-4d90-97cb-673fc91d8eb9",
       "title": "Senior Tax Reviewer",
       "domain_slug": "other",
@@ -5184,6 +5140,32 @@
       "referral_url": "https://jobs.micro1.ai/post/90902472-c9d4-4726-bb0b-a82135b1e5ba?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "7d556c61-7697-4457-8448-a48872a73b1f",
+      "title": "AI/ML Engineer, Internal Platforms",
+      "domain_slug": "ai-machine-learning",
+      "date_posted": "2026-11-18 14:12:01",
+      "skills": [
+        "Python",
+        "LLMs",
+        "AWS",
+        "LangChain",
+        "FastAPI"
+      ],
+      "hourly_min": 160,
+      "hourly_max": 300,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 300000,
+        "min": 220000
+      },
+      "pay_min": 220000.0,
+      "pay_max": 300000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/7d556c61-7697-4457-8448-a48872a73b1f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "094f341c-e550-41cf-b489-e75d35e7d90e",
       "title": "UI/UX Designer",
       "domain_slug": "other",
@@ -5461,33 +5443,6 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/cf351411-3ea6-400b-ae57-369d9b2884c5?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "2c46e489-6e77-42a6-a4f3-750ebb7ace5f",
-      "title": "Generalist (US Only)",
-      "domain_slug": "arts-design",
-      "date_posted": "2026-11-16 18:19:47",
-      "skills": [
-        "image data annotation",
-        "attention to detail",
-        "written and verbal communication",
-        "remote collaboration",
-        "annotation tools",
-        "quality assurance",
-        "documentation",
-        "adaptability",
-        "time management"
-      ],
-      "hourly_min": 21,
-      "hourly_max": 35,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 21.0,
-      "pay_max": 35.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, United States only",
-      "referral_url": "https://jobs.micro1.ai/post/2c46e489-6e77-42a6-a4f3-750ebb7ace5f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "bf94339a-4c13-4562-a645-bf7e47e6ed99",
@@ -6949,29 +6904,6 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/7d277cc0-9dff-4c17-b08e-2ae37a72c9c8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "f6804ec4-4927-4cf7-a08d-fa49b327ed7e",
-      "title": "Senior AI Trainer (US Based)",
-      "domain_slug": "generalist",
-      "date_posted": "2026-11-09 16:16:04",
-      "skills": [
-        "Video Editing",
-        "Filmmaking",
-        "Video Annotation",
-        "AI Training",
-        "Motion Graphics"
-      ],
-      "hourly_min": 20,
-      "hourly_max": 40,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 20.0,
-      "pay_max": 40.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/f6804ec4-4927-4cf7-a08d-fa49b327ed7e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "897f0ed9-1fec-447a-a48a-7d188823b207",
@@ -10292,6 +10224,26 @@
       "pay_unit": "hour",
       "location_raw": "Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming.",
       "referral_url": "https://jobs.micro1.ai/post/07d29f55-367b-48a5-a5d8-6f993006d4be?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "ed7e3327-b2bb-4cc5-8cd1-150b1399bd29",
+      "title": "Data Annotator ",
+      "domain_slug": "other",
+      "date_posted": "2026-07-27 19:33:56",
+      "skills": [
+        "Data annotation",
+        "Attention to detail"
+      ],
+      "hourly_min": 6,
+      "hourly_max": 10,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 6.0,
+      "pay_max": 10.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/ed7e3327-b2bb-4cc5-8cd1-150b1399bd29?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "0f435bd2-e7f0-4d24-9e32-de34b71c2a97",
