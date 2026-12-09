@@ -1,7 +1,70 @@
 {
-  "updated_at": "2026-12-09T00:30:06Z",
-  "count": 388,
+  "updated_at": "2026-12-09T12:30:07Z",
+  "count": 385,
   "jobs": [
+    {
+      "job_id": "a9d87539-9cc4-41b6-81a5-febe3cdeeefb",
+      "title": "Military Operations Expert – USFK Veterans",
+      "domain_slug": "other",
+      "date_posted": "2026-12-09 12:29:19",
+      "skills": [
+        "military operations expertise",
+        "usfk (united states forces korea) experience",
+        "military doctrine assessment",
+        "analytical thinking",
+        "written communication",
+        "developing evaluation rubrics",
+        "attention to detail",
+        "english fluency",
+        "leadership (military context)",
+        "joint operations knowledge"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/a9d87539-9cc4-41b6-81a5-febe3cdeeefb?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "8fc43d65-04db-48b4-aef4-cfb0bddc2707",
+      "title": "Military Intelligence Expert – USFK Veterans",
+      "domain_slug": "other",
+      "date_posted": "2026-12-09 12:22:22",
+      "skills": [
+        "all-source intelligence analysis",
+        "sigint",
+        "humint",
+        "geoint",
+        "imint",
+        "osint",
+        "isr",
+        "counterintelligence",
+        "analytical reasoning",
+        "written communication",
+        "evaluation rubric development",
+        "attention to detail",
+        "usfk operational experience",
+        "english fluency",
+        "korean language (preferred)",
+        "report writing",
+        "intelligence standards assessment"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/8fc43d65-04db-48b4-aef4-cfb0bddc2707?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "56b0953a-d269-4efb-9c9e-2e2d2e6d3650",
       "title": "Family Medicine Hospitalist",
@@ -1721,34 +1784,6 @@
       "referral_url": "https://jobs.micro1.ai/post/ff24bfd0-7ba8-431a-851a-3b7ae37c54dc?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "e058ab4f-219c-4f5e-8d32-fd439f7e34c4",
-      "title": "Military Operations Advisor - South Korea",
-      "domain_slug": "other",
-      "date_posted": "2026-12-03 01:51:33",
-      "skills": [
-        "Military Operations Expertise",
-        "Operational Planning",
-        "Military Doctrine Development",
-        "Training Evaluation",
-        "Analytical Reasoning",
-        "Written Communication (English)",
-        "Scenario Development",
-        "Evaluation Rubric Development",
-        "After-Action Review",
-        "Attention to Detail"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote - South Korea Based",
-      "referral_url": "https://jobs.micro1.ai/post/e058ab4f-219c-4f5e-8d32-fd439f7e34c4?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "8fcb7a1b-6c06-4a7f-98e1-e89199ab0f3a",
       "title": "Clinical / Health Domain Expert",
       "domain_slug": "medicine",
@@ -2207,31 +2242,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote, worldwide",
       "referral_url": "https://jobs.micro1.ai/post/1b8314c6-dc77-46e6-8e79-fc331d1c0781?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "1ff286bf-0855-44c0-be55-8686d0c87436",
-      "title": "Surveillance Specialist - South Korea",
-      "domain_slug": "other",
-      "date_posted": "2026-12-02 15:22:06",
-      "skills": [
-        "Intelligence Analysis",
-        "Threat Assessment",
-        "Human Surveillance",
-        "Analytical Reasoning",
-        "Source Evaluation",
-        "Critical Thinking",
-        "Mentorship"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote - South Korea/Ukraine",
-      "referral_url": "https://jobs.micro1.ai/post/1ff286bf-0855-44c0-be55-8686d0c87436?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "ca17307b-4b49-4585-bc5c-b646cc049d61",
@@ -2697,38 +2707,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/5f27a8ce-2e28-46df-b6c5-59381d8c426a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "f23bf90a-1852-4e46-881a-f6069378245e",
-      "title": "NSA / Signals Intelligence (SIGINT) Expert",
-      "domain_slug": "other",
-      "date_posted": "2026-12-02 05:23:09",
-      "skills": [
-        "signals intelligence (sigint) analysis",
-        "intelligence scenario development",
-        "analytical reasoning",
-        "intelligence assessment evaluation",
-        "technical documentation",
-        "comint (communications intelligence)",
-        "elint (electronic intelligence)",
-        "cyber intelligence operations",
-        "intelligence workflows",
-        "quality evaluation/rubric development",
-        "ai evaluation and model testing",
-        "structured feedback",
-        "clear communication",
-        "collaboration"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 150,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 150.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/f23bf90a-1852-4e46-881a-f6069378245e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "83a63473-72d7-4949-9f42-c44f2db8f7be",
@@ -4381,30 +4359,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote, US-based only",
       "referral_url": "https://jobs.micro1.ai/post/40d4db1d-4c11-48fd-a276-f1e97d80b192?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "b7894c37-b541-4141-839f-7b61e2265243",
-      "title": "Federal Procurement Specialist",
-      "domain_slug": "other",
-      "date_posted": "2026-11-24 15:43:18",
-      "skills": [
-        "Federal Contracting",
-        "Contract Negotiation",
-        "Pre-Award and Post-Award Procedures",
-        "GS-1102",
-        "Procurement",
-        "Proposal Evaluation"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 80,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 80.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/b7894c37-b541-4141-839f-7b61e2265243?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "caa9bbfd-abff-468c-b3ad-f8fdcb1ad288",
@@ -6720,28 +6674,6 @@
       "referral_url": "https://jobs.micro1.ai/post/dad9a875-3de2-4e79-b538-132574dab8d2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "69ce4f10-b0cc-4ca0-93d4-ad306254e0cc",
-      "title": "Counterintelligence Technology & Program SME — AI Evaluation (Contract)",
-      "domain_slug": "ai-machine-learning",
-      "date_posted": "2026-11-10 04:40:32",
-      "skills": [
-        "CI Threat Judgement",
-        "Legitimate/prohibited discrimination",
-        "Program and technology sense",
-        "Source handling and uncertainty"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 140,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 140.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/69ce4f10-b0cc-4ca0-93d4-ad306254e0cc?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "31c338ae-d98a-4039-9fbf-263de454f0c6",
       "title": "Music Expert (Music Teacher / Musician)",
       "domain_slug": "language-audio",
@@ -6785,27 +6717,6 @@
       "pay_unit": "hour",
       "location_raw": "United States, Remote",
       "referral_url": "https://jobs.micro1.ai/post/172b81f5-b398-4f2a-8949-15b2dae8bd5c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "4e0beed7-fd35-4d80-8392-0d3531784fc2",
-      "title": "Emerging Technology Threat / Strategic Competition Advisor",
-      "domain_slug": "other",
-      "date_posted": "2026-11-09 17:49:53",
-      "skills": [
-        "Emerging-tech threat assessment",
-        "Strategic/competitive reasoning",
-        "Legitimate/prohibited discrimination"
-      ],
-      "hourly_min": 35,
-      "hourly_max": 85,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 35.0,
-      "pay_max": 85.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US only",
-      "referral_url": "https://jobs.micro1.ai/post/4e0beed7-fd35-4d80-8392-0d3531784fc2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "897f0ed9-1fec-447a-a48a-7d188823b207",
@@ -6881,6 +6792,29 @@
       "pay_unit": "hour",
       "location_raw": "Remote (Globally)",
       "referral_url": "https://jobs.micro1.ai/post/4576465c-1e27-4f52-b18b-be3c85a9fc10?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "8f4f015b-1e88-4b4a-b66b-fb4a3d78b13a",
+      "title": "Computational Bioscience Expert (Python)",
+      "domain_slug": "sciences-research",
+      "date_posted": "2026-11-07 00:05:29",
+      "skills": [
+        "Python",
+        "Biology",
+        "Medicine",
+        "Materials",
+        "Neuroscience"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/8f4f015b-1e88-4b4a-b66b-fb4a3d78b13a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "3cc943d0-b584-42ea-8342-3e5f77f9504f",
