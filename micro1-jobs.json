@@ -1,10 +1,602 @@
 {
-  "updated_at": "2026-12-09T12:30:07Z",
-  "count": 385,
+  "updated_at": "2026-12-10T04:30:46Z",
+  "count": 397,
   "jobs": [
     {
+      "job_id": "f6a86c2f-7f2e-4dc4-af3e-544bdf67cbee",
+      "title": "Generalist( US Tax Payer)",
+      "domain_slug": "generalist",
+      "date_posted": "2026-12-10 01:48:46",
+      "skills": [
+        "Tax Payer",
+        "Tax 2025",
+        "One-time paid task"
+      ],
+      "hourly_min": 70,
+      "hourly_max": 70,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 70.0,
+      "pay_max": 70.0,
+      "pay_unit": "hour",
+      "location_raw": null,
+      "referral_url": "https://jobs.micro1.ai/post/f6a86c2f-7f2e-4dc4-af3e-544bdf67cbee?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "bab8d49e-b3b0-48be-bb76-0a6eda0e206a",
+      "title": "Mandarin-Speaking iPhone Video Recorder (US)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-10 00:44:47",
+      "skills": [
+        "iPhone",
+        "Video Recording",
+        "Conversations",
+        "Apple Computer",
+        "English"
+      ],
+      "hourly_min": 16,
+      "hourly_max": 20,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 16.0,
+      "pay_max": 20.0,
+      "pay_unit": "hour",
+      "location_raw": "United States, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/bab8d49e-b3b0-48be-bb76-0a6eda0e206a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "fbc5ae69-ad90-4616-b456-b899606e760c",
+      "title": "Korean-Speaking iPhone Video Recorder (US)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-10 00:42:14",
+      "skills": [
+        "iPhone",
+        "Video Recording",
+        "Conversations",
+        "Apple Computer",
+        "Korean"
+      ],
+      "hourly_min": 16,
+      "hourly_max": 20,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 16.0,
+      "pay_max": 20.0,
+      "pay_unit": "hour",
+      "location_raw": "United States, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/fbc5ae69-ad90-4616-b456-b899606e760c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "7df72d14-dc73-41c3-85fc-4dd6d3204b6e",
+      "title": "iPhone Video Recorder (Mexico)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-10 00:38:02",
+      "skills": [
+        "iPhone",
+        "Recording",
+        "Conversations",
+        "Apple Computer",
+        "Spanish"
+      ],
+      "hourly_min": 10,
+      "hourly_max": 12,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 10.0,
+      "pay_max": 12.0,
+      "pay_unit": "hour",
+      "location_raw": "Mexico, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/7df72d14-dc73-41c3-85fc-4dd6d3204b6e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "e81c13af-3979-45e7-9533-cb0d8415bd20",
+      "title": "iPhone Video Recorder (Vietnam)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-10 00:34:21",
+      "skills": [
+        "iPhone",
+        "Video Recording",
+        "Conversations",
+        "Apple Computer",
+        "Vietnamese"
+      ],
+      "hourly_min": 10,
+      "hourly_max": 12,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 10.0,
+      "pay_max": 12.0,
+      "pay_unit": "hour",
+      "location_raw": "Vietnam, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/e81c13af-3979-45e7-9533-cb0d8415bd20?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "f14fd71b-35c8-46b5-9812-a75c18f1d0a6",
+      "title": "iPhone Video Recorder (Japan)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-10 00:29:06",
+      "skills": [
+        "iPhone",
+        "Video Recording",
+        "Conversations",
+        "Apple Computer",
+        "Japanese"
+      ],
+      "hourly_min": 10,
+      "hourly_max": 12,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 10.0,
+      "pay_max": 12.0,
+      "pay_unit": "hour",
+      "location_raw": "Japan, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/f14fd71b-35c8-46b5-9812-a75c18f1d0a6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "9f80d029-a6dd-4141-a2f0-82722a41a29b",
+      "title": "iPhone Video Recorder (France)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-10 00:25:47",
+      "skills": [
+        "iPhone",
+        "Video Recording",
+        "Conversations",
+        "Apple Computer",
+        "French"
+      ],
+      "hourly_min": 16,
+      "hourly_max": 20,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 16.0,
+      "pay_max": 20.0,
+      "pay_unit": "hour",
+      "location_raw": "France, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/9f80d029-a6dd-4141-a2f0-82722a41a29b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "9372a0bf-7521-4362-8dbf-a27799790cf7",
+      "title": "iPhone Video Recorder (UK)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-10 00:23:30",
+      "skills": [
+        "iPhone",
+        "Video Recording",
+        "Conversations",
+        "Apple Computer",
+        "English"
+      ],
+      "hourly_min": 16,
+      "hourly_max": 20,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 16.0,
+      "pay_max": 20.0,
+      "pay_unit": "hour",
+      "location_raw": "United Kingdom, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/9372a0bf-7521-4362-8dbf-a27799790cf7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "e034e94a-68ee-4022-a54a-278f25b5b880",
+      "title": "US Taxpayer: Redacted 2025 Tax Return (Paid)",
+      "domain_slug": "generalist",
+      "date_posted": "2026-12-10 00:19:55",
+      "skills": [
+        "One time payment",
+        "Tax 2025"
+      ],
+      "hourly_min": 70,
+      "hourly_max": 70,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 70.0,
+      "pay_max": 70.0,
+      "pay_unit": "hour",
+      "location_raw": null,
+      "referral_url": "https://jobs.micro1.ai/post/e034e94a-68ee-4022-a54a-278f25b5b880?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "82811629-f923-4376-94ec-34a5b7b6aaf1",
+      "title": "iPhone Video Recorder (South Africa)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-09 23:26:47",
+      "skills": [
+        "iPhone",
+        "Recording",
+        "Conversations",
+        "Apple Computer",
+        "English"
+      ],
+      "hourly_min": 10,
+      "hourly_max": 12,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 10.0,
+      "pay_max": 12.0,
+      "pay_unit": "hour",
+      "location_raw": "South Africa, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/82811629-f923-4376-94ec-34a5b7b6aaf1?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "43b499bf-0047-4a67-ac37-a305c8646db7",
+      "title": "Paid Research Study for US Taxpayers",
+      "domain_slug": "generalist",
+      "date_posted": "2026-12-09 23:25:38",
+      "skills": [
+        "Taxpayers",
+        "Paid research",
+        "2025 tax"
+      ],
+      "hourly_min": 35,
+      "hourly_max": 70,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 35.0,
+      "pay_max": 70.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote, US only",
+      "referral_url": "https://jobs.micro1.ai/post/43b499bf-0047-4a67-ac37-a305c8646db7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "a56a8f2a-5adc-46b6-84ad-df7c83e2957e",
+      "title": "iPhone Video Recorder (Thailand)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-09 23:20:57",
+      "skills": [
+        "iPhone",
+        "Video Recording",
+        "Conversations",
+        "Apple Computer",
+        "Thai"
+      ],
+      "hourly_min": 10,
+      "hourly_max": 12,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 10.0,
+      "pay_max": 12.0,
+      "pay_unit": "hour",
+      "location_raw": "Thailand, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/a56a8f2a-5adc-46b6-84ad-df7c83e2957e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "dd9126a2-ea43-4e40-b425-d96f5652fcb2",
+      "title": "iPhone Video Recorder (Germany)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-09 23:08:43",
+      "skills": [
+        "iPhone",
+        "Video Recording",
+        "Conversations",
+        "Apple Computer",
+        "German"
+      ],
+      "hourly_min": 16,
+      "hourly_max": 20,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 16.0,
+      "pay_max": 20.0,
+      "pay_unit": "hour",
+      "location_raw": "Germany, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/dd9126a2-ea43-4e40-b425-d96f5652fcb2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "88264573-ef2b-4cc1-9f9d-ae57ca095569",
+      "title": "iPhone Video Recorder (US)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-09 22:27:00",
+      "skills": [
+        "iPhone",
+        "Video Recording",
+        "Conversations",
+        "Apple Computer",
+        "English"
+      ],
+      "hourly_min": 16,
+      "hourly_max": 20,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 16.0,
+      "pay_max": 20.0,
+      "pay_unit": "hour",
+      "location_raw": "United States, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/88264573-ef2b-4cc1-9f9d-ae57ca095569?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "71fe9caa-5dd9-4deb-ad81-a21fa22d8997",
+      "title": " Gift & Membership Card Data Collection Contributor",
+      "domain_slug": "robotics",
+      "date_posted": "2026-12-09 22:21:11",
+      "skills": [
+        "data entry",
+        "attention to detail",
+        "following instructions",
+        "digital communication",
+        "time management"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": null,
+      "pay_max": null,
+      "pay_unit": null,
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/71fe9caa-5dd9-4deb-ad81-a21fa22d8997?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "1ced5129-9994-4722-bfb7-44752ea7106e",
+      "title": "Neurologist",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-09 22:18:22",
+      "skills": [
+        "Neurology",
+        "Clinical data review",
+        "Evidence-based medicine",
+        "Written communication",
+        "Verbal communication"
+      ],
+      "hourly_min": 100,
+      "hourly_max": 150,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 100.0,
+      "pay_max": 150.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/1ced5129-9994-4722-bfb7-44752ea7106e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "c79730d7-b0f0-4fcc-8721-cd2d22f8c9b2",
+      "title": "iPhone Video Recorder (India)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-09 22:16:16",
+      "skills": [
+        "iPhone",
+        "Video Recording",
+        "Conversations",
+        "Apple Computer",
+        "Hindi"
+      ],
+      "hourly_min": 10,
+      "hourly_max": 12,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 10.0,
+      "pay_max": 12.0,
+      "pay_unit": "hour",
+      "location_raw": "India, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/c79730d7-b0f0-4fcc-8721-cd2d22f8c9b2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "0ac5c591-0efd-4bb3-b108-cbab9775cff1",
+      "title": "Pediatrician",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-09 22:10:56",
+      "skills": [
+        "Pediatrics",
+        "Clinical data review",
+        "Evidence-based medicine",
+        "Written communication",
+        "Verbal communication"
+      ],
+      "hourly_min": 100,
+      "hourly_max": 150,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 100.0,
+      "pay_max": 150.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/0ac5c591-0efd-4bb3-b108-cbab9775cff1?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "41239985-e4a4-4e17-878f-a87744c8c744",
+      "title": "Cardiologist",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-09 21:59:03",
+      "skills": [
+        "ECG Interpretation",
+        "Cardiovascular Pharmacotherapy",
+        "Differential Diagnosis",
+        "ACC/AHA & ESC Guidelines",
+        "Clinical Data Review",
+        "Written communication",
+        "Verbal communication"
+      ],
+      "hourly_min": 100,
+      "hourly_max": 150,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 100.0,
+      "pay_max": 150.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/41239985-e4a4-4e17-878f-a87744c8c744?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "45ba82e2-4ad5-40c8-8f49-6d3aeeccbfe6",
+      "title": "iPhone Video Recorder (Spain)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-09 19:56:08",
+      "skills": [
+        "iPhone",
+        "Video Recording",
+        "Conversations",
+        "Apple Computer",
+        "Spanish"
+      ],
+      "hourly_min": 15,
+      "hourly_max": 20,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 15.0,
+      "pay_max": 20.0,
+      "pay_unit": "hour",
+      "location_raw": "Spain, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/45ba82e2-4ad5-40c8-8f49-6d3aeeccbfe6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "6dc3d0be-d535-449a-a7cb-613fa3736434",
+      "title": "Musician",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-09 19:36:39",
+      "skills": [
+        "Music",
+        "Singing",
+        "Instruments",
+        "iPhone",
+        "Apple Computer"
+      ],
+      "hourly_min": 25,
+      "hourly_max": 40,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 25.0,
+      "pay_max": 40.0,
+      "pay_unit": "hour",
+      "location_raw": "United States, United Kingdom, Germany, France, Spain, India, Japan, Vietnam, Thailand, Mexico and South Africa, Remote.",
+      "referral_url": "https://jobs.micro1.ai/post/6dc3d0be-d535-449a-a7cb-613fa3736434?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "32090b64-8a08-4831-9fb4-18d8d53f8b7e",
+      "title": "Senior Designer",
+      "domain_slug": "arts-design",
+      "date_posted": "2026-12-09 16:18:32",
+      "skills": [
+        "UI/UX",
+        "UX Design",
+        "Figma"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": null,
+      "pay_max": null,
+      "pay_unit": null,
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/32090b64-8a08-4831-9fb4-18d8d53f8b7e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "ac4fae84-945f-4f34-8f9a-9a403fe2b8a7",
+      "title": "Military Analysis Expert – Korean Speaking ",
+      "domain_slug": "other",
+      "date_posted": "2026-12-09 15:17:20",
+      "skills": [
+        "military intelligence analysis",
+        "korean-english professional proficiency",
+        "intelligence reporting standards",
+        "analytical reasoning",
+        "structured evaluation rubric development"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote (United States)",
+      "referral_url": "https://jobs.micro1.ai/post/ac4fae84-945f-4f34-8f9a-9a403fe2b8a7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "0786f8ea-2335-42e2-8914-871d04952e82",
+      "title": "Military Operations Expert – German Speaking",
+      "domain_slug": "other",
+      "date_posted": "2026-12-09 12:43:51",
+      "skills": [
+        "military operations expertise",
+        "operational planning",
+        "military doctrine analysis",
+        "joint operations experience",
+        "evaluation rubric development",
+        "french language fluency",
+        "analytical skills",
+        "written communication (english)",
+        "military command experience",
+        "training evaluation",
+        "after-action review"
+      ],
+      "hourly_min": 90,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 90.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/0786f8ea-2335-42e2-8914-871d04952e82?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "52eadfe4-f9a1-48d2-86ce-bdf64f0a7084",
+      "title": "Military Analysis Expert - German Speaking",
+      "domain_slug": "other",
+      "date_posted": "2026-12-09 12:40:31",
+      "skills": [
+        "military intelligence analysis",
+        "surveillance expertise",
+        "portuguese (professional proficiency)",
+        "english (professional proficiency)",
+        "intelligence report evaluation",
+        "structured feedback",
+        "analytical skills",
+        "intelligence assessment methodologies",
+        "intelligence terminology",
+        "fact-checking",
+        "intelligence briefings",
+        "quality assurance (analytical)",
+        "training and mentoring (intelligence personnel)",
+        "content evaluation (ai-generated)",
+        "developing evaluation rubrics",
+        "counterintelligence",
+        "counterterrorism",
+        "humint",
+        "sigint",
+        "geoint",
+        "osint",
+        "isr",
+        "all-source intelligence"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/52eadfe4-f9a1-48d2-86ce-bdf64f0a7084?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "a9d87539-9cc4-41b6-81a5-febe3cdeeefb",
-      "title": "Military Operations Expert – USFK Veterans",
+      "title": "Military Operations Expert –  Veterans",
       "domain_slug": "other",
       "date_posted": "2026-12-09 12:29:19",
       "skills": [
@@ -32,7 +624,7 @@
     },
     {
       "job_id": "8fc43d65-04db-48b4-aef4-cfb0bddc2707",
-      "title": "Military Intelligence Expert – USFK Veterans",
+      "title": "Military Analysis Expert – Veterans",
       "domain_slug": "other",
       "date_posted": "2026-12-09 12:22:22",
       "skills": [
@@ -117,16 +709,17 @@
       "domain_slug": "generalist",
       "date_posted": "2026-12-08 23:24:38",
       "skills": [
-        "ChatGPT",
-        "Muse",
         "AI agents",
         "Attention to Detail",
         "Following Instructions",
         "Screen Recording",
         "Operations",
         "Finance",
-        "Three.js",
-        "AI use"
+        "AI use",
+        "Claude",
+        "AI user",
+        "Grokbot",
+        "Dots"
       ],
       "hourly_min": 25,
       "hourly_max": 45,
@@ -141,7 +734,7 @@
     },
     {
       "job_id": "d2db82d2-e25e-44d4-bccd-27d674932903",
-      "title": "Military Intelligence & Surveillance Expert - Romanian Speaking",
+      "title": "Military Analysis Expert - Romanian Speaking",
       "domain_slug": "other",
       "date_posted": "2026-12-08 17:58:13",
       "skills": [
@@ -729,7 +1322,7 @@
     },
     {
       "job_id": "a07fa43e-15ea-4e34-b06c-18c3a6ce4943",
-      "title": "Military Intelligence & Surveillance Expert - Russian Speaking",
+      "title": "Military Analysis Expert - Russian Speaking",
       "domain_slug": "other",
       "date_posted": "2026-12-05 11:08:23",
       "skills": [
@@ -761,7 +1354,7 @@
     },
     {
       "job_id": "476ebcdd-e17c-46d7-bb3d-b0ae7ada43bf",
-      "title": "Military Intelligence Expert - Portuguese Speaking",
+      "title": "Military Analysis Expert - Portuguese Speaking",
       "domain_slug": "other",
       "date_posted": "2026-12-05 10:34:51",
       "skills": [
@@ -802,7 +1395,7 @@
     },
     {
       "job_id": "e2789da1-250f-490a-af43-ab7c22b1e2e3",
-      "title": "Military Intelligence Expert - Polish Speaking",
+      "title": "Military Analysis Expert - Polish Speaking",
       "domain_slug": "other",
       "date_posted": "2026-12-05 10:24:02",
       "skills": [
@@ -842,7 +1435,7 @@
     },
     {
       "job_id": "0a0e2b93-e99f-488c-b595-8754bf493d98",
-      "title": "Military Intelligence Expert - Japanese Speaking",
+      "title": "Military Analysis Expert - Japanese Speaking",
       "domain_slug": "other",
       "date_posted": "2026-12-05 10:19:02",
       "skills": [
@@ -865,7 +1458,7 @@
     },
     {
       "job_id": "22e84210-4cd9-483c-b4f2-03b9df26ad07",
-      "title": "Military Intelligence Expert - Spanish Speaking",
+      "title": "Military Operations Expert - Spanish Speaking",
       "domain_slug": "other",
       "date_posted": "2026-12-05 10:12:33",
       "skills": [
@@ -1277,7 +1870,7 @@
     },
     {
       "job_id": "3db9fb39-3cb9-4111-bfee-d097e7c8c62d",
-      "title": "Military Intelligence & Surveillance Expert ",
+      "title": "Military  Expert ",
       "domain_slug": "other",
       "date_posted": "2026-12-04 16:35:51",
       "skills": [
@@ -1994,57 +2587,6 @@
       "referral_url": "https://jobs.micro1.ai/post/e159f047-4fe1-4298-bac0-5c9da1a9c755?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "3e06e204-22e1-4299-baab-5d190c2e97e1",
-      "title": "군사작전 전문가 – 대한민국 | Military Operations Expert – South Korea",
-      "domain_slug": "other",
-      "date_posted": "2026-12-02 16:54:34",
-      "skills": [
-        "military operations expertise",
-        "operational planning",
-        "military doctrine development",
-        "training evaluation",
-        "analytical reasoning",
-        "written communication (english)",
-        "scenario development",
-        "evaluation rubric creation",
-        "after-action review",
-        "attention to detail"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote - Based in South Korea",
-      "referral_url": "https://jobs.micro1.ai/post/3e06e204-22e1-4299-baab-5d190c2e97e1?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "90426ef5-787d-4778-86b8-d8e1c03ba51f",
-      "title": "군사정보 및 국가안보 정보 전문가 – 대한민국 | Military & National Security Intelligence Expert – South Korea",
-      "domain_slug": "other",
-      "date_posted": "2026-12-02 16:50:33",
-      "skills": [
-        "intelligence analysis",
-        "surveillance",
-        "analytical reasoning",
-        "intelligence reporting",
-        "english written communication"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote - Based in Sourth Korea",
-      "referral_url": "https://jobs.micro1.ai/post/90426ef5-787d-4778-86b8-d8e1c03ba51f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "f07843d1-7aee-48a7-be5b-b0300a1a4fb6",
       "title": "Military Operations Expert – EU",
       "domain_slug": "other",
@@ -2074,7 +2616,7 @@
     },
     {
       "job_id": "54b6ee94-f3ba-4962-af3f-5ce826060f4f",
-      "title": "Military Intelligence & Surveillance Expert – EU",
+      "title": "Military Expert – EU",
       "domain_slug": "other",
       "date_posted": "2026-12-02 16:28:01",
       "skills": [
@@ -2097,7 +2639,7 @@
     },
     {
       "job_id": "079e63f0-6336-46c2-b926-1ba82a3ab758",
-      "title": "Software Engineer, Web & Marketing",
+      "title": "Senior Frontend Engineer, Design & Marketing",
       "domain_slug": "software-engineering",
       "date_posted": "2026-12-02 16:24:01",
       "skills": [
@@ -2149,7 +2691,7 @@
     },
     {
       "job_id": "5d1c7ce0-9d45-4f1b-b60d-7cce46516d98",
-      "title": "Military Intelligence & Surveillance Expert – UK",
+      "title": "Military Expert – UK",
       "domain_slug": "other",
       "date_posted": "2026-12-02 16:18:56",
       "skills": [
@@ -2196,7 +2738,7 @@
     },
     {
       "job_id": "97f9565e-9b91-45f3-82f4-ef9bb38af1d3",
-      "title": "Software Engineer, Web & Marketing",
+      "title": "Senior Frontend Engineer, Design & Marketing",
       "domain_slug": "software-engineering",
       "date_posted": "2026-12-02 15:56:21",
       "skills": [
@@ -2681,34 +3223,6 @@
       "referral_url": "https://jobs.micro1.ai/post/9d2e4379-301c-4a12-a400-9da9f99ad293?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "5f27a8ce-2e28-46df-b6c5-59381d8c426a",
-      "title": "Irregular Warfare Expert",
-      "domain_slug": "other",
-      "date_posted": "2026-12-02 05:23:37",
-      "skills": [
-        "special operations doctrine",
-        "operational planning",
-        "tactical and operational judgment",
-        "analytical skills",
-        "written communication",
-        "scenario development",
-        "unconventional warfare",
-        "operational risk assessment",
-        "military report writing",
-        "critical thinking"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/5f27a8ce-2e28-46df-b6c5-59381d8c426a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "83a63473-72d7-4949-9f42-c44f2db8f7be",
       "title": "Military Legal Advisor",
       "domain_slug": "other",
@@ -2769,7 +3283,7 @@
     },
     {
       "job_id": "bba4fe71-5914-4d83-9d18-b2eb19bcffd6",
-      "title": "Civilian Intelligence Agency Expert – U.S. & Allied Government",
+      "title": " Agency Expert – U.S. & Allied Government",
       "domain_slug": "other",
       "date_posted": "2026-12-02 05:20:12",
       "skills": [
@@ -2848,7 +3362,7 @@
     },
     {
       "job_id": "9cf8e9e5-93f8-4ac6-a2f3-c807fd0601ea",
-      "title": "Intelligence Agency Officer",
+      "title": "National Security Analysis Expert",
       "domain_slug": "other",
       "date_posted": "2026-12-02 05:06:54",
       "skills": [
@@ -3894,30 +4408,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/775e01a4-c2ea-47a4-ae2e-7c9e129a4409?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "313ccd2b-f8ef-4b33-a51b-6aed0715e19e",
-      "title": "Imagery Analyst (Drone & Maritime)",
-      "domain_slug": "generalist",
-      "date_posted": "2026-11-25 17:08:49",
-      "skills": [
-        "Data labeling",
-        "Data annotation",
-        "Labeling accuracy",
-        "Attention to detail",
-        "Navy & Martime familiarity",
-        "Active CAC"
-      ],
-      "hourly_min": 35,
-      "hourly_max": 85,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 35.0,
-      "pay_max": 85.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote (U.S.)",
-      "referral_url": "https://jobs.micro1.ai/post/313ccd2b-f8ef-4b33-a51b-6aed0715e19e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "b7a0623b-f333-4183-a744-9879576aa933",
@@ -6525,200 +7015,6 @@
       "referral_url": "https://jobs.micro1.ai/post/14f2ea89-1bc3-4cdb-b43a-d26a8d755c00?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "f773a48d-1b5f-4bb6-8b56-a6d72f3fb9c5",
-      "title": "Software Engineer -  Open Source Contributions",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-11-10 23:08:40",
-      "skills": [
-        "Python3",
-        "JAVA",
-        "Rust",
-        "Algorithms",
-        "Basics C++",
-        "Typescript",
-        "bug fixing",
-        "feature implementation",
-        "codebase refactoring",
-        "performance optimization"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 100,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 100.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/f773a48d-1b5f-4bb6-8b56-a6d72f3fb9c5?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "868d0dba-30bc-411e-baff-43b0c90e42ba",
-      "title": "Medical Oncologist",
-      "domain_slug": "medicine",
-      "date_posted": "2026-11-10 22:34:35",
-      "skills": [
-        "medical oncology",
-        "clinical documentation",
-        "ehr systems",
-        "ai-generated clinical note review",
-        "solid tumor management"
-      ],
-      "hourly_min": 160,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 160.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, United States only",
-      "referral_url": "https://jobs.micro1.ai/post/868d0dba-30bc-411e-baff-43b0c90e42ba?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "4bf88f49-2a1f-453f-91e5-c38dddf4afaf",
-      "title": "Hematologist",
-      "domain_slug": "medicine",
-      "date_posted": "2026-11-10 22:29:09",
-      "skills": [
-        "hematology expertise",
-        "clinical documentation review",
-        "ehr (electronic health record) documentation",
-        "written communication",
-        "attention to detail"
-      ],
-      "hourly_min": 160,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 160.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, United States only",
-      "referral_url": "https://jobs.micro1.ai/post/4bf88f49-2a1f-453f-91e5-c38dddf4afaf?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "51a68d9c-317c-49bd-bf15-8acc722179c6",
-      "title": "Pediatric Hematology/Oncology Physician",
-      "domain_slug": "medicine",
-      "date_posted": "2026-11-10 22:13:50",
-      "skills": [
-        "pediatric hematology/oncology expertise",
-        "clinical documentation review",
-        "chemotherapy management",
-        "electronic health record (ehr) documentation",
-        "ai-generated clinical note evaluation",
-        "attention to clinical detail",
-        "written communication",
-        "medical chart review",
-        "knowledge of pediatric chemotherapy protocols",
-        "feedback delivery",
-        "age-specific laboratory interpretation"
-      ],
-      "hourly_min": 160,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 160.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, United States only",
-      "referral_url": "https://jobs.micro1.ai/post/51a68d9c-317c-49bd-bf15-8acc722179c6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "c2ef0570-eaca-4e94-9480-85ddb4962a0f",
-      "title": "Competitive Coder",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-11-10 15:03:40",
-      "skills": [
-        "Basics C++",
-        "C++",
-        "Competitive Programming",
-        "CodeForces Handle",
-        "Open Source Contributions"
-      ],
-      "hourly_min": 45,
-      "hourly_max": 65,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 45.0,
-      "pay_max": 65.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/c2ef0570-eaca-4e94-9480-85ddb4962a0f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "dad9a875-3de2-4e79-b538-132574dab8d2",
-      "title": "Codeforces Problem Setter",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-11-10 14:56:47",
-      "skills": [
-        "Basics C++",
-        "C++",
-        "Competitive Programming",
-        "CodeForces Handle",
-        "Open Source Contributions"
-      ],
-      "hourly_min": 45,
-      "hourly_max": 65,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 45.0,
-      "pay_max": 65.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/dad9a875-3de2-4e79-b538-132574dab8d2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "31c338ae-d98a-4039-9fbf-263de454f0c6",
-      "title": "Music Expert (Music Teacher / Musician)",
-      "domain_slug": "language-audio",
-      "date_posted": "2026-11-10 04:39:46",
-      "skills": [
-        "Analytical Listening",
-        "Music Theory Knowledge",
-        "Conservatory Degree",
-        "Audio Annotation"
-      ],
-      "hourly_min": 20,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 20.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/31c338ae-d98a-4039-9fbf-263de454f0c6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "172b81f5-b398-4f2a-8949-15b2dae8bd5c",
-      "title": "Hematology/Oncology Physician",
-      "domain_slug": "medicine",
-      "date_posted": "2026-11-10 01:14:27",
-      "skills": [
-        "Hematology",
-        "Oncology",
-        "Outpatient Care",
-        "History of Present Illness",
-        "Chemotherapy Cycles"
-      ],
-      "hourly_min": 100,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 100.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "United States, Remote",
-      "referral_url": "https://jobs.micro1.ai/post/172b81f5-b398-4f2a-8949-15b2dae8bd5c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "897f0ed9-1fec-447a-a48a-7d188823b207",
       "title": "AI Trainer (Life Sciences)",
       "domain_slug": "sciences-research",
@@ -6946,41 +7242,8 @@
       "referral_url": "https://jobs.micro1.ai/post/ab1ebb4a-5a7a-44c3-81e2-226bbcf2ff74?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "6afa96e2-251a-4c87-b4a7-ad5142b87a8a",
-      "title": "Senior MBSE Engineer - SysML v2",
-      "domain_slug": "other",
-      "date_posted": "2026-11-03 10:29:34",
-      "skills": [
-        "sysml v2",
-        "systems engineering",
-        "requirements engineering",
-        "system architecture",
-        "model traceability",
-        "interface control documents (icds)",
-        "conops",
-        "technical writing",
-        "model assessment",
-        "rubric creation",
-        "model review",
-        "asynchronous communication",
-        "remote collaboration",
-        "ai/ML familiarity",
-        "aerospace/defense/automotive industry background"
-      ],
-      "hourly_min": 55,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 55.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/6afa96e2-251a-4c87-b4a7-ad5142b87a8a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "feaa2ae3-7932-4053-bc54-8b62d27f2a52",
-      "title": "Research & Science Headhunter",
+      "title": "Research & Science Recruiter",
       "domain_slug": "finance",
       "date_posted": "2026-11-02 23:23:35",
       "skills": [
@@ -7008,7 +7271,7 @@
     },
     {
       "job_id": "c1d5df60-1832-4527-9241-9fa9503030bf",
-      "title": "Manufacturing Headhunter",
+      "title": "Engineering and Manufacturing Recruiter",
       "domain_slug": "finance",
       "date_posted": "2026-11-02 23:02:43",
       "skills": [],
@@ -7053,7 +7316,7 @@
     },
     {
       "job_id": "497a483d-c737-4f77-b2a1-776391a0f8cb",
-      "title": "Cleared & Government Headhunter",
+      "title": "Cleared & Government Recruiter",
       "domain_slug": "finance",
       "date_posted": "2026-11-02 20:44:53",
       "skills": [
@@ -7081,7 +7344,7 @@
     },
     {
       "job_id": "2e33074e-d2f4-4f58-9bb6-777ccc6dd638",
-      "title": "Finance & Accounting Headhunter",
+      "title": "Finance & Accounting Recruiter",
       "domain_slug": "finance",
       "date_posted": "2026-11-02 19:45:13",
       "skills": [
@@ -7109,7 +7372,7 @@
     },
     {
       "job_id": "bc1dbcdc-9685-4147-b504-2540ea9300ed",
-      "title": "Physician & Clinical Headhunter",
+      "title": "Physician & Clinical Recruiter",
       "domain_slug": "medicine",
       "date_posted": "2026-11-02 18:06:35",
       "skills": [
@@ -7137,7 +7400,7 @@
     },
     {
       "job_id": "894b570e-8408-4e50-a8ee-af302ee09f8c",
-      "title": "Legal Headhunter",
+      "title": "Legal Recruiter",
       "domain_slug": "law",
       "date_posted": "2026-11-02 17:43:44",
       "skills": [
@@ -7681,68 +7944,8 @@
       "referral_url": "https://jobs.micro1.ai/post/7feee246-52db-48df-880c-58a87bbc9c65?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "b41b55bc-97ef-473f-ad12-f7434a652fda",
-      "title": "Army Combat Operations Expert",
-      "domain_slug": "other",
-      "date_posted": "2026-10-24 07:38:25",
-      "skills": [
-        "army tactics",
-        "tactical operations",
-        "mission planning",
-        "weapons employment",
-        "operational decision-making",
-        "rules of engagement (roe)",
-        "law of armed conflict (loac)",
-        "scenario evaluation",
-        "written communication",
-        "attention to detail"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/b41b55bc-97ef-473f-ad12-f7434a652fda?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "fdc2913f-8c00-4a0e-b4dc-9cd9c500dd05",
-      "title": "Weapons Systems Operator",
-      "domain_slug": "other",
-      "date_posted": "2026-10-24 07:23:41",
-      "skills": [
-        "weapons systems operation",
-        "air defense systems",
-        "missile systems",
-        "naval combat systems",
-        "tactical aviation",
-        "scenario evaluation",
-        "operational realism assessment",
-        "rules of engagement (roe) knowledge",
-        "law of armed conflict (loac) knowledge",
-        "technical report writing",
-        "military operational procedures",
-        "tactical decision-making",
-        "identifying technical inaccuracies",
-        "clear written communication"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/fdc2913f-8c00-4a0e-b4dc-9cd9c500dd05?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "3afa60e3-4c33-4a5c-b6af-ca18270cc5b7",
-      "title": "Special Forces Operator",
+      "title": "Special Operations SME",
       "domain_slug": "other",
       "date_posted": "2026-10-24 07:15:27",
       "skills": [
@@ -7770,7 +7973,7 @@
     },
     {
       "job_id": "761ff1a6-68bf-4e45-8047-41f475c66823",
-      "title": "Fighter Pilot",
+      "title": "Military Aviation SME",
       "domain_slug": "other",
       "date_posted": "2026-10-24 07:09:03",
       "skills": [
@@ -8584,6 +8787,52 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/10b91117-cedd-42c0-a468-b056ad004ec3?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "90f04fad-832c-44b2-b942-311422a5841f",
+      "title": "Internal Medicine Hospitalist",
+      "domain_slug": "medicine",
+      "date_posted": "2026-10-10 01:44:59",
+      "skills": [
+        "Quality Assurance",
+        "CDI",
+        "Inpatient Medicine",
+        "Clinical Documentation",
+        "Internal Medicine"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 115,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 115.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/90f04fad-832c-44b2-b942-311422a5841f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "53c7be96-8120-4346-9b0d-ec8363614e08",
+      "title": "Pediatric Hospitalist",
+      "domain_slug": "medicine",
+      "date_posted": "2026-10-10 01:23:16",
+      "skills": [
+        "Quality Assurance",
+        "CDI",
+        "Inpatient Medicine",
+        "Clinical Documentation",
+        "Pediatrics"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 115,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 115.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/53c7be96-8120-4346-9b0d-ec8363614e08?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "c8cdec0c-76b7-40ae-9764-fb170200408a",
@@ -9510,31 +9759,6 @@
       "referral_url": "https://jobs.micro1.ai/post/01f86047-2c74-46bb-a6fc-a00e1be3dd5b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "c4289f4e-1884-4dd0-bdae-af3757d84daf",
-      "title": "Member of Technical Staff, Forward Deployed (US Gov)",
-      "domain_slug": "ai-machine-learning",
-      "date_posted": "2026-08-25 13:41:46",
-      "skills": [
-        "Python",
-        "LLM Systems",
-        "Data Pipelines",
-        "Distributed Systems"
-      ],
-      "hourly_min": 40,
-      "hourly_max": 60,
-      "monthly_min": "5000.00",
-      "monthly_max": "7000.00",
-      "yearly": {
-        "max": 350000,
-        "min": 200000
-      },
-      "pay_min": 200000.0,
-      "pay_max": 350000.0,
-      "pay_unit": "year",
-      "location_raw": "Hybrid - Washington, D.C.",
-      "referral_url": "https://jobs.micro1.ai/post/c4289f4e-1884-4dd0-bdae-af3757d84daf?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "15313f3d-5600-4d96-b45f-b8dfafbee976",
       "title": "   Gravador(a) de Vídeos com Smartphone",
       "domain_slug": "robotics",
@@ -9728,6 +9952,31 @@
       "pay_unit": "hour",
       "location_raw": "Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming.",
       "referral_url": "https://jobs.micro1.ai/post/0f435bd2-e7f0-4d24-9e32-de34b71c2a97?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "3c61d4a4-ed70-4915-a763-0839b09b8928",
+      "title": "Member of Technical Staff, Vulnerability Researcher",
+      "domain_slug": "cybersecurity",
+      "date_posted": "2026-07-20 16:13:57",
+      "skills": [
+        "Multi-Cloud Exploitation",
+        "Red Teaming",
+        "Strategic Remediation",
+        "Control Validation"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 400000,
+        "min": 240000
+      },
+      "pay_min": 240000.0,
+      "pay_max": 400000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/3c61d4a4-ed70-4915-a763-0839b09b8928?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "6a56a90b-6a8b-4f88-863e-378f334cb06d",
