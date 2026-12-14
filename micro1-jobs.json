@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:30:12Z",
+  "updated_at": "2026-12-14T20:30:03Z",
   "count": 444,
   "jobs": [
     {
@@ -1536,29 +1536,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote, US only",
       "referral_url": "https://jobs.micro1.ai/post/43b499bf-0047-4a67-ac37-a305c8646db7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "71fe9caa-5dd9-4deb-ad81-a21fa22d8997",
-      "title": "Gift & Membership Card Photo Collection Contributor",
-      "domain_slug": "robotics",
-      "date_posted": "2026-12-09 22:21:11",
-      "skills": [
-        "data entry",
-        "attention to detail",
-        "following instructions",
-        "digital communication",
-        "time management"
-      ],
-      "hourly_min": null,
-      "hourly_max": null,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": null,
-      "pay_max": null,
-      "pay_unit": null,
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/71fe9caa-5dd9-4deb-ad81-a21fa22d8997?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "1ced5129-9994-4722-bfb7-44752ea7106e",
@@ -7766,6 +7743,33 @@
       "referral_url": "https://jobs.micro1.ai/post/22682b99-ae27-4f3b-be90-188da60d44d2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "87b7c0e5-84ca-4d0f-aa7f-db24abf3bb20",
+      "title": "Emergency Medicine Physician",
+      "domain_slug": "medicine",
+      "date_posted": "2026-11-11 13:25:11",
+      "skills": [
+        "emergency medicine",
+        "acute care assessment",
+        "clinical decision-making",
+        "medical information evaluation",
+        "analytical skills",
+        "attention to detail",
+        "clear written communication",
+        "ai training feedback",
+        "medical content review"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 90,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 90.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/87b7c0e5-84ca-4d0f-aa7f-db24abf3bb20?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "7fd100a0-19a0-4c5d-9cc0-d690ed3df112",
       "title": "Legal Expert (Litigation & Disputes)",
       "domain_slug": "law",
@@ -8450,7 +8454,7 @@
     },
     {
       "job_id": "f8a26c82-1526-4939-aaa2-bc94a321c16f",
-      "title": "Software Engineering Headhunter",
+      "title": "Software Engineering Recruiter",
       "domain_slug": "finance",
       "date_posted": "2026-11-02 21:12:27",
       "skills": [
