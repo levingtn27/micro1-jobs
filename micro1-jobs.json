@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T08:30:05Z",
-  "count": 436,
+  "updated_at": "2026-12-14T12:30:04Z",
+  "count": 437,
   "jobs": [
     {
       "job_id": "d3772eed-33ab-404e-b149-772de1d21bf3",
@@ -7584,6 +7584,31 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/6c5c8f87-fcbd-4535-b954-44d66eaff075?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "92adefba-ef8c-4d8f-8eee-ed78c1c663b8",
+      "title": "Software Engineer (Staff), Financial Platform & Infra",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-11-13 09:15:46",
+      "skills": [
+        "Financial Systems Architecture & 0-to-1 Engineering",
+        "Payments Infrastructure & Global Money Movement",
+        "Financial Data Integrity",
+        "Distributed Systems Reliability & Technical Ownership"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 500000,
+        "min": 350000
+      },
+      "pay_min": 350000.0,
+      "pay_max": 500000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/92adefba-ef8c-4d8f-8eee-ed78c1c663b8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "22682b99-ae27-4f3b-be90-188da60d44d2",
