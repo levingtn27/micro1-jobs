@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T04:30:06Z",
-  "count": 434,
+  "updated_at": "2026-12-14T08:30:05Z",
+  "count": 436,
   "jobs": [
     {
       "job_id": "d3772eed-33ab-404e-b149-772de1d21bf3",
@@ -8084,6 +8084,29 @@
       "referral_url": "https://jobs.micro1.ai/post/98885f6c-0276-4d24-a965-76f7520a8975?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "23e1f9ab-ca69-46a4-95a0-f780a96d6cf0",
+      "title": "Tax Preparer, Individual Income Tax (Form 1040), TY2025 (EA/CPA)",
+      "domain_slug": "law",
+      "date_posted": "2026-11-05 01:15:16",
+      "skills": [
+        "individual income tax preparation (form 1040)",
+        "tax law expertise (ty2025 rules)",
+        "complex return preparation (schedule c, k-1s, investments, credits)",
+        "federal tax computation and analysis",
+        "written communication (clarity, objectivity, reproducibility)"
+      ],
+      "hourly_min": 30,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 30.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "US, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/23e1f9ab-ca69-46a4-95a0-f780a96d6cf0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "ab1ebb4a-5a7a-44c3-81e2-226bbcf2ff74",
       "title": "Graphic Designer",
       "domain_slug": "arts-design",
@@ -9435,6 +9458,26 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/1fdcfc88-24fa-4378-9e5a-2ca0ac983f8e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "c3af6520-9ea8-4717-b8c6-2b9dee8ee470",
+      "title": "Education Practitioner - Learning & Assessment Specialist",
+      "domain_slug": "education",
+      "date_posted": "2026-10-15 04:52:00",
+      "skills": [
+        "instructional designers",
+        "educators"
+      ],
+      "hourly_min": 90,
+      "hourly_max": 130,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 90.0,
+      "pay_max": 130.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote - USA Preferred",
+      "referral_url": "https://jobs.micro1.ai/post/c3af6520-9ea8-4717-b8c6-2b9dee8ee470?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "d484ab8c-eb8b-4b2f-b742-3d00719ca143",
