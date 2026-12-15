@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T16:30:28Z",
-  "count": 460,
+  "updated_at": "2026-12-15T20:30:09Z",
+  "count": 464,
   "jobs": [
     {
       "job_id": "1ff7f1c5-8471-458f-ae38-fd67a64de747",
@@ -268,6 +268,26 @@
       "pay_unit": "hour",
       "location_raw": "United States, Remote",
       "referral_url": "https://jobs.micro1.ai/post/4a0fb935-8233-443f-894a-0df922780fe6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "68933ca6-9136-46b7-b415-6c228a45a7a8",
+      "title": "US Taxpayer - Paid Data  Opportunity",
+      "domain_slug": "generalist",
+      "date_posted": "2026-12-15 06:36:17",
+      "skills": [
+        "TaxPayer",
+        "Adobe Illustrator"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": null,
+      "pay_max": null,
+      "pay_unit": null,
+      "location_raw": "Remote, US only",
+      "referral_url": "https://jobs.micro1.ai/post/68933ca6-9136-46b7-b415-6c228a45a7a8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "b5c8db0a-2baa-44f0-b00b-19d768c5496f",
@@ -8247,6 +8267,34 @@
       "referral_url": "https://jobs.micro1.ai/post/ff8a1e9d-e311-4cae-a30c-2d6de88401b0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "e5a0105a-1535-4ea8-97ff-d6ff43441e42",
+      "title": "Software Engineer - Backend",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-11-11 13:07:39",
+      "skills": [
+        "Python3",
+        "JAVA",
+        "Rust",
+        "Algorithms",
+        "Basics C++",
+        "Typescript",
+        "bug fixing",
+        "feature implementation",
+        "codebase refactoring",
+        "performance optimization"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 100,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 100.0,
+      "pay_unit": "hour",
+      "location_raw": "Fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/e5a0105a-1535-4ea8-97ff-d6ff43441e42?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "7fd100a0-19a0-4c5d-9cc0-d690ed3df112",
       "title": "Legal Expert (Litigation & Disputes)",
       "domain_slug": "law",
@@ -11561,6 +11609,48 @@
       "pay_unit": "hour",
       "location_raw": "Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming.",
       "referral_url": "https://jobs.micro1.ai/post/204600bf-1abe-4ab0-a474-cd2264999149?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "462ba1b8-b788-417c-89f4-c6acdce123fe",
+      "title": "Backend Engineer",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-04-17 11:08:35",
+      "skills": [
+        "Python",
+        "JAVA",
+        "FastAPI"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 110,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 110.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/462ba1b8-b788-417c-89f4-c6acdce123fe?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "f55c5e8b-d0e2-427c-b84f-7642e66e263f",
+      "title": "Backend C#/.NET Developer ",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-04-17 10:33:58",
+      "skills": [
+        "C#",
+        ".NET",
+        "MySQL"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 110,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 110.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/f55c5e8b-d0e2-427c-b84f-7642e66e263f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "ad04ab64-b3b2-45ba-9d89-508f8e77dc5a",
