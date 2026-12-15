@@ -1,7 +1,32 @@
 {
-  "updated_at": "2026-12-15T00:30:04Z",
-  "count": 442,
+  "updated_at": "2026-12-15T04:30:04Z",
+  "count": 440,
   "jobs": [
+    {
+      "job_id": "10f29710-4367-44b0-8b0d-0386baec73a0",
+      "title": "Product Owner",
+      "domain_slug": "sales-marketing",
+      "date_posted": "2026-12-15 02:45:47",
+      "skills": [
+        "Product Management (0-to-1)",
+        "Enterprise AI Agents",
+        "AI Evaluation & Optimization",
+        "Enterprise Product Strategy & GTM"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 350000,
+        "min": 250000
+      },
+      "pay_min": 250000.0,
+      "pay_max": 350000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/10f29710-4367-44b0-8b0d-0386baec73a0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "d1dac21b-632e-4403-9383-bee5830ecdac",
       "title": "Foreign Language Education Specialist",
@@ -8982,31 +9007,6 @@
       "referral_url": "https://jobs.micro1.ai/post/f0a479de-d301-42c3-93ec-b68b0074ce6e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "57f7606f-5b4f-42a5-af38-e4b148f2c06a",
-      "title": "Paid Photo Contributor Opportunity (Egypt-based)",
-      "domain_slug": "robotics",
-      "date_posted": "2026-10-26 08:43:53",
-      "skills": [
-        "digital photography",
-        "video recording",
-        "attention to detail",
-        "following instructions",
-        "independent work",
-        "image and video quality assessment",
-        "issue reporting"
-      ],
-      "hourly_min": null,
-      "hourly_max": null,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": null,
-      "pay_max": null,
-      "pay_unit": null,
-      "location_raw": "Egypt, Remote",
-      "referral_url": "https://jobs.micro1.ai/post/57f7606f-5b4f-42a5-af38-e4b148f2c06a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "00ad74df-491a-4327-a38c-5dc7d484ad77",
       "title": "Finance & Accounting Expert",
       "domain_slug": "finance",
@@ -10154,56 +10154,6 @@
       "pay_unit": "hour",
       "location_raw": "United States, Remote",
       "referral_url": "https://jobs.micro1.ai/post/865bada5-304f-4f28-aa8d-5b0331975b16?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "15258a67-70c6-418b-aabc-af3bb643a336",
-      "title": "Paid Photo Contributor Opportunity (Alaska-based)",
-      "domain_slug": "robotics",
-      "date_posted": "2026-10-07 14:05:59",
-      "skills": [
-        "digital photography",
-        "video recording",
-        "attention to detail",
-        "following instructions",
-        "independent work",
-        "image and video quality assessment",
-        "issue reporting"
-      ],
-      "hourly_min": null,
-      "hourly_max": null,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": null,
-      "pay_max": null,
-      "pay_unit": null,
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/15258a67-70c6-418b-aabc-af3bb643a336?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "6fb2682b-0443-47ad-a9e4-dc56e26d053b",
-      "title": "Paid Photo Contributor Opportunity (Hawaii-based)",
-      "domain_slug": "robotics",
-      "date_posted": "2026-10-07 14:04:56",
-      "skills": [
-        "digital photography",
-        "video recording",
-        "attention to detail",
-        "following instructions",
-        "independent work",
-        "image and video quality assessment",
-        "issue reporting"
-      ],
-      "hourly_min": null,
-      "hourly_max": null,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": null,
-      "pay_max": null,
-      "pay_unit": null,
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/6fb2682b-0443-47ad-a9e4-dc56e26d053b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "a8f35a98-fde1-4a09-97dd-4a1d0dbcefbc",
