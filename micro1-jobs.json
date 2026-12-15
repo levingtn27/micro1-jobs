@@ -1,7 +1,274 @@
 {
-  "updated_at": "2026-12-15T12:30:02Z",
-  "count": 446,
+  "updated_at": "2026-12-15T16:30:28Z",
+  "count": 460,
   "jobs": [
+    {
+      "job_id": "1ff7f1c5-8471-458f-ae38-fd67a64de747",
+      "title": "Band Members (South Africa)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-15 16:06:38",
+      "skills": [
+        "iPhone",
+        "Apple Computer",
+        "Instruments",
+        "Music",
+        "Bands"
+      ],
+      "hourly_min": 21,
+      "hourly_max": 25,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 21.0,
+      "pay_max": 25.0,
+      "pay_unit": "hour",
+      "location_raw": "South Africa, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/1ff7f1c5-8471-458f-ae38-fd67a64de747?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "d7f591ab-42fb-4d15-aba9-f6cdffd8e39a",
+      "title": "Band Members (Mexico)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-15 16:05:13",
+      "skills": [
+        "iPhone",
+        "Apple Computer",
+        "Instruments",
+        "Music",
+        "Bands"
+      ],
+      "hourly_min": 21,
+      "hourly_max": 25,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 21.0,
+      "pay_max": 25.0,
+      "pay_unit": "hour",
+      "location_raw": "Mexico, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/d7f591ab-42fb-4d15-aba9-f6cdffd8e39a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "3340093b-e2eb-4c07-9c48-19acf65c0f12",
+      "title": "Band Members (Asia)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-15 16:03:02",
+      "skills": [
+        "iPhone",
+        "Apple Computer",
+        "Instruments",
+        "Music",
+        "Bands"
+      ],
+      "hourly_min": 21,
+      "hourly_max": 25,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 21.0,
+      "pay_max": 25.0,
+      "pay_unit": "hour",
+      "location_raw": "Asia, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/3340093b-e2eb-4c07-9c48-19acf65c0f12?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "4708b1ce-df8f-40cc-829e-e0f516faa429",
+      "title": "Band Members (Europe)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-15 15:52:18",
+      "skills": [
+        "iPhone",
+        "Apple Computer",
+        "Instruments",
+        "Music",
+        "Bands"
+      ],
+      "hourly_min": 30,
+      "hourly_max": 40,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 30.0,
+      "pay_max": 40.0,
+      "pay_unit": "hour",
+      "location_raw": "Europe, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/4708b1ce-df8f-40cc-829e-e0f516faa429?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "ecb24cac-ebb3-43e1-ac83-dbe8679725de",
+      "title": "Astronomy/Astrophysics Expert",
+      "domain_slug": "other",
+      "date_posted": "2026-12-15 15:22:47",
+      "skills": [
+        "Python",
+        "Astronomy/Astrophysics"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/ecb24cac-ebb3-43e1-ac83-dbe8679725de?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "ca1509f9-09f9-40ef-8507-aefdbe730d49",
+      "title": "Band Members (United States)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-15 14:45:52",
+      "skills": [
+        "iPhone",
+        "Apple Computer",
+        "Instruments",
+        "Music",
+        "Bands"
+      ],
+      "hourly_min": 30,
+      "hourly_max": 40,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 30.0,
+      "pay_max": 40.0,
+      "pay_unit": "hour",
+      "location_raw": "United States, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/ca1509f9-09f9-40ef-8507-aefdbe730d49?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "30f3ef77-2a98-420d-ba52-b37102df77d5",
+      "title": "Musician (Mexico)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-15 14:43:34",
+      "skills": [
+        "iPhone",
+        "Apple Computer",
+        "Instruments",
+        "Music"
+      ],
+      "hourly_min": 21,
+      "hourly_max": 25,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 21.0,
+      "pay_max": 25.0,
+      "pay_unit": "hour",
+      "location_raw": "Mexico, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/30f3ef77-2a98-420d-ba52-b37102df77d5?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "508bf01c-cac7-4900-bb99-1d7d7fdd1d4f",
+      "title": "Musician (South Africa)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-15 14:35:41",
+      "skills": [
+        "iPhone",
+        "Apple Computer",
+        "Instruments",
+        "Music"
+      ],
+      "hourly_min": 21,
+      "hourly_max": 25,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 21.0,
+      "pay_max": 25.0,
+      "pay_unit": "hour",
+      "location_raw": "South Africa, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/508bf01c-cac7-4900-bb99-1d7d7fdd1d4f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "f6cc6edf-749c-4a6a-be67-2f8f19fb5cce",
+      "title": "Musician (Asia)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-15 14:28:45",
+      "skills": [
+        "iPhone",
+        "Apple Computer",
+        "Instruments",
+        "Music"
+      ],
+      "hourly_min": 21,
+      "hourly_max": 25,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 21.0,
+      "pay_max": 25.0,
+      "pay_unit": "hour",
+      "location_raw": "Asia, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/f6cc6edf-749c-4a6a-be67-2f8f19fb5cce?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "82a6e637-08cb-400e-ae95-f1b9f17c5d4b",
+      "title": "Sr. GPU Programmer ",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-12-15 14:23:36",
+      "skills": [
+        "CUDA",
+        "WebGPU",
+        "GLSL",
+        "C++"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/82a6e637-08cb-400e-ae95-f1b9f17c5d4b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "e04de6c3-a68e-4d6c-8bf8-5ee83ebbeaee",
+      "title": "Musician (Europe)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-15 14:23:29",
+      "skills": [
+        "iPhone",
+        "Apple Computer",
+        "Instruments",
+        "Music"
+      ],
+      "hourly_min": 30,
+      "hourly_max": 40,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 30.0,
+      "pay_max": 40.0,
+      "pay_unit": "hour",
+      "location_raw": "Europe, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/e04de6c3-a68e-4d6c-8bf8-5ee83ebbeaee?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "4a0fb935-8233-443f-894a-0df922780fe6",
+      "title": "Musician (United States)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-15 14:14:01",
+      "skills": [
+        "iPhone",
+        "Apple Computer",
+        "Instruments",
+        "Music"
+      ],
+      "hourly_min": 30,
+      "hourly_max": 40,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 30.0,
+      "pay_max": 40.0,
+      "pay_unit": "hour",
+      "location_raw": "United States, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/4a0fb935-8233-443f-894a-0df922780fe6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "b5c8db0a-2baa-44f0-b00b-19d768c5496f",
       "title": "Automotive Design Lead, Machined Parts and GD&T ",
@@ -95,6 +362,118 @@
       "pay_unit": "year",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/10f29710-4367-44b0-8b0d-0386baec73a0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "a6b1784f-1f9b-452c-b30a-0a298afed656",
+      "title": "Singer (South Africa)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-14 21:59:47",
+      "skills": [
+        "Singing",
+        "Vocals",
+        "iPhone",
+        "Apple Computer",
+        "Spanish"
+      ],
+      "hourly_min": 21,
+      "hourly_max": 25,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 21.0,
+      "pay_max": 25.0,
+      "pay_unit": "hour",
+      "location_raw": "South Africa, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/a6b1784f-1f9b-452c-b30a-0a298afed656?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "42888a31-a1e1-4d11-a7e4-f01caf6fd185",
+      "title": "Singer (Asia)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-14 21:57:40",
+      "skills": [
+        "Singing",
+        "Vocals",
+        "iPhone",
+        "Apple Computer"
+      ],
+      "hourly_min": 21,
+      "hourly_max": 25,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 21.0,
+      "pay_max": 25.0,
+      "pay_unit": "hour",
+      "location_raw": "Asia, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/42888a31-a1e1-4d11-a7e4-f01caf6fd185?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "fd0f8643-6d5e-4747-9696-ae0e925edf5c",
+      "title": "Singer (Europe)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-14 21:52:19",
+      "skills": [
+        "Singing",
+        "Vocals",
+        "iPhone",
+        "Apple Computer"
+      ],
+      "hourly_min": 30,
+      "hourly_max": 40,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 30.0,
+      "pay_max": 40.0,
+      "pay_unit": "hour",
+      "location_raw": "Europe, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/fd0f8643-6d5e-4747-9696-ae0e925edf5c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "3a5aff92-afc2-4165-b337-70e7476c3cfa",
+      "title": "Singer (Mexico)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-14 21:46:19",
+      "skills": [
+        "Singing",
+        "Vocals",
+        "iPhone",
+        "Apple Computer",
+        "Spanish"
+      ],
+      "hourly_min": 21,
+      "hourly_max": 25,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 21.0,
+      "pay_max": 25.0,
+      "pay_unit": "hour",
+      "location_raw": "Mexico, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/3a5aff92-afc2-4165-b337-70e7476c3cfa?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "f65068cd-4310-406e-9943-3f847faa01a6",
+      "title": "Singer (United States)",
+      "domain_slug": "language-audio",
+      "date_posted": "2026-12-14 21:03:15",
+      "skills": [
+        "Singing",
+        "Vocals",
+        "iPhone",
+        "Apple Computer"
+      ],
+      "hourly_min": 30,
+      "hourly_max": 40,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 30.0,
+      "pay_max": 40.0,
+      "pay_unit": "hour",
+      "location_raw": "United States, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/f65068cd-4310-406e-9943-3f847faa01a6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "d1dac21b-632e-4403-9383-bee5830ecdac",
@@ -270,29 +649,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/9c08e66a-800a-45e1-9a82-20744fc33a6a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "4baa1b2f-b55d-4e1b-a4ff-b710f8b2bb9a",
-      "title": "Legal Expert (Real Estate Law)",
-      "domain_slug": "other",
-      "date_posted": "2026-12-13 21:36:25",
-      "skills": [
-        "Real Estate Law",
-        "Commercial Leasing",
-        "Contract Drafting",
-        "Land Use",
-        "Legal Research"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/4baa1b2f-b55d-4e1b-a4ff-b710f8b2bb9a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "899dfb10-ad77-4cf1-beac-fd696cd94bb0",
@@ -6782,28 +7138,6 @@
       "referral_url": "https://jobs.micro1.ai/post/a0ad851b-9953-4630-a348-334ce7f4234f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "32f53086-51ef-4e17-8865-0b8f0bf8a6fa",
-      "title": "GPU Programming Software Engineer",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-11-20 16:36:06",
-      "skills": [
-        "CUDA",
-        "WebGPU",
-        "GLSL",
-        "C++"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/32f53086-51ef-4e17-8865-0b8f0bf8a6fa?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "76b0e621-b4f4-4fa4-bd7b-c4fe96f96610",
       "title": "CUDA Engineering Expert",
       "domain_slug": "software-engineering",
@@ -7199,7 +7533,7 @@
     },
     {
       "job_id": "e4103061-f0e7-49a2-8fb2-e1a81e762cd0",
-      "title": "Generalist AI trainer (Visual Evaluator)",
+      "title": "Generalist AI trainer ",
       "domain_slug": "generalist",
       "date_posted": "2026-11-17 16:28:32",
       "skills": [
@@ -8282,33 +8616,6 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/8f4f015b-1e88-4b4a-b66b-fb4a3d78b13a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "3cc943d0-b584-42ea-8342-3e5f77f9504f",
-      "title": "Generalist",
-      "domain_slug": "arts-design",
-      "date_posted": "2026-11-06 23:54:16",
-      "skills": [
-        "image data annotation",
-        "attention to detail",
-        "written and verbal communication",
-        "remote collaboration",
-        "annotation tools",
-        "quality assurance",
-        "documentation",
-        "adaptability",
-        "time management"
-      ],
-      "hourly_min": 21,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 21.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, United States only",
-      "referral_url": "https://jobs.micro1.ai/post/3cc943d0-b584-42ea-8342-3e5f77f9504f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "cf110600-66a3-4af3-841c-1304a747f929",
