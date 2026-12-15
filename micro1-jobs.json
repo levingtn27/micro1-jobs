@@ -1,7 +1,76 @@
 {
-  "updated_at": "2026-12-15T04:30:04Z",
-  "count": 440,
+  "updated_at": "2026-12-15T08:30:11Z",
+  "count": 446,
   "jobs": [
+    {
+      "job_id": "b5c8db0a-2baa-44f0-b00b-19d768c5496f",
+      "title": "Automotive Design Lead, Machined Parts and GD&T ",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-12-15 06:13:58",
+      "skills": [
+        "Mechanical Design",
+        "CNC Part Design",
+        "GD&T",
+        "SolidWorks",
+        "Automotive"
+      ],
+      "hourly_min": 100,
+      "hourly_max": 200,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 100.0,
+      "pay_max": 200.0,
+      "pay_unit": "hour",
+      "location_raw": "Fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/b5c8db0a-2baa-44f0-b00b-19d768c5496f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "c8d7cd3e-29fd-4f75-882f-92274b9012f2",
+      "title": "General Physician",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-15 05:05:19",
+      "skills": [
+        "Clinical record interpretation",
+        "Form-to-source verification",
+        "Clinical reasoning under ambiguity",
+        "Medical terminology and coding",
+        "Guideline adherence"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 100,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 100.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote (US)",
+      "referral_url": "https://jobs.micro1.ai/post/c8d7cd3e-29fd-4f75-882f-92274b9012f2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "1aba2345-cb93-4dc8-be45-c461a9c9c15b",
+      "title": "CDI Specialist",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-15 04:53:35",
+      "skills": [
+        "Clinical chart review",
+        "Compliant query writing",
+        "MS-DRG and CC/MCC knowledge",
+        "ICD-10-CM coding specificity",
+        "Clinical validation"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 70,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 70.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote (US)",
+      "referral_url": "https://jobs.micro1.ai/post/1aba2345-cb93-4dc8-be45-c461a9c9c15b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "10f29710-4367-44b0-8b0d-0386baec73a0",
       "title": "Product Owner",
@@ -7739,6 +7808,34 @@
       "referral_url": "https://jobs.micro1.ai/post/22682b99-ae27-4f3b-be90-188da60d44d2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "c05fd04c-2a07-44b0-973c-9271f7f4d5d2",
+      "title": "Medical Doctor",
+      "domain_slug": "medicine",
+      "date_posted": "2026-11-11 13:36:42",
+      "skills": [
+        "medical knowledge",
+        "clinical reasoning",
+        "analytical skills",
+        "attention to detail",
+        "evidence-based medicine",
+        "critical assessment",
+        "clear communication",
+        "medical information evaluation",
+        "ai training support",
+        "feedback provision"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 90,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 40.0,
+      "pay_max": 90.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote, worldwide",
+      "referral_url": "https://jobs.micro1.ai/post/c05fd04c-2a07-44b0-973c-9271f7f4d5d2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "87b7c0e5-84ca-4d0f-aa7f-db24abf3bb20",
       "title": "Emergency Medicine Physician",
       "domain_slug": "medicine",
@@ -7764,6 +7861,56 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/87b7c0e5-84ca-4d0f-aa7f-db24abf3bb20?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "d6e056af-2b3b-4e7c-bfac-4da0c473f551",
+      "title": "Radiologist",
+      "domain_slug": "medicine",
+      "date_posted": "2026-11-11 13:14:59",
+      "skills": [
+        "radiology",
+        "diagnostic imaging",
+        "clinical decision-making",
+        "medical content evaluation",
+        "analytical skills",
+        "attention to detail",
+        "critical thinking",
+        "clear communication",
+        "ai training support"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 90,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 90.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/d6e056af-2b3b-4e7c-bfac-4da0c473f551?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "ff8a1e9d-e311-4cae-a30c-2d6de88401b0",
+      "title": "Family Medicine Physician",
+      "domain_slug": "medicine",
+      "date_posted": "2026-11-11 13:11:09",
+      "skills": [
+        "clinical reasoning",
+        "primary care",
+        "medical content evaluation",
+        "analytical skills",
+        "attention to detail"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 35,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 35.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote, worldwide",
+      "referral_url": "https://jobs.micro1.ai/post/ff8a1e9d-e311-4cae-a30c-2d6de88401b0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "7fd100a0-19a0-4c5d-9cc0-d690ed3df112",
