@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-16T12:30:06Z",
-  "count": 448,
+  "updated_at": "2026-12-16T16:30:03Z",
+  "count": 449,
   "jobs": [
+    {
+      "job_id": "adfc1ac5-60c6-4976-93f2-9dfac654a41b",
+      "title": "Robotics Data Collection Specialist (U.S Based)",
+      "domain_slug": "robotics",
+      "date_posted": "2026-12-16 13:02:33",
+      "skills": [
+        "field data collection",
+        "video recording equipment operation",
+        "troubleshooting technical equipment",
+        "detail orientation",
+        "written and verbal communication",
+        "adaptability",
+        "documentation",
+        "equipment setup and handling",
+        "following detailed instructions"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 40,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 40.0,
+      "pay_unit": "hour",
+      "location_raw": "San Jose, CA area",
+      "referral_url": "https://jobs.micro1.ai/post/adfc1ac5-60c6-4976-93f2-9dfac654a41b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "1acf4c88-0465-478a-9f26-5a1c6be1a6af",
       "title": "Remote Business Analyst, Excel and Forecasting (US)",
