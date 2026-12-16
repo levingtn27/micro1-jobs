@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T16:30:03Z",
-  "count": 449,
+  "updated_at": "2026-12-16T20:30:07Z",
+  "count": 452,
   "jobs": [
     {
       "job_id": "adfc1ac5-60c6-4976-93f2-9dfac654a41b",
@@ -7838,6 +7838,77 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/539bd8bc-374f-4c75-bf03-0648c3b9c47d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "6051f146-9e74-44ba-bd0e-6558aab95afa",
+      "title": "Physics Expert (Gravity and Holography)",
+      "domain_slug": "sciences-research",
+      "date_posted": "2026-11-14 10:10:18",
+      "skills": [
+        "General Relativity",
+        "Cosmology",
+        "Holography",
+        "Quantum Field Theory",
+        "String Theory",
+        "LaTeX"
+      ],
+      "hourly_min": 100,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 100.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/6051f146-9e74-44ba-bd0e-6558aab95afa?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "72c41508-c619-471f-acb1-3ea0c5231254",
+      "title": "Physics Expert (Quantum Optics and Atomic Physics)",
+      "domain_slug": "sciences-research",
+      "date_posted": "2026-11-14 09:26:27",
+      "skills": [
+        "Quantum Optics",
+        "Atomic Physics",
+        "Quantum Sensing",
+        "Optical Lattices",
+        "Laser Physics",
+        "LaTeX"
+      ],
+      "hourly_min": 100,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 100.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/72c41508-c619-471f-acb1-3ea0c5231254?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "94cc73a6-b8fe-496a-a8ad-4a3466db76f4",
+      "title": "Physics Expert (PhD / Postdoc)",
+      "domain_slug": "sciences-research",
+      "date_posted": "2026-11-14 08:56:46",
+      "skills": [
+        "Physics",
+        "Theoretical Physics",
+        "Mathematical Physics",
+        "Quantum Physics",
+        "LaTeX"
+      ],
+      "hourly_min": 100,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 100.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/94cc73a6-b8fe-496a-a8ad-4a3466db76f4?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "92adefba-ef8c-4d8f-8eee-ed78c1c663b8",
