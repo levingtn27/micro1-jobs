@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T08:30:04Z",
-  "count": 446,
+  "updated_at": "2026-12-16T12:30:06Z",
+  "count": 448,
   "jobs": [
     {
       "job_id": "1acf4c88-0465-478a-9f26-5a1c6be1a6af",
@@ -8342,6 +8342,56 @@
       "pay_unit": "year",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/20d7f8c6-344c-4e71-a5ea-7ee3ba74ce18?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "2038a36e-a29d-4beb-a3de-f7267488573f",
+      "title": "Member of Technical Staff, Cortex Lab (applied AI research)",
+      "domain_slug": "ai-machine-learning",
+      "date_posted": "2026-11-07 21:57:52",
+      "skills": [
+        "AI Agent Evaluation & Benchmark Design",
+        "Python & Research Engineering",
+        "Agent Failure Analysis & Experimentation",
+        "LLM & Agentic Systems"
+      ],
+      "hourly_min": 100,
+      "hourly_max": 130,
+      "monthly_min": "20000.00",
+      "monthly_max": "25000.00",
+      "yearly": {
+        "max": 1200000,
+        "min": 600000
+      },
+      "pay_min": 600000.0,
+      "pay_max": 1200000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/2038a36e-a29d-4beb-a3de-f7267488573f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "922fc5ce-a7d1-4cca-ba9e-aa1bcd5f4286",
+      "title": "Member of Technical Staff, Realm Lab (frontier AI research)",
+      "domain_slug": "ai-machine-learning",
+      "date_posted": "2026-11-07 21:47:51",
+      "skills": [
+        "LLM Evaluation & Benchmark Design",
+        "Python & ML Engineering",
+        "Reinforcement Learning & Agentic Systems",
+        "Model Failure Analysis & Research Methodology"
+      ],
+      "hourly_min": 100,
+      "hourly_max": 130,
+      "monthly_min": "20000.00",
+      "monthly_max": "25000.00",
+      "yearly": {
+        "max": 2000000,
+        "min": 600000
+      },
+      "pay_min": 600000.0,
+      "pay_max": 2000000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/922fc5ce-a7d1-4cca-ba9e-aa1bcd5f4286?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "fc5ff2a7-42c3-47dc-b313-122ff814d9ee",
