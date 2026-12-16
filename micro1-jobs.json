@@ -1,7 +1,74 @@
 {
-  "updated_at": "2026-12-15T20:30:09Z",
-  "count": 464,
+  "updated_at": "2026-12-16T00:30:15Z",
+  "count": 445,
   "jobs": [
+    {
+      "job_id": "b40de294-3c26-4b29-bb85-29d98e9c0e85",
+      "title": "Registered Nurse (Mexico)",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-15 22:56:28",
+      "skills": [
+        "Care coordination",
+        "Clinical triage",
+        "Clinical judgment",
+        "Healthcare system navigation",
+        "Clinical writing"
+      ],
+      "hourly_min": 70,
+      "hourly_max": 83,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 70.0,
+      "pay_max": 83.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote (Mexico)",
+      "referral_url": "https://jobs.micro1.ai/post/b40de294-3c26-4b29-bb85-29d98e9c0e85?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "49260d03-8588-4864-b045-2b24b49487e9",
+      "title": "Registered Nurse (US)",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-15 22:50:38",
+      "skills": [
+        "Care coordination",
+        "Clinical triage",
+        "Clinical judgment",
+        "Healthcare system navigation",
+        "Clinical writing"
+      ],
+      "hourly_min": 100,
+      "hourly_max": 128,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 100.0,
+      "pay_max": 128.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote (US)",
+      "referral_url": "https://jobs.micro1.ai/post/49260d03-8588-4864-b045-2b24b49487e9?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "1bb4feaf-73ac-488a-b0ce-df0886a3eb8a",
+      "title": "AFSIM Engineer",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-12-15 21:52:35",
+      "skills": [
+        "Python",
+        "C#",
+        "CI/CD"
+      ],
+      "hourly_min": 120,
+      "hourly_max": 250,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 120.0,
+      "pay_max": 250.0,
+      "pay_unit": "hour",
+      "location_raw": "Hybrid from Washington, D.C.",
+      "referral_url": "https://jobs.micro1.ai/post/1bb4feaf-73ac-488a-b0ce-df0886a3eb8a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "1ff7f1c5-8471-458f-ae38-fd67a64de747",
       "title": "Band Members (South Africa)",
@@ -7696,117 +7763,6 @@
       "referral_url": "https://jobs.micro1.ai/post/a9390089-b803-4bb8-b331-464dbee77842?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "cf351411-3ea6-400b-ae57-369d9b2884c5",
-      "title": "ML Engineer ",
-      "domain_slug": "ai-machine-learning",
-      "date_posted": "2026-11-16 19:14:58",
-      "skills": [
-        "Machine Learning"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/cf351411-3ea6-400b-ae57-369d9b2884c5?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "bf94339a-4c13-4562-a645-bf7e47e6ed99",
-      "title": "French Language Expert (Belgium and Switzerland)",
-      "domain_slug": "language-audio",
-      "date_posted": "2026-11-16 17:47:47",
-      "skills": [
-        "French",
-        "Linguistics",
-        "Transcription",
-        "FrenchTeaching",
-        "Dialect"
-      ],
-      "hourly_min": 16,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 16.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "Belgium or Switzerland, Remote",
-      "referral_url": "https://jobs.micro1.ai/post/bf94339a-4c13-4562-a645-bf7e47e6ed99?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "a5b9de19-aa08-4b4f-ae5f-55dd5588d33a",
-      "title": "French Language Expert (Canada)",
-      "domain_slug": "language-audio",
-      "date_posted": "2026-11-16 17:31:09",
-      "skills": [
-        "Canadian French",
-        "French",
-        "Linguistics",
-        "Transcription",
-        "French Teaching"
-      ],
-      "hourly_min": 16,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 16.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "Canada, Remote",
-      "referral_url": "https://jobs.micro1.ai/post/a5b9de19-aa08-4b4f-ae5f-55dd5588d33a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "ddcdd544-5643-4cbf-8b01-08a083d4ec36",
-      "title": "French Language Expert (France)",
-      "domain_slug": "language-audio",
-      "date_posted": "2026-11-16 17:20:05",
-      "skills": [
-        "French",
-        "Dialect",
-        "Linguistics",
-        "Transcription",
-        "French Teaching"
-      ],
-      "hourly_min": 16,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 16.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "France, Remote",
-      "referral_url": "https://jobs.micro1.ai/post/ddcdd544-5643-4cbf-8b01-08a083d4ec36?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "12a7895e-f1d8-4831-bf45-47a5d4fced8b",
-      "title": "Portuguese Language Expert (Portugal)",
-      "domain_slug": "language-audio",
-      "date_posted": "2026-11-16 17:09:45",
-      "skills": [
-        "Portuguese",
-        "Dialect",
-        "Linguistics",
-        "Transcription",
-        "Portuguese Teaching"
-      ],
-      "hourly_min": 16,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 16.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "Portugal, Remote",
-      "referral_url": "https://jobs.micro1.ai/post/12a7895e-f1d8-4831-bf45-47a5d4fced8b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "539bd8bc-374f-4c75-bf03-0648c3b9c47d",
       "title": "PhysioNet Competitor (Biomedical Signal Processing & ML)",
       "domain_slug": "applied-engineering",
@@ -7826,293 +7782,6 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/539bd8bc-374f-4c75-bf03-0648c3b9c47d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "ef804d87-812e-4f58-ab40-768af005ae11",
-      "title": "Competitive Data Scientist (Kaggle)",
-      "domain_slug": "ai-machine-learning",
-      "date_posted": "2026-11-16 16:32:21",
-      "skills": [
-        "ML Engineering",
-        "Data Science",
-        "Mathematics",
-        "Coding"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/ef804d87-812e-4f58-ab40-768af005ae11?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "fe5f2aeb-ec81-4511-8309-9ae96bab37f6",
-      "title": "Aerodynamics Expert ",
-      "domain_slug": "other",
-      "date_posted": "2026-11-16 16:28:21",
-      "skills": [
-        "Python",
-        "Aerodynamics"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/fe5f2aeb-ec81-4511-8309-9ae96bab37f6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "9b4ec396-e531-477e-b879-67ed14ecff4f",
-      "title": "Hardware Expert",
-      "domain_slug": "other",
-      "date_posted": "2026-11-16 16:27:52",
-      "skills": [
-        "RTL",
-        "Hardware"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/9b4ec396-e531-477e-b879-67ed14ecff4f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "bb9f4d6d-ac5b-4cc6-b17d-db1a60d3b754",
-      "title": "Mechanical Engineering Expert ",
-      "domain_slug": "other",
-      "date_posted": "2026-11-16 16:26:18",
-      "skills": [
-        "Python",
-        "Mechanical Engineering"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/bb9f4d6d-ac5b-4cc6-b17d-db1a60d3b754?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "366e3893-3656-4be7-8c6b-c236447b45b3",
-      "title": "STEM Expert",
-      "domain_slug": "other",
-      "date_posted": "2026-11-16 16:25:08",
-      "skills": [
-        "Biology"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/366e3893-3656-4be7-8c6b-c236447b45b3?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "3a6cc6dd-2765-4261-b282-a2451272d62b",
-      "title": "Portuguese Language Expert (Brazil)",
-      "domain_slug": "language-audio",
-      "date_posted": "2026-11-16 16:22:28",
-      "skills": [
-        "Brazilian Portuguese",
-        "Dialect",
-        "Linguistics",
-        "Transcription",
-        "Portuguese Teaching"
-      ],
-      "hourly_min": 16,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 16.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "Brazil, Remote",
-      "referral_url": "https://jobs.micro1.ai/post/3a6cc6dd-2765-4261-b282-a2451272d62b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "077f11f6-9326-483c-be15-bdfd37544daa",
-      "title": "Spanish Language Expert (LATAM)",
-      "domain_slug": "language-audio",
-      "date_posted": "2026-11-16 15:57:10",
-      "skills": [
-        "LATAM Spanish",
-        "Dialect",
-        "Linguistics",
-        "Transcription",
-        "Spanish Teaching"
-      ],
-      "hourly_min": 16,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 16.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "Argentina or Colombia, Remote",
-      "referral_url": "https://jobs.micro1.ai/post/077f11f6-9326-483c-be15-bdfd37544daa?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "909317e2-a084-453a-8e79-9670d891b1cd",
-      "title": "Spanish Language Expert (Mexico)",
-      "domain_slug": "language-audio",
-      "date_posted": "2026-11-16 15:36:38",
-      "skills": [
-        "Mexican Spanish",
-        "Dialect",
-        "Linguistics",
-        "Transcription",
-        "Spanish Teaching"
-      ],
-      "hourly_min": 16,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 16.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "Mexico, Remote",
-      "referral_url": "https://jobs.micro1.ai/post/909317e2-a084-453a-8e79-9670d891b1cd?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "8dd58c0e-78c8-44b4-a8e3-0bfbfc1f765f",
-      "title": "Machine Learning Researcher ",
-      "domain_slug": "ai-machine-learning",
-      "date_posted": "2026-11-16 15:31:49",
-      "skills": [
-        "Machine Learning"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/8dd58c0e-78c8-44b4-a8e3-0bfbfc1f765f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "f65f4c3c-34b6-48bd-96bd-5f274f7dcd09",
-      "title": "Applied Scientists — Machine Learning ",
-      "domain_slug": "ai-machine-learning",
-      "date_posted": "2026-11-16 15:31:35",
-      "skills": [
-        "Machine Learning"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/f65f4c3c-34b6-48bd-96bd-5f274f7dcd09?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "efc79050-7290-4a01-b946-e245bda8be47",
-      "title": "Spanish Language Expert (Spain)",
-      "domain_slug": "language-audio",
-      "date_posted": "2026-11-16 15:23:37",
-      "skills": [
-        "Spanish",
-        "Dialect",
-        "Linguistics",
-        "Transcription",
-        "Spanish Teaching"
-      ],
-      "hourly_min": 20,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 20.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "Spain, Remote",
-      "referral_url": "https://jobs.micro1.ai/post/efc79050-7290-4a01-b946-e245bda8be47?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "d4080820-66c9-48b1-a29a-b8b1752b8e79",
-      "title": "AI Agent Tester",
-      "domain_slug": "generalist",
-      "date_posted": "2026-11-16 14:48:09",
-      "skills": [
-        "ChatGPT",
-        "Muse",
-        "AI agents",
-        "Attention to Detail",
-        "Following Instructions",
-        "Screen Recording",
-        "Dots",
-        "Mobile"
-      ],
-      "hourly_min": 25,
-      "hourly_max": 45,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 25.0,
-      "pay_max": 45.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote — Europe",
-      "referral_url": "https://jobs.micro1.ai/post/d4080820-66c9-48b1-a29a-b8b1752b8e79?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "6c5c8f87-fcbd-4535-b954-44d66eaff075",
-      "title": "Unreal Engine Developer",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-11-15 16:37:50",
-      "skills": [
-        "unreal engine",
-        "c++",
-        "blueprints",
-        "gameplay systems development",
-        "debugging",
-        "optimization",
-        "technical communication",
-        "problem-solving",
-        "portfolio development",
-        "unreal editor for fortnite (uefn)",
-        "verse programming",
-        "technical documentation"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 100,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 100.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/6c5c8f87-fcbd-4535-b954-44d66eaff075?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "92adefba-ef8c-4d8f-8eee-ed78c1c663b8",
@@ -8138,6 +7807,31 @@
       "pay_unit": "year",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/92adefba-ef8c-4d8f-8eee-ed78c1c663b8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "868c26da-8821-4c68-afff-778f8e86543c",
+      "title": "Strategic Project Lead, AI & Data Operations",
+      "domain_slug": "generalist",
+      "date_posted": "2026-11-13 06:13:56",
+      "skills": [
+        "Technical Fluency & Systems Thinking",
+        "Technical Program & Pipeline Management",
+        "Data Quality & Analytical Judgment",
+        "Technical Stakeholder Management & Communication"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 90,
+      "monthly_min": "3000.00",
+      "monthly_max": "10000.00",
+      "yearly": {
+        "max": 500000,
+        "min": 300000
+      },
+      "pay_min": 300000.0,
+      "pay_max": 500000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/868c26da-8821-4c68-afff-778f8e86543c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "22682b99-ae27-4f3b-be90-188da60d44d2",
@@ -8643,6 +8337,55 @@
       "referral_url": "https://jobs.micro1.ai/post/fc5ff2a7-42c3-47dc-b313-122ff814d9ee?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "789bbdda-e3e5-433f-b2fb-2efcb1b10f54",
+      "title": "Strategic Project Lead",
+      "domain_slug": "generalist",
+      "date_posted": "2026-11-07 01:12:36",
+      "skills": [
+        "Leadership & Team Management",
+        "Data Operations",
+        "Human Data"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 90,
+      "monthly_min": "3000.00",
+      "monthly_max": "10000.00",
+      "yearly": {
+        "max": 500000,
+        "min": 300000
+      },
+      "pay_min": 300000.0,
+      "pay_max": 500000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/789bbdda-e3e5-433f-b2fb-2efcb1b10f54?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "0a2543d7-c42c-4ea8-a0cf-dec9e9e2b1ad",
+      "title": "Strategic Project Lead, U.S. Government",
+      "domain_slug": "generalist",
+      "date_posted": "2026-11-07 01:07:18",
+      "skills": [
+        "Technical Project Management & Execution",
+        "Data Pipeline Design & Operations",
+        "Requirements Gathering & Stakeholder Management",
+        "Cross-Functional Leadership & Operational Delivery"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 90,
+      "monthly_min": "3000.00",
+      "monthly_max": "10000.00",
+      "yearly": {
+        "max": 500000,
+        "min": 350000
+      },
+      "pay_min": 350000.0,
+      "pay_max": 500000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/0a2543d7-c42c-4ea8-a0cf-dec9e9e2b1ad?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "8f4f015b-1e88-4b4a-b66b-fb4a3d78b13a",
       "title": "Computational Bioscience Expert ",
       "domain_slug": "sciences-research",
@@ -8737,6 +8480,31 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/716d0624-7779-48c3-a3f9-30e7ceb4298f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "5f5427be-b8f2-4046-b89b-b5987f345812",
+      "title": "Strategic Project Lead, AI Coding & Evaluations",
+      "domain_slug": "other",
+      "date_posted": "2026-11-06 02:27:17",
+      "skills": [
+        "Technical Project & Pipeline Management",
+        "Software Engineering & Technical Fluency",
+        "Workflow Automation & Operational Excellence",
+        "Stakeholder Management & Quality Assurance"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 90,
+      "monthly_min": "3000.00",
+      "monthly_max": "10000.00",
+      "yearly": {
+        "max": 500000,
+        "min": 300000
+      },
+      "pay_min": 300000.0,
+      "pay_max": 500000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/5f5427be-b8f2-4046-b89b-b5987f345812?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "98885f6c-0276-4d24-a965-76f7520a8975",
@@ -10165,117 +9933,6 @@
       "referral_url": "https://jobs.micro1.ai/post/c3af6520-9ea8-4717-b8c6-2b9dee8ee470?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "d484ab8c-eb8b-4b2f-b742-3d00719ca143",
-      "title": "Lawyer",
-      "domain_slug": "law",
-      "date_posted": "2026-10-14 19:21:30",
-      "skills": [
-        "legal reasoning",
-        "issue-spotting",
-        "legal writing",
-        "document review",
-        "attention to detail",
-        "written communication",
-        "independent work",
-        "legal research",
-        "ai evaluation",
-        "legal technology"
-      ],
-      "hourly_min": 100,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 100.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/d484ab8c-eb8b-4b2f-b742-3d00719ca143?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "abdb5807-b650-4eb8-b4e4-20a5a834301d",
-      "title": "Tax Attorney",
-      "domain_slug": "law",
-      "date_posted": "2026-10-14 18:52:33",
-      "skills": [
-        "tax law",
-        "legal research and analysis",
-        "legal document review",
-        "issue spotting",
-        "legal reasoning",
-        "written communication",
-        "attention to detail",
-        "tax compliance",
-        "tax planning",
-        "irs dispute resolution"
-      ],
-      "hourly_min": 100,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 100.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/abdb5807-b650-4eb8-b4e4-20a5a834301d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "68d31799-41cb-4899-987b-527eba2ef40a",
-      "title": "Employment Lawyer",
-      "domain_slug": "law",
-      "date_posted": "2026-10-14 18:47:07",
-      "skills": [
-        "employment law expertise",
-        "legal analysis",
-        "legal document review",
-        "issue spotting",
-        "legal reasoning",
-        "written communication",
-        "attention to detail",
-        "ai evaluation",
-        "feedback provision"
-      ],
-      "hourly_min": 100,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 100.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/68d31799-41cb-4899-987b-527eba2ef40a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "47ae77fa-cc3b-40f5-bdc6-eca4d11cc73e",
-      "title": "Personal Injury Lawyer ",
-      "domain_slug": "law",
-      "date_posted": "2026-10-14 18:35:16",
-      "skills": [
-        "legal reasoning",
-        "issue-spotting",
-        "document review",
-        "personal injury law",
-        "civil litigation",
-        "written communication",
-        "attention to detail",
-        "ai-generated content evaluation",
-        "legal research",
-        "providing structured feedback"
-      ],
-      "hourly_min": 100,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 100.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/47ae77fa-cc3b-40f5-bdc6-eca4d11cc73e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "64592ac1-f184-4c0f-9e5d-796cccdd499b",
       "title": "Data Partnerships Manager",
       "domain_slug": "sales-marketing",
@@ -10299,65 +9956,6 @@
       "pay_unit": "year",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/64592ac1-f184-4c0f-9e5d-796cccdd499b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "dac3063b-48c0-43ec-ae6d-98dfc4363350",
-      "title": "Legal Counsel",
-      "domain_slug": "law",
-      "date_posted": "2026-10-12 20:03:32",
-      "skills": [
-        "legal analysis",
-        "contract drafting and review",
-        "regulatory compliance",
-        "intellectual property law",
-        "written and verbal communication",
-        "translating legal concepts for non-experts",
-        "risk identification and mitigation",
-        "collaboration with multidisciplinary teams",
-        "remote work proficiency",
-        "cross-border or international legal knowledge"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 150,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 150.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/dac3063b-48c0-43ec-ae6d-98dfc4363350?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "f5b76e03-411a-4648-8f5f-10ff604317ef",
-      "title": "Attorney",
-      "domain_slug": "law",
-      "date_posted": "2026-10-12 17:30:46",
-      "skills": [
-        "legal research",
-        "legal writing",
-        "analytical reasoning",
-        "litigation",
-        "corporate law",
-        "bankruptcy law",
-        "regulatory compliance",
-        "document review",
-        "risk assessment",
-        "professional judgment",
-        "feedback delivery",
-        "communication",
-        "attention to detail"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 150,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 150.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/f5b76e03-411a-4648-8f5f-10ff604317ef?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "90f04fad-832c-44b2-b942-311422a5841f",
@@ -10610,29 +10208,6 @@
       "pay_unit": "hour",
       "location_raw": "US - Remote",
       "referral_url": "https://jobs.micro1.ai/post/9461932b-7cfe-41c8-b7db-4d0b0d599187?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "0c6952e3-b783-407c-a451-b92996992038",
-      "title": "Litigation Attorney",
-      "domain_slug": "law",
-      "date_posted": "2026-10-08 07:09:52",
-      "skills": [
-        "Litigation Strategy",
-        "Legal Research",
-        "Legal",
-        "Case Management",
-        "Case Analysis"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/0c6952e3-b783-407c-a451-b92996992038?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "865bada5-304f-4f28-aa8d-5b0331975b16",
@@ -11545,6 +11120,28 @@
       "referral_url": "https://jobs.micro1.ai/post/f013d7ae-8c68-4316-a2a9-fd5bf4a8bc37?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "1dcb7192-83d0-4926-9ce1-60f0a5f7c966",
+      "title": "Customer Support Email Analyst",
+      "domain_slug": "generalist",
+      "date_posted": "2026-06-10 20:56:03",
+      "skills": [
+        "Customer Support",
+        "Email Communication",
+        "Written Communication",
+        "Customer Experience"
+      ],
+      "hourly_min": 10,
+      "hourly_max": 20,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 10.0,
+      "pay_max": 20.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/1dcb7192-83d0-4926-9ce1-60f0a5f7c966?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "25977272-dca9-4b3a-a676-51bdfeae0a3d",
       "title": "Video Data Entry Specialist (LATAM)",
       "domain_slug": "robotics",
@@ -11565,29 +11162,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote - experts based in Latin America and the Caribbean. Selected countries include:",
       "referral_url": "https://jobs.micro1.ai/post/25977272-dca9-4b3a-a676-51bdfeae0a3d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "66e153bc-1c52-439e-8fcb-38d35c4eae67",
-      "title": "E-commerce Data & Catalog Specialist",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-05-19 21:25:34",
-      "skills": [
-        "Product Catalog Management",
-        "SQL/NoSQL Database Knowledge",
-        "Product Taxonomy & Data Normalization",
-        "E-commerce Merchandising Operations",
-        "Data Modeling & Structured Dataset Management"
-      ],
-      "hourly_min": 40,
-      "hourly_max": 50,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 40.0,
-      "pay_max": 50.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/66e153bc-1c52-439e-8fcb-38d35c4eae67?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "204600bf-1abe-4ab0-a474-cd2264999149",
@@ -11651,32 +11225,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/f55c5e8b-d0e2-427c-b84f-7642e66e263f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "ad04ab64-b3b2-45ba-9d89-508f8e77dc5a",
-      "title": "E-commerce Simulation Expert",
-      "domain_slug": "other",
-      "date_posted": "2026-04-09 17:31:59",
-      "skills": [
-        "E-commerce Operations",
-        "Product Catalog Structuring",
-        "AI / LLM Prompting & Evaluation",
-        "Scenario Design",
-        "User Simulation",
-        "Analytical Thinking",
-        "QA Mindset",
-        "Consumer Behavior Understanding"
-      ],
-      "hourly_min": 40,
-      "hourly_max": 50,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 40.0,
-      "pay_max": 50.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/ad04ab64-b3b2-45ba-9d89-508f8e77dc5a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     }
   ]
 }
