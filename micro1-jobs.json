@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-16T04:30:02Z",
-  "count": 445,
+  "updated_at": "2026-12-16T08:30:04Z",
+  "count": 446,
   "jobs": [
+    {
+      "job_id": "1acf4c88-0465-478a-9f26-5a1c6be1a6af",
+      "title": "Remote Business Analyst, Excel and Forecasting (US)",
+      "domain_slug": "generalist",
+      "date_posted": "2026-12-16 05:13:06",
+      "skills": [
+        "AI agents",
+        "Attention to Detail",
+        "Following Instructions",
+        "Screen Recording",
+        "Operations",
+        "Finance",
+        "AI use",
+        "Claude",
+        "AI user",
+        "Grokbot",
+        "Dots"
+      ],
+      "hourly_min": 25,
+      "hourly_max": 45,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 25.0,
+      "pay_max": 45.0,
+      "pay_unit": "hour",
+      "location_raw": "U.S based",
+      "referral_url": "https://jobs.micro1.ai/post/1acf4c88-0465-478a-9f26-5a1c6be1a6af?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "b40de294-3c26-4b29-bb85-29d98e9c0e85",
       "title": "Registered Nurse (Mexico)",
@@ -343,7 +372,7 @@
       "date_posted": "2026-12-15 06:36:17",
       "skills": [
         "TaxPayer",
-        "Adobe Illustrator"
+        "US"
       ],
       "hourly_min": null,
       "hourly_max": null,
