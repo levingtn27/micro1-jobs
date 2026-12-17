@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T12:30:02Z",
-  "count": 447,
+  "updated_at": "2026-12-17T16:30:06Z",
+  "count": 449,
   "jobs": [
     {
       "job_id": "cb1c4e2b-f380-4f85-a6c6-e868cf50310b",
@@ -273,6 +273,33 @@
       "pay_unit": "hour",
       "location_raw": "Hybrid from Washington, D.C.",
       "referral_url": "https://jobs.micro1.ai/post/1bb4feaf-73ac-488a-b0ce-df0886a3eb8a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "3879b4ed-ac91-4328-8065-3f1cf47c0ab7",
+      "title": "Munitions and Ordnance SME",
+      "domain_slug": "other",
+      "date_posted": "2026-12-15 19:43:39",
+      "skills": [
+        "explosives and ordnance expertise",
+        "munitions handling and safety protocols",
+        "technical writing and documentation",
+        "instructional design",
+        "analytical skills",
+        "regulatory compliance (explosives/munitions)",
+        "error identification and technical review",
+        "written and verbal communication",
+        "remote collaboration"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 250,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 250.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/3879b4ed-ac91-4328-8065-3f1cf47c0ab7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "1ff7f1c5-8471-458f-ae38-fd67a64de747",
@@ -766,6 +793,39 @@
       "pay_unit": "hour",
       "location_raw": "United States, Remote",
       "referral_url": "https://jobs.micro1.ai/post/f65068cd-4310-406e-9943-3f847faa01a6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "2b318f58-1f19-413f-b0b4-a2c340644c5e",
+      "title": "Sensors, Electronics, and Communications SME",
+      "domain_slug": "other",
+      "date_posted": "2026-12-14 17:43:44",
+      "skills": [
+        "weapons systems operation and maintenance",
+        "radar systems",
+        "radio-frequency (rf) systems",
+        "satellite payload engineering",
+        "remote sensing technologies",
+        "counter-drone technologies",
+        "electronic warfare",
+        "technical content evaluation and refinement",
+        "clear written and verbal communication",
+        "technical instruction and explanation",
+        "error identification and troubleshooting",
+        "collaboration with technical teams",
+        "critical assessment and adaptation of explanations",
+        "military or law enforcement environment familiarity",
+        "training data quality assurance"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 250,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 250.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/2b318f58-1f19-413f-b0b4-a2c340644c5e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "d1dac21b-632e-4403-9383-bee5830ecdac",
