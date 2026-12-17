@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-17T00:30:02Z",
-  "count": 445,
+  "updated_at": "2026-12-17T04:30:08Z",
+  "count": 449,
   "jobs": [
+    {
+      "job_id": "5d15ac27-eac0-4c8b-8d46-846074a90e99",
+      "title": "Primary Care Physician",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-17 03:42:01",
+      "skills": [
+        "Patient Assessment",
+        "Chronic Disease Management",
+        "Diagnosis",
+        "Preventive Care",
+        "Clinical Documentation"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 80,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 40.0,
+      "pay_max": 80.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote (US)",
+      "referral_url": "https://jobs.micro1.ai/post/5d15ac27-eac0-4c8b-8d46-846074a90e99?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "ef6c91e6-7481-43ea-b7bf-aecf4c6a7b83",
+      "title": "Generalist AI trainer ",
+      "domain_slug": "generalist",
+      "date_posted": "2026-12-17 02:34:24",
+      "skills": [
+        "image evaluation",
+        "visual content",
+        "imagen editing",
+        "constructive feedback"
+      ],
+      "hourly_min": 21,
+      "hourly_max": 45,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 21.0,
+      "pay_max": 45.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote, United States only",
+      "referral_url": "https://jobs.micro1.ai/post/ef6c91e6-7481-43ea-b7bf-aecf4c6a7b83?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "adfc1ac5-60c6-4976-93f2-9dfac654a41b",
       "title": "Robotics Data Collection Specialist (U.S Based)",
@@ -7707,6 +7752,25 @@
       "referral_url": "https://jobs.micro1.ai/post/f6225bb8-4009-4135-8c21-8ae5db9b9324?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "cf351411-3ea6-400b-ae57-369d9b2884c5",
+      "title": "ML Engineer ",
+      "domain_slug": "ai-machine-learning",
+      "date_posted": "2026-11-16 19:14:58",
+      "skills": [
+        "Machine Learning"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/cf351411-3ea6-400b-ae57-369d9b2884c5?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "539bd8bc-374f-4c75-bf03-0648c3b9c47d",
       "title": "PhysioNet Competitor (Biomedical Signal Processing & ML)",
       "domain_slug": "applied-engineering",
@@ -7869,6 +7933,25 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/22682b99-ae27-4f3b-be90-188da60d44d2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "7fc07dfa-1d0e-4795-b8b2-805d3d41a48a",
+      "title": "Junior Machine Learning Engineer",
+      "domain_slug": "ai-machine-learning",
+      "date_posted": "2026-11-12 20:04:33",
+      "skills": [
+        "Machine Learning"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/7fc07dfa-1d0e-4795-b8b2-805d3d41a48a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "c05fd04c-2a07-44b0-973c-9271f7f4d5d2",
