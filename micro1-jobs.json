@@ -1,7 +1,111 @@
 {
-  "updated_at": "2026-12-17T04:30:08Z",
-  "count": 449,
+  "updated_at": "2026-12-17T08:30:08Z",
+  "count": 447,
   "jobs": [
+    {
+      "job_id": "cb1c4e2b-f380-4f85-a6c6-e868cf50310b",
+      "title": "Electronics, Embedded Systems & Robotics Specialist",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-12-17 04:56:49",
+      "skills": [
+        "Electronics",
+        "PCB Design",
+        "Embedded Systems",
+        "Robotics",
+        "Circuit Design",
+        "Hardware Integration",
+        "Testing",
+        "Troubleshooting",
+        "Validation"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 123,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 123.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/cb1c4e2b-f380-4f85-a6c6-e868cf50310b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "142c8294-9bf1-44a9-ae83-f95293e65188",
+      "title": "GIS & Geospatial Specialist",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-12-17 04:45:54",
+      "skills": [
+        "GIS",
+        "QGIS",
+        "Geospatial Analysis",
+        "Spatial Data",
+        "Cartography",
+        "Coordinate Systems",
+        "Data Validation",
+        "Quality Assurance"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 123,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 123.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/142c8294-9bf1-44a9-ae83-f95293e65188?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "95837464-73ef-410e-a0d5-1f1ac64b89cf",
+      "title": "CAD/BIM & Mechanical Engineering Specialist",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-12-17 04:38:08",
+      "skills": [
+        "CAD",
+        "BIM",
+        "3D Modeling",
+        "Engineering Design",
+        "Technical Drawings",
+        "Design Validation",
+        "Quality Assurance"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 123,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 123.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/95837464-73ef-410e-a0d5-1f1ac64b89cf?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "e732be83-5c3a-4f11-8be9-25fd808b6181",
+      "title": "Technical Project Manager – Engineering",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-12-17 04:28:04",
+      "skills": [
+        "Project Management",
+        "Engineering",
+        "Leadership",
+        "Design Review",
+        "Validation",
+        "Systems Integration",
+        "Team Coordination",
+        "Quality Assurance"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 123,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 123.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/e732be83-5c3a-4f11-8be9-25fd808b6181?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "5d15ac27-eac0-4c8b-8d46-846074a90e99",
       "title": "Primary Care Physician",
@@ -1404,29 +1508,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote (US and Canada Based)",
       "referral_url": "https://jobs.micro1.ai/post/833d8741-e480-4891-ae2c-e85bc548f1a2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "13b1c084-5c77-4fe6-8464-d76747820140",
-      "title": "Legal Expert (Legal Operations & Support)",
-      "domain_slug": "law",
-      "date_posted": "2026-12-11 07:10:55",
-      "skills": [
-        "Legal Document Review",
-        "Contract Lifecycle Management",
-        "Matter Management",
-        "Legal Research",
-        "Data Annotation and Quality Assurance"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote (USA & CANADA Only)",
-      "referral_url": "https://jobs.micro1.ai/post/13b1c084-5c77-4fe6-8464-d76747820140?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "44744a55-c5df-4bfe-b7ab-1ac951282b56",
@@ -7543,67 +7624,6 @@
       "referral_url": "https://jobs.micro1.ai/post/7d556c61-7697-4457-8448-a48872a73b1f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "7e5d9c72-cf06-4f90-a38a-5837ef0b7fd5",
-      "title": "Legal Expert (Human Rights Law)",
-      "domain_slug": "law",
-      "date_posted": "2026-11-18 12:06:49",
-      "skills": [
-        "International Human Rights Law",
-        "Human Rights Litigation"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/7e5d9c72-cf06-4f90-a38a-5837ef0b7fd5?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "2d55bd3f-8c9e-4cac-8a5f-d7d843994c96",
-      "title": "Legal Expert (Property Law)",
-      "domain_slug": "law",
-      "date_posted": "2026-11-18 12:02:52",
-      "skills": [
-        "Real Property Law",
-        "Real Estate Transactions"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 130,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 130.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/2d55bd3f-8c9e-4cac-8a5f-d7d843994c96?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "b2bd0e48-9dfe-47e4-9e9d-db26c1667c2f",
-      "title": "Legal Expert (Estate Planning Law)",
-      "domain_slug": "law",
-      "date_posted": "2026-11-18 11:59:54",
-      "skills": [
-        "Estate Planning",
-        "Trusts and Estates Law",
-        "Estate Tax Planning"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 130,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 130.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/b2bd0e48-9dfe-47e4-9e9d-db26c1667c2f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "094f341c-e550-41cf-b489-e75d35e7d90e",
       "title": "UI/UX Designer",
       "domain_slug": "other",
@@ -8085,52 +8105,6 @@
       "pay_unit": "hour",
       "location_raw": "Fully remote",
       "referral_url": "https://jobs.micro1.ai/post/e5a0105a-1535-4ea8-97ff-d6ff43441e42?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "7fd100a0-19a0-4c5d-9cc0-d690ed3df112",
-      "title": "Legal Expert (Litigation & Disputes)",
-      "domain_slug": "law",
-      "date_posted": "2026-11-10 05:14:31",
-      "skills": [
-        "Civil Procedure",
-        "Motion Practice & Brief Writing",
-        "eDiscovery",
-        "Advanced Legal Research",
-        "Trial & Appellate Advocacy"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 130,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 130.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/7fd100a0-19a0-4c5d-9cc0-d690ed3df112?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "a17eaf55-907e-4908-9d9e-5a5e2b604f79",
-      "title": "Legal Expert (Corporate & M&A)",
-      "domain_slug": "law",
-      "date_posted": "2026-11-10 05:06:27",
-      "skills": [
-        "M&A Transaction Structuring",
-        "Corporate Due Diligence",
-        "Corporate Governance",
-        "Commercial Contract Drafting",
-        "Securities Law"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 130,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 130.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote (US / Canada only)",
-      "referral_url": "https://jobs.micro1.ai/post/a17eaf55-907e-4908-9d9e-5a5e2b604f79?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "36e76ca9-8c78-4508-ad3a-817e9a12dfea",
