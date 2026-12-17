@@ -1,7 +1,56 @@
 {
-  "updated_at": "2026-12-17T16:30:06Z",
-  "count": 449,
+  "updated_at": "2026-12-17T20:30:13Z",
+  "count": 456,
   "jobs": [
+    {
+      "job_id": "d1684a63-4792-49bc-a956-dbf5245fe644",
+      "title": "Enfermero/a  (México)",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-17 20:11:18",
+      "skills": [
+        "Care coordination",
+        "Clinical triage",
+        "Clinical judgment",
+        "Healthcare system navigation",
+        "Clinical writing"
+      ],
+      "hourly_min": 70,
+      "hourly_max": 83,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 70.0,
+      "pay_max": 83.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote (Mexico)",
+      "referral_url": "https://jobs.micro1.ai/post/d1684a63-4792-49bc-a956-dbf5245fe644?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "e376dad8-dfdd-4bea-8c32-f51d1c3219cd",
+      "title": "FP&A Analyst",
+      "domain_slug": "finance",
+      "date_posted": "2026-12-17 15:28:30",
+      "skills": [
+        "Financial Planning & Forecasting",
+        "Cloud Compute Cost Management",
+        "Financial Modeling",
+        "Real-time P&L Analysis",
+        "Business Acumen & Financial Reporting"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 240000,
+        "min": 180000
+      },
+      "pay_min": 180000.0,
+      "pay_max": 240000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote - US based",
+      "referral_url": "https://jobs.micro1.ai/post/e376dad8-dfdd-4bea-8c32-f51d1c3219cd?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "cb1c4e2b-f380-4f85-a6c6-e868cf50310b",
       "title": "Electronics, Embedded Systems & Robotics Specialist",
@@ -828,6 +877,64 @@
       "referral_url": "https://jobs.micro1.ai/post/2b318f58-1f19-413f-b0b4-a2c340644c5e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "9318f7f5-c848-42f6-b0bf-6f9f0a7feb37",
+      "title": "UAS and Robotics SME",
+      "domain_slug": "robotics",
+      "date_posted": "2026-12-14 17:36:33",
+      "skills": [
+        "uas operations",
+        "robotics systems",
+        "weapons integration and handling",
+        "technical writing",
+        "training and instruction",
+        "system troubleshooting",
+        "compliance and safety protocols",
+        "system integration",
+        "mission-critical operations",
+        "quality review and feedback",
+        "communication skills"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 250,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 250.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/9318f7f5-c848-42f6-b0bf-6f9f0a7feb37?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "553862b4-a7dd-4085-9ac6-4f670a16d6ec",
+      "title": "Rocket, Directed Energy and Advanced Defense SME",
+      "domain_slug": "other",
+      "date_posted": "2026-12-14 17:31:25",
+      "skills": [
+        "missile systems expertise",
+        "advanced weapons systems",
+        "missile propulsion",
+        "guidance and control systems",
+        "missile defense technologies",
+        "directed energy weapons",
+        "technical training development",
+        "technical troubleshooting",
+        "analytical skills",
+        "written communication",
+        "verbal communication"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 250,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 250.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/553862b4-a7dd-4085-9ac6-4f670a16d6ec?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "d1dac21b-632e-4403-9383-bee5830ecdac",
       "title": "Foreign Language Education Specialist",
       "domain_slug": "education",
@@ -1120,6 +1227,56 @@
       "referral_url": "https://jobs.micro1.ai/post/5c6ebd78-c6bc-455f-9499-62d263b697d0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "06a50705-f4e9-4e6f-9ac6-7d5dddac74f4",
+      "title": "Aircraft and Naval Platform SME",
+      "domain_slug": "other",
+      "date_posted": "2026-12-11 19:52:03",
+      "skills": [
+        "drone",
+        "avionics",
+        "submarine"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 250,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 250.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/06a50705-f4e9-4e6f-9ac6-7d5dddac74f4?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "db51ec5c-7c9c-4cff-9d49-b17f1cf111ec",
+      "title": "Firearms and Ammunition Specialist",
+      "domain_slug": "other",
+      "date_posted": "2026-12-11 18:14:15",
+      "skills": [
+        "firearms systems expertise",
+        "ammunition systems expertise",
+        "weapons maintenance",
+        "weapons assembly and troubleshooting",
+        "technical documentation review",
+        "instructional content development",
+        "training and instructing",
+        "safety assessment",
+        "written and verbal communication",
+        "error identification and correction",
+        "collaboration with technical teams"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 250,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 250.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/db51ec5c-7c9c-4cff-9d49-b17f1cf111ec?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "47cdb696-2c83-4580-9e97-b9f21b6b7a8c",
       "title": "Go-to-Market Specialist (GTM)",
       "domain_slug": "sales-marketing",
@@ -1342,7 +1499,7 @@
     },
     {
       "job_id": "6636ac1f-eae3-472d-827a-aaf8ac136413",
-      "title": "Senior Mechanical Design Engineer - Consumer Hardware",
+      "title": "Senior Mechanical Design Engineer - Consumer Electronics ",
       "domain_slug": "applied-engineering",
       "date_posted": "2026-12-11 15:25:40",
       "skills": [
@@ -8370,6 +8527,27 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/5102a3a2-6a92-4464-a9f9-22fcc7bce5b7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "f22372de-ebdc-4720-ad91-2949810127e9",
+      "title": " Directional Surveyor / Drilling Engineer (Magnetic Single-Shot and Multi-Shot Film)",
+      "domain_slug": "other",
+      "date_posted": "2026-11-08 07:04:20",
+      "skills": [
+        "Magnetic single-shot and multi-shot survey film reading",
+        "Wellbore survey QC and calculation (declination -  interference - closure)",
+        "Directional drilling fundamentals"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/f22372de-ebdc-4720-ad91-2949810127e9?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "2d55bfd0-24a8-4432-9f25-6fceea9cd4f2",
