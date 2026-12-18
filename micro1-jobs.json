@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T20:30:13Z",
-  "count": 456,
+  "updated_at": "2026-12-18T00:30:03Z",
+  "count": 442,
   "jobs": [
     {
       "job_id": "d1684a63-4792-49bc-a956-dbf5245fe644",
@@ -7763,58 +7763,6 @@
       "referral_url": "https://jobs.micro1.ai/post/7449e726-31ec-44cd-b457-435e14e083dc?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "33e8cb50-49fd-4fb9-996c-0b2d1744e069",
-      "title": "Travel Operations Specialist",
-      "domain_slug": "business-operations",
-      "date_posted": "2026-11-18 16:10:07",
-      "skills": [
-        "Travel Booking",
-        "Customer Experience",
-        "Itinerary Planning",
-        "Reservations"
-      ],
-      "hourly_min": 20,
-      "hourly_max": 44,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 20.0,
-      "pay_max": 44.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/33e8cb50-49fd-4fb9-996c-0b2d1744e069?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "90902472-c9d4-4726-bb0b-a82135b1e5ba",
-      "title": "Executive Presentation Strategy Expert (Business & Technical)",
-      "domain_slug": "sales-marketing",
-      "date_posted": "2026-11-18 15:49:09",
-      "skills": [
-        "Microsoft PowerPoint",
-        "Slide Reconstruction",
-        "Presentation Design",
-        "Data Visualization",
-        "Visual Storytelling",
-        "Content Editing",
-        "Critical Thinking",
-        "Attenton to Detail",
-        "Written Communication",
-        "Sales",
-        "GTM",
-        "Consulting"
-      ],
-      "hourly_min": 150,
-      "hourly_max": 350,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 150.0,
-      "pay_max": 350.0,
-      "pay_unit": "hour",
-      "location_raw": "United States & Canada",
-      "referral_url": "https://jobs.micro1.ai/post/90902472-c9d4-4726-bb0b-a82135b1e5ba?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "7d556c61-7697-4457-8448-a48872a73b1f",
       "title": "AI/ML Engineer, Internal Platforms",
       "domain_slug": "ai-machine-learning",
@@ -7839,99 +7787,6 @@
       "pay_unit": "year",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/7d556c61-7697-4457-8448-a48872a73b1f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "094f341c-e550-41cf-b489-e75d35e7d90e",
-      "title": "UI/UX Designer",
-      "domain_slug": "other",
-      "date_posted": "2026-11-18 08:59:59",
-      "skills": [
-        "UI/UX & Product Design",
-        "Visual Design & Design Systems",
-        "Figma & Interactive Prototyping",
-        "AI-Assisted Design Workflows"
-      ],
-      "hourly_min": 7,
-      "hourly_max": 8,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 250000,
-        "min": 160000
-      },
-      "pay_min": 160000.0,
-      "pay_max": 250000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/094f341c-e550-41cf-b489-e75d35e7d90e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "06058dd9-0415-4c0d-a638-9f359cbe8d76",
-      "title": "Customer Experience (CX) Specialist ",
-      "domain_slug": "other",
-      "date_posted": "2026-11-18 02:35:41",
-      "skills": [
-        "Shopping QA",
-        "Concierge Services",
-        "Product Discovery"
-      ],
-      "hourly_min": 20,
-      "hourly_max": 44,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 20.0,
-      "pay_max": 44.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/06058dd9-0415-4c0d-a638-9f359cbe8d76?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "708edbc2-6ef7-487d-a41b-0fb0603f06a8",
-      "title": "Professional Shopper",
-      "domain_slug": "other",
-      "date_posted": "2026-11-18 02:29:56",
-      "skills": [
-        "Product Research",
-        "Price Comparison",
-        "Consumer Insights",
-        "Market Research",
-        "Product Evaluation"
-      ],
-      "hourly_min": 20,
-      "hourly_max": 44,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 20.0,
-      "pay_max": 44.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/708edbc2-6ef7-487d-a41b-0fb0603f06a8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "9a74b7b0-b1c3-4aae-b673-b821f7731daa",
-      "title": "Category Manager",
-      "domain_slug": "other",
-      "date_posted": "2026-11-18 02:15:56",
-      "skills": [
-        "Grocery",
-        "Electronics",
-        "Travel",
-        "Pricing Strategy",
-        "Supplier Negotiation",
-        "Demand Forecasting"
-      ],
-      "hourly_min": 20,
-      "hourly_max": 44,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 20.0,
-      "pay_max": 44.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/9a74b7b0-b1c3-4aae-b673-b821f7731daa?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "24119d95-0db7-463e-9137-ee958c847c6e",
@@ -10293,31 +10148,6 @@
       "referral_url": "https://jobs.micro1.ai/post/c3af6520-9ea8-4717-b8c6-2b9dee8ee470?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "64592ac1-f184-4c0f-9e5d-796cccdd499b",
-      "title": "Data Partnerships Manager",
-      "domain_slug": "sales-marketing",
-      "date_posted": "2026-10-13 00:14:55",
-      "skills": [
-        "Negotiation",
-        "Prospecting",
-        "Closing",
-        "Partnerships"
-      ],
-      "hourly_min": 20,
-      "hourly_max": 30,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 250000,
-        "min": 160000
-      },
-      "pay_min": 160000.0,
-      "pay_max": 250000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/64592ac1-f184-4c0f-9e5d-796cccdd499b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "90f04fad-832c-44b2-b942-311422a5841f",
       "title": "Internal Medicine Hospitalist",
       "domain_slug": "medicine",
@@ -11047,32 +10877,6 @@
       "referral_url": "https://jobs.micro1.ai/post/d2321880-8435-45d5-98c6-c8340aae8c9f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "01f86047-2c74-46bb-a6fc-a00e1be3dd5b",
-      "title": "Product Owner",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-08-25 23:02:23",
-      "skills": [
-        "Product Ownership & Execution",
-        "Data-Driven Product Management",
-        "Scope Triage & Prioritization",
-        "Speed",
-        "Ambiguity & Async Execution"
-      ],
-      "hourly_min": 7,
-      "hourly_max": 9,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 340000,
-        "min": 170000
-      },
-      "pay_min": 170000.0,
-      "pay_max": 340000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/01f86047-2c74-46bb-a6fc-a00e1be3dd5b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "c4289f4e-1884-4dd0-bdae-af3757d84daf",
       "title": "Member of Technical Staff, Forward Deployed (US Gov)",
       "domain_slug": "ai-machine-learning",
@@ -11098,49 +10902,6 @@
       "referral_url": "https://jobs.micro1.ai/post/c4289f4e-1884-4dd0-bdae-af3757d84daf?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "15313f3d-5600-4d96-b45f-b8dfafbee976",
-      "title": "   Gravador(a) de Vídeos com Smartphone",
-      "domain_slug": "robotics",
-      "date_posted": "2026-08-20 19:43:04",
-      "skills": [
-        "Captura de Vídeo",
-        "Atenção a Detalhes",
-        "Taréfas Domésticas"
-      ],
-      "hourly_min": 6,
-      "hourly_max": 6,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 6.0,
-      "pay_max": 6.0,
-      "pay_unit": "hour",
-      "location_raw": "Remoto – profissionais baseados na América Latina e no Caribe. Países elegíveis incluem:",
-      "referral_url": "https://jobs.micro1.ai/post/15313f3d-5600-4d96-b45f-b8dfafbee976?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "8944ed79-063d-43e2-a244-bd3185fbfb43",
-      "title": "Smartphone Video Recorder",
-      "domain_slug": "robotics",
-      "date_posted": "2026-08-20 17:35:01",
-      "skills": [
-        "Household Task",
-        "Attention to detail",
-        "Video Recording",
-        "Smartphone"
-      ],
-      "hourly_min": 14,
-      "hourly_max": 15,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 14.0,
-      "pay_max": 15.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, New York, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming.",
-      "referral_url": "https://jobs.micro1.ai/post/8944ed79-063d-43e2-a244-bd3185fbfb43?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "d866e9e9-6de8-41f1-8d33-77616b95b099",
       "title": "Contract Attorney",
       "domain_slug": "law",
@@ -11161,27 +10922,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/d866e9e9-6de8-41f1-8d33-77616b95b099?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "a1ecbac3-a024-4732-bce7-7ac2e447571d",
-      "title": "At-Home Video Recorder (LATAM) ",
-      "domain_slug": "robotics",
-      "date_posted": "2026-08-10 12:28:30",
-      "skills": [
-        "Smartphone",
-        "Video Recording",
-        "Attention to detail"
-      ],
-      "hourly_min": 6,
-      "hourly_max": 6,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 6.0,
-      "pay_max": 6.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote - experts based in Latin America and the Caribbean. Selected countries include:",
-      "referral_url": "https://jobs.micro1.ai/post/a1ecbac3-a024-4732-bce7-7ac2e447571d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "de83ff2f-bdd2-4862-aff9-7158cd327038",
@@ -11269,28 +11009,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/ed7e3327-b2bb-4cc5-8cd1-150b1399bd29?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "0f435bd2-e7f0-4d24-9e32-de34b71c2a97",
-      "title": "At-Home Video Recorder",
-      "domain_slug": "robotics",
-      "date_posted": "2026-07-22 20:00:30",
-      "skills": [
-        "Smartphone",
-        "Video Recording",
-        "Attention to Detail",
-        "Household Tasks"
-      ],
-      "hourly_min": 13,
-      "hourly_max": 15,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 13.0,
-      "pay_max": 15.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming.",
-      "referral_url": "https://jobs.micro1.ai/post/0f435bd2-e7f0-4d24-9e32-de34b71c2a97?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "3c61d4a4-ed70-4915-a763-0839b09b8928",
@@ -11403,49 +11121,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/1dcb7192-83d0-4926-9ce1-60f0a5f7c966?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "25977272-dca9-4b3a-a676-51bdfeae0a3d",
-      "title": "Video Data Entry Specialist (LATAM)",
-      "domain_slug": "robotics",
-      "date_posted": "2026-06-10 05:15:22",
-      "skills": [
-        "attention to detail",
-        "data annotation",
-        "household tasks",
-        "video recording"
-      ],
-      "hourly_min": 6,
-      "hourly_max": 6,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 6.0,
-      "pay_max": 6.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote - experts based in Latin America and the Caribbean. Selected countries include:",
-      "referral_url": "https://jobs.micro1.ai/post/25977272-dca9-4b3a-a676-51bdfeae0a3d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "204600bf-1abe-4ab0-a474-cd2264999149",
-      "title": "Data-Video Generalist (US-based)",
-      "domain_slug": "robotics",
-      "date_posted": "2026-04-21 05:55:44",
-      "skills": [
-        "Video Capturing",
-        "IMU (Inertial Measurement Unit)",
-        "Attention to Detail"
-      ],
-      "hourly_min": 13,
-      "hourly_max": 15,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 13.0,
-      "pay_max": 15.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming.",
-      "referral_url": "https://jobs.micro1.ai/post/204600bf-1abe-4ab0-a474-cd2264999149?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "462ba1b8-b788-417c-89f4-c6acdce123fe",
