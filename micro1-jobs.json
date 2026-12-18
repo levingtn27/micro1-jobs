@@ -1,7 +1,57 @@
 {
-  "updated_at": "2026-12-18T16:30:05Z",
-  "count": 448,
+  "updated_at": "2026-12-18T20:30:07Z",
+  "count": 451,
   "jobs": [
+    {
+      "job_id": "96aef7a9-da0f-43c9-957a-a6e12904bd22",
+      "title": "Audit and Controls Reviewer",
+      "domain_slug": "business-operations",
+      "date_posted": "2026-12-18 20:23:15",
+      "skills": [
+        "Internal Audit",
+        "External Audit",
+        "Senior Auditor",
+        "Auditor",
+        "Internal controls",
+        "Sox",
+        "Risk and Controls"
+      ],
+      "hourly_min": 30,
+      "hourly_max": 90,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 30.0,
+      "pay_max": 90.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote, worldwide",
+      "referral_url": "https://jobs.micro1.ai/post/96aef7a9-da0f-43c9-957a-a6e12904bd22?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "bb55ec4e-3cb8-4bbc-87fb-63cb8740d17a",
+      "title": "Deployment Strategist, Enterprise AI",
+      "domain_slug": "other",
+      "date_posted": "2026-12-18 20:06:12",
+      "skills": [
+        "Enterprise AI Workflow Scoping & Solution Design",
+        "AI Agent Evaluation & Failure Diagnostics",
+        "Enterprise Deployment & Customer Delivery",
+        "Commercial Strategy & Executive Stakeholder Management"
+      ],
+      "hourly_min": 8,
+      "hourly_max": 9,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 360000,
+        "min": 240000
+      },
+      "pay_min": 240000.0,
+      "pay_max": 360000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/bb55ec4e-3cb8-4bbc-87fb-63cb8740d17a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "d353632a-dbc3-4b44-b868-902c4b14bd41",
       "title": "Family Medicine Physician",
@@ -113,6 +163,29 @@
       "pay_unit": "hour",
       "location_raw": "Remote (Mexico)",
       "referral_url": "https://jobs.micro1.ai/post/d1684a63-4792-49bc-a956-dbf5245fe644?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "f470446c-621b-47c0-a946-6683111ea054",
+      "title": "Outpatient Primary Care Physician",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-17 15:59:14",
+      "skills": [
+        "Patient Assessment",
+        "Chronic Disease Management",
+        "Diagnosis",
+        "Preventive Care",
+        "Clinical Documentation"
+      ],
+      "hourly_min": 70,
+      "hourly_max": 100,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 70.0,
+      "pay_max": 100.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote (US)",
+      "referral_url": "https://jobs.micro1.ai/post/f470446c-621b-47c0-a946-6683111ea054?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "e376dad8-dfdd-4bea-8c32-f51d1c3219cd",
@@ -418,12 +491,10 @@
       "domain_slug": "other",
       "date_posted": "2026-12-15 19:43:39",
       "skills": [
-        "explosives and ordnance expertise",
         "munitions handling and safety protocols",
         "technical writing and documentation",
         "instructional design",
         "analytical skills",
-        "regulatory compliance (explosives/munitions)",
         "error identification and technical review",
         "written and verbal communication",
         "remote collaboration"
@@ -938,13 +1009,10 @@
       "domain_slug": "other",
       "date_posted": "2026-12-14 17:43:44",
       "skills": [
-        "weapons systems operation and maintenance",
         "radar systems",
         "radio-frequency (rf) systems",
         "satellite payload engineering",
         "remote sensing technologies",
-        "counter-drone technologies",
-        "electronic warfare",
         "technical content evaluation and refinement",
         "clear written and verbal communication",
         "technical instruction and explanation",
@@ -973,7 +1041,6 @@
       "skills": [
         "uas operations",
         "robotics systems",
-        "weapons integration and handling",
         "technical writing",
         "training and instruction",
         "system troubleshooting",
@@ -996,16 +1063,11 @@
     },
     {
       "job_id": "553862b4-a7dd-4085-9ac6-4f670a16d6ec",
-      "title": "Rocket, Directed Energy and Advanced Defense SME",
+      "title": "Rocket and Advanced Defense SME",
       "domain_slug": "other",
       "date_posted": "2026-12-14 17:31:25",
       "skills": [
-        "missile systems expertise",
-        "advanced weapons systems",
-        "missile propulsion",
         "guidance and control systems",
-        "missile defense technologies",
-        "directed energy weapons",
         "technical training development",
         "technical troubleshooting",
         "analytical skills",
