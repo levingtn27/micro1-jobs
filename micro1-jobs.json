@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T12:30:04Z",
-  "count": 446,
+  "updated_at": "2026-12-18T16:30:05Z",
+  "count": 448,
   "jobs": [
     {
       "job_id": "d353632a-dbc3-4b44-b868-902c4b14bd41",
@@ -2991,6 +2991,30 @@
       "pay_unit": "hour",
       "location_raw": "Remote, US preferred",
       "referral_url": "https://jobs.micro1.ai/post/4eaceca8-77fd-4953-bab2-4f046c6f8f47?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "734e6aff-6a2a-488c-aa69-fabc32dc91ab",
+      "title": "Engineering Manager, AI Platforms",
+      "domain_slug": "ai-machine-learning",
+      "date_posted": "2026-12-07 19:01:02",
+      "skills": [
+        "Team Management",
+        "AI Engineering",
+        "Python"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 450000,
+        "min": 300000
+      },
+      "pay_min": 300000.0,
+      "pay_max": 450000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/734e6aff-6a2a-488c-aa69-fabc32dc91ab?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "8e5678dc-0d7a-4115-a221-a0a73edec847",
@@ -10936,6 +10960,27 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/4010d2c5-4a3d-41fe-9e33-28bc218626e5?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "b1316606-46fb-4c3d-a4f9-5a2368e88d70",
+      "title": "Associate Forward Deployed Engineer (aFDE)",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-09-14 22:52:39",
+      "skills": [
+        "Python",
+        "SQL",
+        "Data Workflows"
+      ],
+      "hourly_min": 40,
+      "hourly_max": 60,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 40.0,
+      "pay_max": 60.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/b1316606-46fb-4c3d-a4f9-5a2368e88d70?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "44668e06-3191-4b5f-a41c-b19e05f46eb7",
