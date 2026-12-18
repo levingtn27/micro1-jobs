@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T00:30:03Z",
-  "count": 442,
+  "updated_at": "2026-12-18T04:30:04Z",
+  "count": 443,
   "jobs": [
     {
       "job_id": "d1684a63-4792-49bc-a956-dbf5245fe644",
@@ -7810,6 +7810,28 @@
       "pay_unit": null,
       "location_raw": "Remote / Worldwide",
       "referral_url": "https://jobs.micro1.ai/post/24119d95-0db7-463e-9137-ee958c847c6e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "e4103061-f0e7-49a2-8fb2-e1a81e762cd0",
+      "title": "Generalist AI trainer ",
+      "domain_slug": "generalist",
+      "date_posted": "2026-11-17 16:28:32",
+      "skills": [
+        "image evaluation",
+        "visual content",
+        "imagen editing",
+        "constructive feedback"
+      ],
+      "hourly_min": 21,
+      "hourly_max": 45,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 21.0,
+      "pay_max": 45.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote, United States only",
+      "referral_url": "https://jobs.micro1.ai/post/e4103061-f0e7-49a2-8fb2-e1a81e762cd0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "f6225bb8-4009-4135-8c21-8ae5db9b9324",
