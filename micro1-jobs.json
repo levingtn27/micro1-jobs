@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-19T00:30:12Z",
-  "count": 447,
+  "updated_at": "2026-12-19T04:30:10Z",
+  "count": 452,
   "jobs": [
+    {
+      "job_id": "b06fa280-dbd8-4239-934b-0fa567df3980",
+      "title": "Veterans Program",
+      "domain_slug": "generalist",
+      "date_posted": "2026-12-19 01:10:47",
+      "skills": [
+        "analytical thinking",
+        "problem-solving",
+        "decision-making",
+        "constructive feedback",
+        "written communication",
+        "remote collaboration",
+        "scenario development",
+        "attention to detail",
+        "digital literacy",
+        "independent work"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote, US",
+      "referral_url": "https://jobs.micro1.ai/post/b06fa280-dbd8-4239-934b-0fa567df3980?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "7858b94a-d368-4502-8cc6-9a203c02002d",
       "title": "Senior Physician Adjudicator – Internal/Family Medicine",
@@ -7963,6 +7991,34 @@
       "referral_url": "https://jobs.micro1.ai/post/e4103061-f0e7-49a2-8fb2-e1a81e762cd0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "b3a3b6bc-ce14-4231-84c2-94a836311a42",
+      "title": "Veterans Program",
+      "domain_slug": "other",
+      "date_posted": "2026-11-17 13:17:12",
+      "skills": [
+        "analytical thinking",
+        "problem-solving",
+        "decision-making",
+        "constructive feedback",
+        "written communication",
+        "remote collaboration",
+        "scenario development",
+        "attention to detail",
+        "digital literacy",
+        "independent work"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 170,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 170.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/b3a3b6bc-ce14-4231-84c2-94a836311a42?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "cf351411-3ea6-400b-ae57-369d9b2884c5",
       "title": "ML Engineer ",
       "domain_slug": "ai-machine-learning",
@@ -10972,6 +11028,27 @@
       "referral_url": "https://jobs.micro1.ai/post/c4289f4e-1884-4dd0-bdae-af3757d84daf?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "15313f3d-5600-4d96-b45f-b8dfafbee976",
+      "title": "   Gravador(a) de Vídeos com Smartphone",
+      "domain_slug": "robotics",
+      "date_posted": "2026-08-20 19:43:04",
+      "skills": [
+        "Captura de Vídeo",
+        "Atenção a Detalhes",
+        "Taréfas Domésticas"
+      ],
+      "hourly_min": 6,
+      "hourly_max": 6,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 6.0,
+      "pay_max": 6.0,
+      "pay_unit": "hour",
+      "location_raw": "Remoto – profissionais baseados na América Latina e no Caribe. Países elegíveis incluem:",
+      "referral_url": "https://jobs.micro1.ai/post/15313f3d-5600-4d96-b45f-b8dfafbee976?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "d866e9e9-6de8-41f1-8d33-77616b95b099",
       "title": "Contract Attorney",
       "domain_slug": "law",
@@ -10992,6 +11069,27 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/d866e9e9-6de8-41f1-8d33-77616b95b099?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "a1ecbac3-a024-4732-bce7-7ac2e447571d",
+      "title": "At-Home Video Recorder (LATAM) ",
+      "domain_slug": "robotics",
+      "date_posted": "2026-08-10 12:28:30",
+      "skills": [
+        "Smartphone",
+        "Video Recording",
+        "Attention to detail"
+      ],
+      "hourly_min": 6,
+      "hourly_max": 6,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 6.0,
+      "pay_max": 6.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote - experts based in Latin America and the Caribbean. Selected countries include:",
+      "referral_url": "https://jobs.micro1.ai/post/a1ecbac3-a024-4732-bce7-7ac2e447571d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "e511d686-859b-422d-8562-70f7c8257035",
@@ -11169,6 +11267,28 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/1dcb7192-83d0-4926-9ce1-60f0a5f7c966?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "25977272-dca9-4b3a-a676-51bdfeae0a3d",
+      "title": "Video Data Entry Specialist (LATAM)",
+      "domain_slug": "robotics",
+      "date_posted": "2026-06-10 05:15:22",
+      "skills": [
+        "attention to detail",
+        "data annotation",
+        "household tasks",
+        "video recording"
+      ],
+      "hourly_min": 6,
+      "hourly_max": 6,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 6.0,
+      "pay_max": 6.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote - experts based in Latin America and the Caribbean. Selected countries include:",
+      "referral_url": "https://jobs.micro1.ai/post/25977272-dca9-4b3a-a676-51bdfeae0a3d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "462ba1b8-b788-417c-89f4-c6acdce123fe",
