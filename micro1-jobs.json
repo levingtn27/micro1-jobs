@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T04:30:10Z",
-  "count": 452,
+  "updated_at": "2026-12-19T08:30:02Z",
+  "count": 446,
   "jobs": [
     {
       "job_id": "b06fa280-dbd8-4239-934b-0fa567df3980",
@@ -1666,102 +1666,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote - Based in United States or Canada",
       "referral_url": "https://jobs.micro1.ai/post/e367f4bf-33f8-40ef-8674-223e8584ba20?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "ef9ab42f-cf16-4df0-9ce5-83027f2be57e",
-      "title": "Backend Engineer ",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-12-11 17:19:17",
-      "skills": [
-        "Backend Developement"
-      ],
-      "hourly_min": 65,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 65.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/ef9ab42f-cf16-4df0-9ce5-83027f2be57e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "52aa43d8-136f-49e9-878b-8d2c0294cfbd",
-      "title": "Software Developer",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-12-11 17:11:46",
-      "skills": [
-        "Python",
-        "Rust",
-        "GoLang",
-        "Full-stack",
-        "JAVA",
-        "Node.js",
-        "Android Development",
-        "iOS Development"
-      ],
-      "hourly_min": 65,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 65.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/52aa43d8-136f-49e9-878b-8d2c0294cfbd?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "2be2c6aa-c90f-4308-85ce-9c1d04e03c30",
-      "title": "Full Stack Developer",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-12-11 17:04:49",
-      "skills": [
-        "Node.js",
-        "Typescript",
-        "React",
-        "Angular",
-        "GoLang",
-        "API Integrations",
-        "FastAPI",
-        "REST API",
-        "React Native",
-        "Shopify",
-        "Wordpress",
-        "Nest.js"
-      ],
-      "hourly_min": 65,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 65.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/2be2c6aa-c90f-4308-85ce-9c1d04e03c30?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "e907ce21-988d-4d34-87b1-a902bbd07316",
-      "title": "Frontend Engineer",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-12-11 16:55:31",
-      "skills": [
-        "JavaScript",
-        "Typescript",
-        "React"
-      ],
-      "hourly_min": 65,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 65.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/e907ce21-988d-4d34-87b1-a902bbd07316?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "9a3c088d-285b-4414-8c98-1c30902f0588",
@@ -6949,27 +6853,6 @@
       "referral_url": "https://jobs.micro1.ai/post/19dd49c8-27c4-4fd7-a171-6f7626c17de1?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "53b35cc0-377e-4c11-b23f-289b0cf02a72",
-      "title": "Engineering Education Practitioner – Learning & Assessment Specialist",
-      "domain_slug": "education",
-      "date_posted": "2026-11-25 11:45:24",
-      "skills": [
-        "instructional designers",
-        "educators",
-        "engineer"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 130,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 130.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote - USA Preferred",
-      "referral_url": "https://jobs.micro1.ai/post/53b35cc0-377e-4c11-b23f-289b0cf02a72?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "1a0d6a4e-8993-49cf-aaed-447a1374cdcb",
       "title": "Federal Budget Analyst",
       "domain_slug": "other",
@@ -10257,26 +10140,6 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/1fdcfc88-24fa-4378-9e5a-2ca0ac983f8e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "c3af6520-9ea8-4717-b8c6-2b9dee8ee470",
-      "title": "Education Practitioner - Learning & Assessment Specialist",
-      "domain_slug": "education",
-      "date_posted": "2026-10-15 04:52:00",
-      "skills": [
-        "instructional designers",
-        "educators"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 130,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 130.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote - USA Preferred",
-      "referral_url": "https://jobs.micro1.ai/post/c3af6520-9ea8-4717-b8c6-2b9dee8ee470?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "90f04fad-832c-44b2-b942-311422a5841f",
