@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T16:30:02Z",
-  "count": 449,
+  "updated_at": "2026-12-19T20:30:04Z",
+  "count": 442,
   "jobs": [
     {
       "job_id": "9b51cdb7-c74a-4d95-90f5-c299a2ac080b",
@@ -6816,31 +6816,6 @@
       "referral_url": "https://jobs.micro1.ai/post/b7a0623b-f333-4183-a744-9879576aa933?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "0e974b30-6b11-4670-b70d-b18075b08793",
-      "title": "Optomechanical Design Engineer — Precision CNC Parts (Remote)",
-      "domain_slug": "applied-engineering",
-      "date_posted": "2026-11-25 13:57:14",
-      "skills": [
-        "Optomechanical Design",
-        "Mechanical Design",
-        "CNC Part Design",
-        "GD&T",
-        "Tolerance Analysis",
-        "Optical Alignment",
-        "SolidWorks"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 155,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 155.0,
-      "pay_unit": "hour",
-      "location_raw": "Fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/0e974b30-6b11-4670-b70d-b18075b08793?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "02be2f29-8914-413c-ac06-201f1b5b8909",
       "title": " Mechanical Design Engineer — Semiconductor & Vacuum Hardware",
       "domain_slug": "applied-engineering",
@@ -7858,6 +7833,36 @@
       "referral_url": "https://jobs.micro1.ai/post/7449e726-31ec-44cd-b457-435e14e083dc?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "90902472-c9d4-4726-bb0b-a82135b1e5ba",
+      "title": "Executive Presentation Strategy Expert (Business & Technical)",
+      "domain_slug": "sales-marketing",
+      "date_posted": "2026-11-18 15:49:09",
+      "skills": [
+        "Microsoft PowerPoint",
+        "Slide Reconstruction",
+        "Presentation Design",
+        "Data Visualization",
+        "Visual Storytelling",
+        "Content Editing",
+        "Critical Thinking",
+        "Attenton to Detail",
+        "Written Communication",
+        "Sales",
+        "GTM",
+        "Consulting"
+      ],
+      "hourly_min": 110,
+      "hourly_max": 300,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 110.0,
+      "pay_max": 300.0,
+      "pay_unit": "hour",
+      "location_raw": "United States & Canada",
+      "referral_url": "https://jobs.micro1.ai/post/90902472-c9d4-4726-bb0b-a82135b1e5ba?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "7d556c61-7697-4457-8448-a48872a73b1f",
       "title": "AI/ML Engineer, Internal Platforms",
       "domain_slug": "ai-machine-learning",
@@ -8239,34 +8244,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote, worldwide",
       "referral_url": "https://jobs.micro1.ai/post/ff8a1e9d-e311-4cae-a30c-2d6de88401b0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "e5a0105a-1535-4ea8-97ff-d6ff43441e42",
-      "title": "Software Engineer - Backend",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-11-11 13:07:39",
-      "skills": [
-        "Python3",
-        "JAVA",
-        "Rust",
-        "Algorithms",
-        "Basics C++",
-        "Typescript",
-        "bug fixing",
-        "feature implementation",
-        "codebase refactoring",
-        "performance optimization"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 100,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 100.0,
-      "pay_unit": "hour",
-      "location_raw": "Fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/e5a0105a-1535-4ea8-97ff-d6ff43441e42?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "36e76ca9-8c78-4508-ad3a-817e9a12dfea",
@@ -9582,30 +9559,6 @@
       "referral_url": "https://jobs.micro1.ai/post/f0a479de-d301-42c3-93ec-b68b0074ce6e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "00ad74df-491a-4327-a38c-5dc7d484ad77",
-      "title": "Finance & Accounting Expert",
-      "domain_slug": "finance",
-      "date_posted": "2026-10-24 15:40:37",
-      "skills": [
-        "Turning Real Finance Work Into a Defined Task",
-        "Objective Grading Criteria",
-        "Reconciliation and Error Diagnosis",
-        "Judgment in Reporting and Analysis",
-        "Working Across Documents",
-        "AI training"
-      ],
-      "hourly_min": 40,
-      "hourly_max": 90,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 40.0,
-      "pay_max": 90.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, global",
-      "referral_url": "https://jobs.micro1.ai/post/00ad74df-491a-4327-a38c-5dc7d484ad77?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "0e5cfd61-fe27-4955-ad5c-952e6e5d8198",
       "title": "Member of Technical Staff, Data Engineering",
       "domain_slug": "software-engineering",
@@ -10710,79 +10663,6 @@
       "referral_url": "https://jobs.micro1.ai/post/d83eb4ea-612b-4232-a83d-896364625827?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "6edb7bba-063e-423e-bc2d-40758b70092f",
-      "title": "Life Sciences Research Assistant",
-      "domain_slug": "sciences-research",
-      "date_posted": "2026-09-16 21:15:48",
-      "skills": [
-        "Methodological rigor",
-        "Source synthesis",
-        "Rubric fidelity",
-        "Data interpretation",
-        "Protocol fidelity"
-      ],
-      "hourly_min": 30,
-      "hourly_max": 50,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 30.0,
-      "pay_max": 50.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/6edb7bba-063e-423e-bc2d-40758b70092f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "1826f264-38a0-48c0-9c12-ad50a7433051",
-      "title": "Mechanical Engineer ",
-      "domain_slug": "applied-engineering",
-      "date_posted": "2026-09-16 21:03:19",
-      "skills": [
-        "3D CAD modeling",
-        "interpreting technical drawings",
-        "Conceptual understanding of stress analysis/FEA",
-        "Technical documentation (specs",
-        "tolerances)",
-        "SolidWorks",
-        "NX",
-        "Creo",
-        "or CATIA"
-      ],
-      "hourly_min": 55,
-      "hourly_max": 100,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 55.0,
-      "pay_max": 100.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/1826f264-38a0-48c0-9c12-ad50a7433051?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "f7ff5f2a-cbff-4e3d-ad83-1019155c246a",
-      "title": "Statistician ",
-      "domain_slug": "sciences-research",
-      "date_posted": "2026-09-16 20:59:03",
-      "skills": [
-        "Data cleaning and preparation (dirty data)",
-        "Basic descriptive and inferential statistics",
-        "Programming in Python or R for analysis",
-        "Data visualization",
-        "Communicating findings to a non-technical audience"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/f7ff5f2a-cbff-4e3d-ad83-1019155c246a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "076f4149-4798-4082-b157-d35d179a869f",
       "title": "Commercial Attorney",
       "domain_slug": "law",
@@ -11227,48 +11107,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming.",
       "referral_url": "https://jobs.micro1.ai/post/204600bf-1abe-4ab0-a474-cd2264999149?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "462ba1b8-b788-417c-89f4-c6acdce123fe",
-      "title": "Backend Engineer",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-04-17 11:08:35",
-      "skills": [
-        "Python",
-        "JAVA",
-        "FastAPI"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 110,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 110.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/462ba1b8-b788-417c-89f4-c6acdce123fe?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "f55c5e8b-d0e2-427c-b84f-7642e66e263f",
-      "title": "Backend C#/.NET Developer ",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-04-17 10:33:58",
-      "skills": [
-        "C#",
-        ".NET",
-        "MySQL"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 110,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 110.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/f55c5e8b-d0e2-427c-b84f-7642e66e263f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     }
   ]
 }
