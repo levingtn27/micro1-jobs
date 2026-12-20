@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T16:30:02Z",
-  "count": 427,
+  "updated_at": "2026-12-20T20:30:06Z",
+  "count": 429,
   "jobs": [
     {
       "job_id": "cec30419-8f39-44f6-acce-c77a418b9d5b",
@@ -9897,6 +9897,28 @@
       "referral_url": "https://jobs.micro1.ai/post/44e3c54b-c818-43f9-aa68-5d692cdcb257?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "7827dcd2-17d7-46a7-8d58-3ef6ff3930f4",
+      "title": "At-Home Video Recorder",
+      "domain_slug": "generalist",
+      "date_posted": "2026-10-19 17:15:41",
+      "skills": [
+        "Smartphone",
+        "Video Recording",
+        "Attention to Detail",
+        "Household Tasks"
+      ],
+      "hourly_min": 15,
+      "hourly_max": 15,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 15.0,
+      "pay_max": 15.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming.",
+      "referral_url": "https://jobs.micro1.ai/post/7827dcd2-17d7-46a7-8d58-3ef6ff3930f4?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "1fdcfc88-24fa-4378-9e5a-2ca0ac983f8e",
       "title": "Puzzle Solver (Coding)",
       "domain_slug": "software-engineering",
@@ -10513,6 +10535,28 @@
       "pay_unit": "hour",
       "location_raw": "Remote - experts based in Latin America and the Caribbean. Selected countries include:",
       "referral_url": "https://jobs.micro1.ai/post/a1ecbac3-a024-4732-bce7-7ac2e447571d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "de83ff2f-bdd2-4862-aff9-7158cd327038",
+      "title": "At-Home Video Recorder (U.S)",
+      "domain_slug": "robotics",
+      "date_posted": "2026-08-10 11:30:05",
+      "skills": [
+        "Smartphone",
+        "Video Recording",
+        "Attention to detail",
+        "Household Task"
+      ],
+      "hourly_min": 10,
+      "hourly_max": 15,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 10.0,
+      "pay_max": 15.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, New York, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming.",
+      "referral_url": "https://jobs.micro1.ai/post/de83ff2f-bdd2-4862-aff9-7158cd327038?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "e511d686-859b-422d-8562-70f7c8257035",
