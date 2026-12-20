@@ -1,7 +1,32 @@
 {
-  "updated_at": "2026-12-20T04:30:02Z",
-  "count": 426,
+  "updated_at": "2026-12-20T08:30:04Z",
+  "count": 427,
   "jobs": [
+    {
+      "job_id": "cec30419-8f39-44f6-acce-c77a418b9d5b",
+      "title": "Lead Solutions Architect",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-12-20 07:47:34",
+      "skills": [
+        "Enterprise Solutions Architecture",
+        "AI Agents & LLM Engineering",
+        "AI Evaluation & Reliability",
+        "Technical Discovery & Solution Scoping"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 400000,
+        "min": 300000
+      },
+      "pay_min": 300000.0,
+      "pay_max": 400000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/cec30419-8f39-44f6-acce-c77a418b9d5b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "9b51cdb7-c74a-4d95-90f5-c299a2ac080b",
       "title": "Medical Writer (Pharmaceutical)",
