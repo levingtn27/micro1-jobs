@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T00:30:02Z",
-  "count": 428,
+  "updated_at": "2026-12-21T04:30:04Z",
+  "count": 429,
   "jobs": [
     {
       "job_id": "cec30419-8f39-44f6-acce-c77a418b9d5b",
@@ -9862,6 +9862,28 @@
       "pay_unit": "hour",
       "location_raw": "US - Remote",
       "referral_url": "https://jobs.micro1.ai/post/44e3c54b-c818-43f9-aa68-5d692cdcb257?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "82310fe1-2ad6-4b48-9434-57f2ea679bac",
+      "title": "At-Home Video Recorder (LATAM)",
+      "domain_slug": "generalist",
+      "date_posted": "2026-10-19 17:27:13",
+      "skills": [
+        "Smartphone",
+        "Video Recording",
+        "Attention to Detail",
+        "Household Tasks"
+      ],
+      "hourly_min": 6,
+      "hourly_max": 6,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 6.0,
+      "pay_max": 6.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote - experts based in Latin America and the Caribbean. Selected countries include:",
+      "referral_url": "https://jobs.micro1.ai/post/82310fe1-2ad6-4b48-9434-57f2ea679bac?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "7827dcd2-17d7-46a7-8d58-3ef6ff3930f4",
