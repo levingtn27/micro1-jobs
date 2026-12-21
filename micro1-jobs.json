@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T20:30:06Z",
-  "count": 429,
+  "updated_at": "2026-12-21T00:30:02Z",
+  "count": 428,
   "jobs": [
     {
       "job_id": "cec30419-8f39-44f6-acce-c77a418b9d5b",
@@ -7592,39 +7592,6 @@
       "pay_unit": "year",
       "location_raw": "Remote- US Only",
       "referral_url": "https://jobs.micro1.ai/post/1ebd1654-9d61-43fc-8d39-4821483d2265?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "b9160cd0-6896-4788-9935-596c225594b7",
-      "title": "Robotics Data Collection Specialist (U.S Based)",
-      "domain_slug": "robotics",
-      "date_posted": "2026-11-21 05:29:47",
-      "skills": [
-        "robotics hardware",
-        "sensor platforms",
-        "data annotation",
-        "python",
-        "data validation",
-        "quality assurance",
-        "technical documentation",
-        "data curation",
-        "problem-solving",
-        "attention to detail",
-        "written communication",
-        "verbal communication",
-        "adaptability",
-        "data preprocessing",
-        "simulation environments"
-      ],
-      "hourly_min": 20,
-      "hourly_max": 40,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 20.0,
-      "pay_max": 40.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/b9160cd0-6896-4788-9935-596c225594b7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "a0ad851b-9953-4630-a348-334ce7f4234f",
