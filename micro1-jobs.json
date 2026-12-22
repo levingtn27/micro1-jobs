@@ -1,7 +1,73 @@
 {
-  "updated_at": "2026-12-22T16:30:05Z",
-  "count": 430,
+  "updated_at": "2026-12-22T20:30:06Z",
+  "count": 432,
   "jobs": [
+    {
+      "job_id": "56f60576-cc05-4348-8a6c-58b7f2b3f995",
+      "title": "Pediatric Clinician",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-22 18:34:36",
+      "skills": [
+        "Pediatrics",
+        "EHR chart review",
+        "Preventive care guidelines",
+        "Epic"
+      ],
+      "hourly_min": 70,
+      "hourly_max": 100,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 70.0,
+      "pay_max": 100.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote (US)",
+      "referral_url": "https://jobs.micro1.ai/post/56f60576-cc05-4348-8a6c-58b7f2b3f995?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "d729cf11-665a-4baf-b905-a88b723c2e20",
+      "title": "Outpatient Coder",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-22 17:27:00",
+      "skills": [
+        "ICD-10",
+        "CPT",
+        "E/M Leveling",
+        "EMR"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 70,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 70.0,
+      "pay_unit": "hour",
+      "location_raw": "United States, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/d729cf11-665a-4baf-b905-a88b723c2e20?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "c2f141bf-7cc4-4b87-ad75-45e19698c795",
+      "title": "Inpatient Coder",
+      "domain_slug": "medicine",
+      "date_posted": "2026-12-22 16:54:56",
+      "skills": [
+        "ICD-10-CM",
+        "DRG",
+        "EMR",
+        "Clinical Documentation"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 70,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 70.0,
+      "pay_unit": "hour",
+      "location_raw": "United States, Remote",
+      "referral_url": "https://jobs.micro1.ai/post/c2f141bf-7cc4-4b87-ad75-45e19698c795?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "ef0ad974-0587-4f7e-95b4-c3665c59fb02",
       "title": "Venture Capital Attorney",
@@ -1370,7 +1436,7 @@
     },
     {
       "job_id": "553862b4-a7dd-4085-9ac6-4f670a16d6ec",
-      "title": "Rocket and Advanced Defense SME",
+      "title": "Advanced Defense SME",
       "domain_slug": "other",
       "date_posted": "2026-12-14 17:31:25",
       "skills": [
@@ -9110,28 +9176,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/fc778864-9bfa-4750-95da-4859df2e8caf?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "01569fb2-dd8c-47e7-b410-342f5f7c92d9",
-      "title": "Inpatient Coder",
-      "domain_slug": "medicine",
-      "date_posted": "2026-10-30 20:50:13",
-      "skills": [
-        "ICD-10-CM",
-        "DRG",
-        "EMR",
-        "Clinical Documentation"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 70,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 70.0,
-      "pay_unit": "hour",
-      "location_raw": "United States, Remote",
-      "referral_url": "https://jobs.micro1.ai/post/01569fb2-dd8c-47e7-b410-342f5f7c92d9?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "b07a34c5-1ab7-48f1-b819-de71092f4886",
