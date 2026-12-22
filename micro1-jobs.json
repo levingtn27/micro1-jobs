@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T04:30:02Z",
-  "count": 423,
+  "updated_at": "2026-12-22T08:30:11Z",
+  "count": 429,
   "jobs": [
     {
       "job_id": "bf94217f-7da3-4c51-bce9-1c6609c96f2c",
@@ -1765,6 +1765,102 @@
       "pay_unit": "hour",
       "location_raw": "Remote - Based in United States or Canada",
       "referral_url": "https://jobs.micro1.ai/post/e367f4bf-33f8-40ef-8674-223e8584ba20?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "ef9ab42f-cf16-4df0-9ce5-83027f2be57e",
+      "title": "Backend Engineer ",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-12-11 17:19:17",
+      "skills": [
+        "Backend Developement"
+      ],
+      "hourly_min": 65,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 65.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/ef9ab42f-cf16-4df0-9ce5-83027f2be57e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "52aa43d8-136f-49e9-878b-8d2c0294cfbd",
+      "title": "Software Developer",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-12-11 17:11:46",
+      "skills": [
+        "Python",
+        "Rust",
+        "GoLang",
+        "Full-stack",
+        "JAVA",
+        "Node.js",
+        "Android Development",
+        "iOS Development"
+      ],
+      "hourly_min": 65,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 65.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/52aa43d8-136f-49e9-878b-8d2c0294cfbd?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "2be2c6aa-c90f-4308-85ce-9c1d04e03c30",
+      "title": "Full Stack Developer",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-12-11 17:04:49",
+      "skills": [
+        "Node.js",
+        "Typescript",
+        "React",
+        "Angular",
+        "GoLang",
+        "API Integrations",
+        "FastAPI",
+        "REST API",
+        "React Native",
+        "Shopify",
+        "Wordpress",
+        "Nest.js"
+      ],
+      "hourly_min": 65,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 65.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/2be2c6aa-c90f-4308-85ce-9c1d04e03c30?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "e907ce21-988d-4d34-87b1-a902bbd07316",
+      "title": "Frontend Engineer",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-12-11 16:55:31",
+      "skills": [
+        "JavaScript",
+        "Typescript",
+        "React"
+      ],
+      "hourly_min": 65,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 65.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/e907ce21-988d-4d34-87b1-a902bbd07316?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "9a3c088d-285b-4414-8c98-1c30902f0588",
@@ -7692,6 +7788,31 @@
       "referral_url": "https://jobs.micro1.ai/post/7d556c61-7697-4457-8448-a48872a73b1f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "094f341c-e550-41cf-b489-e75d35e7d90e",
+      "title": "UI/UX Designer",
+      "domain_slug": "other",
+      "date_posted": "2026-11-18 08:59:59",
+      "skills": [
+        "UI/UX & Product Design",
+        "Visual Design & Design Systems",
+        "Figma & Interactive Prototyping",
+        "AI-Assisted Design Workflows"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 250000,
+        "min": 160000
+      },
+      "pay_min": 160000.0,
+      "pay_max": 250000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/094f341c-e550-41cf-b489-e75d35e7d90e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "24119d95-0db7-463e-9137-ee958c847c6e",
       "title": "Professional Photographer – Sony A1 II or a7R VI (Remote, Project-Based)",
       "domain_slug": "arts-design",
@@ -9400,7 +9521,7 @@
     },
     {
       "job_id": "c4d9c64f-c30e-44fe-a32b-8ee6569b47b8",
-      "title": "Member of Technical Staff, Infrastructure",
+      "title": "Member of Technical Staff, Infrastructure Engineering",
       "domain_slug": "software-engineering",
       "date_posted": "2026-10-24 10:16:20",
       "skills": [
@@ -10284,6 +10405,31 @@
       "pay_unit": "year",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/d2321880-8435-45d5-98c6-c8340aae8c9f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "5c4d1820-c59b-43c1-aad3-c069fd4c1c4d",
+      "title": "Software Engineer, Product Engineering",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-09-08 17:27:26",
+      "skills": [
+        "JS/TS",
+        "AI-Native Engineering",
+        "End-to-End Product Ownership",
+        "Backend Architecture & Scalability"
+      ],
+      "hourly_min": 8,
+      "hourly_max": 9,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 300000,
+        "min": 200000
+      },
+      "pay_min": 200000.0,
+      "pay_max": 300000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/5c4d1820-c59b-43c1-aad3-c069fd4c1c4d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "c4289f4e-1884-4dd0-bdae-af3757d84daf",
