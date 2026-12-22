@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:30:11Z",
+  "updated_at": "2026-12-22T00:30:06Z",
   "count": 423,
   "jobs": [
     {
@@ -7568,50 +7568,27 @@
       "referral_url": "https://jobs.micro1.ai/post/aa257e80-a3d6-48a6-9f66-c4cd3c76443d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "184ab02e-aa21-49dc-b8de-65ba59d06327",
-      "title": "Talent Support Specialist",
-      "domain_slug": "business-operations",
-      "date_posted": "2026-11-22 20:39:54",
+      "job_id": "a8c0d211-1f48-46aa-b552-fd1e3fb6c8ba",
+      "title": "Medical Doctor / Physician  (Mexico Only)",
+      "domain_slug": "medicine",
+      "date_posted": "2026-11-20 23:08:27",
       "skills": [
-        "Large Scale Onboarding",
-        "Talent Ops",
-        "Talent Operations"
+        "clinical expertise",
+        "medical content review",
+        "english communication",
+        "attention to detail",
+        "ai model evaluation"
       ],
-      "hourly_min": 15,
-      "hourly_max": 20,
+      "hourly_min": 140,
+      "hourly_max": 140,
       "monthly_min": null,
       "monthly_max": null,
       "yearly": null,
-      "pay_min": 15.0,
-      "pay_max": 20.0,
+      "pay_min": 140.0,
+      "pay_max": 140.0,
       "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/184ab02e-aa21-49dc-b8de-65ba59d06327?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "1ebd1654-9d61-43fc-8d39-4821483d2265",
-      "title": "Member of Legal Staff, Legal AI Product Lead",
-      "domain_slug": "law",
-      "date_posted": "2026-11-22 15:06:03",
-      "skills": [
-        "Legal AI Workflows",
-        "Legal",
-        "AI Agents",
-        "Product Development"
-      ],
-      "hourly_min": null,
-      "hourly_max": null,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 390000,
-        "min": 340000
-      },
-      "pay_min": 340000.0,
-      "pay_max": 390000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote- US Only",
-      "referral_url": "https://jobs.micro1.ai/post/1ebd1654-9d61-43fc-8d39-4821483d2265?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+      "location_raw": "Mexico (Remote)",
+      "referral_url": "https://jobs.micro1.ai/post/a8c0d211-1f48-46aa-b552-fd1e3fb6c8ba?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "a0ad851b-9953-4630-a348-334ce7f4234f",
@@ -7798,6 +7775,28 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/539bd8bc-374f-4c75-bf03-0648c3b9c47d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "ef804d87-812e-4f58-ab40-768af005ae11",
+      "title": "Competitive Data Scientist (Kaggle)",
+      "domain_slug": "ai-machine-learning",
+      "date_posted": "2026-11-16 16:32:21",
+      "skills": [
+        "ML Engineering",
+        "Data Science",
+        "Mathematics",
+        "Coding"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/ef804d87-812e-4f58-ab40-768af005ae11?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "6051f146-9e74-44ba-bd0e-6558aab95afa",
