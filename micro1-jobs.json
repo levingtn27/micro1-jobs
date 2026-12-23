@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T16:30:04Z",
-  "count": 416,
+  "updated_at": "2026-12-23T20:30:04Z",
+  "count": 417,
   "jobs": [
     {
       "job_id": "7c7f7361-b824-4201-82b6-db147f9d140e",
@@ -10098,6 +10098,28 @@
       "pay_unit": "year",
       "location_raw": "Hybrid - Washington, D.C.",
       "referral_url": "https://jobs.micro1.ai/post/c4289f4e-1884-4dd0-bdae-af3757d84daf?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "7a5153bb-963c-4da6-82a8-a5f20253bf14",
+      "title": "Funds Attorney",
+      "domain_slug": "law",
+      "date_posted": "2026-08-20 23:03:51",
+      "skills": [
+        "Fund Management",
+        "Fund Formation",
+        "Contract Redlining",
+        "Contract Negotiations"
+      ],
+      "hourly_min": 90,
+      "hourly_max": 150,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 90.0,
+      "pay_max": 150.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/7a5153bb-963c-4da6-82a8-a5f20253bf14?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "15313f3d-5600-4d96-b45f-b8dfafbee976",
