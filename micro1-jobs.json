@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T08:30:09Z",
-  "count": 412,
+  "updated_at": "2026-12-24T12:30:04Z",
+  "count": 411,
   "jobs": [
     {
       "job_id": "363c7c09-6789-45a5-b902-fa20fdad54ad",
@@ -7085,52 +7085,6 @@
       "referral_url": "https://jobs.micro1.ai/post/313ccd2b-f8ef-4b33-a51b-6aed0715e19e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "b7a0623b-f333-4183-a744-9879576aa933",
-      "title": "Mechanical Design Engineer — Robotics CNC Parts (Remote)",
-      "domain_slug": "applied-engineering",
-      "date_posted": "2026-11-25 14:05:07",
-      "skills": [
-        "GD&T",
-        "Tolerance Analysis",
-        "Robotics",
-        "Precision Machining",
-        "SolidWorks"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 155,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 155.0,
-      "pay_unit": "hour",
-      "location_raw": "Fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/b7a0623b-f333-4183-a744-9879576aa933?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "02be2f29-8914-413c-ac06-201f1b5b8909",
-      "title": " Mechanical Design Engineer — Semiconductor & Vacuum Hardware",
-      "domain_slug": "applied-engineering",
-      "date_posted": "2026-11-25 13:33:30",
-      "skills": [
-        "Design for Manufacturing",
-        "Vacuum Systems",
-        "Semiconductor Equipment",
-        "SolidWorks",
-        "CNC Part Design"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 155,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 155.0,
-      "pay_unit": "hour",
-      "location_raw": "Fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/02be2f29-8914-413c-ac06-201f1b5b8909?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "19dd49c8-27c4-4fd7-a171-6f7626c17de1",
       "title": "Research Scientist - Computer Science & Computational Physics",
       "domain_slug": "sciences-research",
@@ -7430,6 +7384,34 @@
       "pay_unit": "hour",
       "location_raw": "Fully Remote-Open Worldwide",
       "referral_url": "https://jobs.micro1.ai/post/9f1e63d5-0494-4124-9a1f-94be2378c42b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "b19269e4-c4b6-4bf2-9c66-6176053020e0",
+      "title": "Clinical Psychologist",
+      "domain_slug": "medicine",
+      "date_posted": "2026-11-23 15:41:40",
+      "skills": [
+        "psychological assessment",
+        "clinical documentation review",
+        "diagnosis and treatment planning",
+        "analytical skills",
+        "attention to detail",
+        "written communication",
+        "feedback delivery",
+        "evidence-based mental health treatment",
+        "clinical reasoning",
+        "patient care experience"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 70,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 70.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote, United States only",
+      "referral_url": "https://jobs.micro1.ai/post/b19269e4-c4b6-4bf2-9c66-6176053020e0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "16a30c0f-7cb0-4587-82e1-0de5c2762cd7",
