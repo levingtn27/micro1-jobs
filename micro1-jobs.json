@@ -1,7 +1,32 @@
 {
-  "updated_at": "2026-12-24T04:30:02Z",
-  "count": 408,
+  "updated_at": "2026-12-24T08:30:09Z",
+  "count": 412,
   "jobs": [
+    {
+      "job_id": "363c7c09-6789-45a5-b902-fa20fdad54ad",
+      "title": "Software Engineer, Mobile App",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-12-24 06:29:39",
+      "skills": [
+        "React Native & TypeScript",
+        "Mobile App Development & Deployment",
+        "Backend Engineering & System Design",
+        "Agentic Engineering"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 350000,
+        "min": 220000
+      },
+      "pay_min": 220000.0,
+      "pay_max": 350000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/363c7c09-6789-45a5-b902-fa20fdad54ad?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "7c7f7361-b824-4201-82b6-db147f9d140e",
       "title": "Senior Accounting Expert (CPA/EA)",
@@ -3443,6 +3468,25 @@
       "pay_unit": "hour",
       "location_raw": "Remote, United States",
       "referral_url": "https://jobs.micro1.ai/post/214bb4e7-e5e4-40a6-b1fa-857ca9ecc4cc?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "c0407fb0-af52-4571-8343-e6367e6c4741",
+      "title": "STEM Expert",
+      "domain_slug": "other",
+      "date_posted": "2026-12-08 00:13:00",
+      "skills": [
+        "Biology"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/c0407fb0-af52-4571-8343-e6367e6c4741?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "4eaceca8-77fd-4953-bab2-4f046c6f8f47",
@@ -7409,6 +7453,27 @@
       "referral_url": "https://jobs.micro1.ai/post/16a30c0f-7cb0-4587-82e1-0de5c2762cd7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "210d9d7c-bf43-466a-a401-56a4675bb2b2",
+      "title": "Lean 4 Developer",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-11-23 01:46:49",
+      "skills": [
+        "Lean 4",
+        "Mathematics",
+        "Theorem Proving"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/210d9d7c-bf43-466a-a401-56a4675bb2b2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "7bb29087-0c94-4f52-a89f-a8932e4894eb",
       "title": "Math Programmer (Lean 4)",
       "domain_slug": "software-engineering",
@@ -7451,6 +7516,28 @@
       "pay_unit": "hour",
       "location_raw": "Mexico (Remote)",
       "referral_url": "https://jobs.micro1.ai/post/a8c0d211-1f48-46aa-b552-fd1e3fb6c8ba?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "32f53086-51ef-4e17-8865-0b8f0bf8a6fa",
+      "title": "GPU Programming Software Engineer",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-11-20 16:36:06",
+      "skills": [
+        "CUDA",
+        "WebGPU",
+        "GLSL",
+        "C++"
+      ],
+      "hourly_min": 50,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 50.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/32f53086-51ef-4e17-8865-0b8f0bf8a6fa?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "76b0e621-b4f4-4fa4-bd7b-c4fe96f96610",
