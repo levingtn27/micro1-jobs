@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T00:30:02Z",
-  "count": 391,
+  "updated_at": "2026-12-25T04:30:04Z",
+  "count": 392,
   "jobs": [
     {
       "job_id": "363c7c09-6789-45a5-b902-fa20fdad54ad",
@@ -9723,6 +9723,27 @@
       "pay_unit": "hour",
       "location_raw": "Remote - Latin America",
       "referral_url": "https://jobs.micro1.ai/post/160d69de-5d1f-4ecc-95c2-2cd23b60cea8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "6a56a90b-6a8b-4f88-863e-378f334cb06d",
+      "title": "Gravador(a) de Vídeos em Casa",
+      "domain_slug": "robotics",
+      "date_posted": "2026-07-15 17:06:21",
+      "skills": [
+        "Captura de Video",
+        "Atenção a Detalhes",
+        "Taréficas Domésticas"
+      ],
+      "hourly_min": 6,
+      "hourly_max": 6,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 6.0,
+      "pay_max": 6.0,
+      "pay_unit": "hour",
+      "location_raw": "Remoto – profissionais baseados na América Latina e no Caribe. Países elegíveis incluem:",
+      "referral_url": "https://jobs.micro1.ai/post/6a56a90b-6a8b-4f88-863e-378f334cb06d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "f013d7ae-8c68-4316-a2a9-fd5bf4a8bc37",
