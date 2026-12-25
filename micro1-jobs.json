@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T20:30:04Z",
-  "count": 409,
+  "updated_at": "2026-12-25T00:30:02Z",
+  "count": 391,
   "jobs": [
     {
       "job_id": "363c7c09-6789-45a5-b902-fa20fdad54ad",
@@ -6940,58 +6940,6 @@
       "referral_url": "https://jobs.micro1.ai/post/131b694b-e7e3-439d-a097-39ed17a4045c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "9edded39-4798-484c-9973-1b1a5628cd19",
-      "title": "Radiation Oncologist",
-      "domain_slug": "medicine",
-      "date_posted": "2026-11-25 19:49:14",
-      "skills": [
-        "radiation oncology",
-        "clinical data review",
-        "evidence-based medicine",
-        "written communication",
-        "verbal communication"
-      ],
-      "hourly_min": 100,
-      "hourly_max": 150,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 100.0,
-      "pay_max": 150.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/9edded39-4798-484c-9973-1b1a5628cd19?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "775e01a4-c2ea-47a4-ae2e-7c9e129a4409",
-      "title": "Military Operations Expert",
-      "domain_slug": "other",
-      "date_posted": "2026-11-25 19:25:56",
-      "skills": [
-        "military operations expertise",
-        "tactical decision-making",
-        "operational planning",
-        "rules of engagement (roe)",
-        "law of armed conflict (loac)",
-        "scenario evaluation",
-        "written communication",
-        "critical thinking",
-        "attention to detail",
-        "military intelligence",
-        "combat operations assessment"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/775e01a4-c2ea-47a4-ae2e-7c9e129a4409?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "313ccd2b-f8ef-4b33-a51b-6aed0715e19e",
       "title": "Imagery Analyst (Drone & Maritime)",
       "domain_slug": "generalist",
@@ -7014,235 +6962,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote (U.S.)",
       "referral_url": "https://jobs.micro1.ai/post/313ccd2b-f8ef-4b33-a51b-6aed0715e19e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "19dd49c8-27c4-4fd7-a171-6f7626c17de1",
-      "title": "Research Scientist - Computer Science & Computational Physics",
-      "domain_slug": "sciences-research",
-      "date_posted": "2026-11-25 12:31:41",
-      "skills": [
-        "Computational rigor",
-        "Complex problem solving - Research",
-        "Problem framing"
-      ],
-      "hourly_min": 100,
-      "hourly_max": 400,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 100.0,
-      "pay_max": 400.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/19dd49c8-27c4-4fd7-a171-6f7626c17de1?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "1a0d6a4e-8993-49cf-aaed-447a1374cdcb",
-      "title": "Federal Budget Analyst",
-      "domain_slug": "other",
-      "date_posted": "2026-11-25 05:05:10",
-      "skills": [
-        "Budget Administration",
-        "Budget Execution",
-        "Financial Management Analysis",
-        "Technical Competency",
-        "GS-0560",
-        "GS-0501",
-        "GS-0510"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 85,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 85.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/1a0d6a4e-8993-49cf-aaed-447a1374cdcb?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "5f8a86a6-3218-49ba-b1ab-e3ae4fc32010",
-      "title": "Federal Grants Specialist",
-      "domain_slug": "other",
-      "date_posted": "2026-11-25 04:59:25",
-      "skills": [
-        "Customer Service",
-        "Teamwork",
-        "Attention to Detail",
-        "GS-1109",
-        "Grant Management"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 85,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 85.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/5f8a86a6-3218-49ba-b1ab-e3ae4fc32010?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "6dfc21d0-1a51-445a-9952-45b54a67f79a",
-      "title": "Federal Special Agent",
-      "domain_slug": "other",
-      "date_posted": "2026-11-25 04:54:12",
-      "skills": [
-        "Criminal Law",
-        "Criminal Investigation",
-        "Stress Tolerance",
-        "GS-1811",
-        "GS-1801"
-      ],
-      "hourly_min": 70,
-      "hourly_max": 100,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 70.0,
-      "pay_max": 100.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/6dfc21d0-1a51-445a-9952-45b54a67f79a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "5c636ea0-d345-4e44-8649-917a24a63b8e",
-      "title": "Federal IT Specialist (Security & Systems)",
-      "domain_slug": "cybersecurity",
-      "date_posted": "2026-11-25 04:48:17",
-      "skills": [
-        "Hardware Repair",
-        "GS-2210",
-        "Information Security",
-        "Network Administration",
-        "Incident Response"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 105,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 105.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/5c636ea0-d345-4e44-8649-917a24a63b8e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "fbfaafa9-6d10-42e4-b2bf-b3f772b5c903",
-      "title": "VA Claims Specialist – Remote",
-      "domain_slug": "other",
-      "date_posted": "2026-11-25 04:38:20",
-      "skills": [
-        "Benefit Determination",
-        "Quality Assurance",
-        "Disability Compensation",
-        "Evidence Gathering",
-        "VBMS",
-        "GS-0996"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 85,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 85.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/fbfaafa9-6d10-42e4-b2bf-b3f772b5c903?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "391aaea1-d889-414d-9407-0b54c6fba720",
-      "title": "Federal Regulatory Analyst",
-      "domain_slug": "business-operations",
-      "date_posted": "2026-11-25 04:22:56",
-      "skills": [
-        "federal rulemaking process",
-        "regulatory analysis",
-        "public comment analysis",
-        "legal writing",
-        "policy drafting",
-        "evidence-based reasoning",
-        "regulatory compliance",
-        "administrative law",
-        "familiarity with federal register",
-        "familiarity with regulations.gov",
-        "omb regulatory review"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 70,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 70.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/391aaea1-d889-414d-9407-0b54c6fba720?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "bd12b181-54fd-4f46-8d7b-fc5d3336bf40",
-      "title": "Federal Government Auditor",
-      "domain_slug": "business-operations",
-      "date_posted": "2026-11-25 04:16:17",
-      "skills": [
-        "government auditing standards",
-        "performance audits",
-        "financial audits",
-        "report writing",
-        "critical thinking",
-        "attention to detail",
-        "content review",
-        "scenario development",
-        "collaboration",
-        "communication"
-      ],
-      "hourly_min": 65,
-      "hourly_max": 75,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 65.0,
-      "pay_max": 75.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/bd12b181-54fd-4f46-8d7b-fc5d3336bf40?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "f6530d33-347c-4258-9a12-95b52f582b5c",
-      "title": "Program Analyst, Federal Agency Experience",
-      "domain_slug": "business-operations",
-      "date_posted": "2026-11-25 04:08:10",
-      "skills": [
-        "federal program management",
-        "policy analysis",
-        "decision memo writing",
-        "program evaluation",
-        "executive briefing preparation",
-        "written communication",
-        "verbal communication",
-        "attention to detail",
-        "collaborative teamwork",
-        "asynchronous communication",
-        "federal government processes knowledge",
-        "strategic planning",
-        "performance measurement",
-        "after-action report writing",
-        "scenario development"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 80,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 80.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US-based only",
-      "referral_url": "https://jobs.micro1.ai/post/f6530d33-347c-4258-9a12-95b52f582b5c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "4707b97f-e83a-4eeb-a9a3-45f9805547cd",
@@ -9370,34 +9089,6 @@
       "referral_url": "https://jobs.micro1.ai/post/6f83d131-cbf2-4817-a66f-99e05104eb47?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "1031bd16-b859-454b-a97c-a3b8ce1c606c",
-      "title": "Lawyer",
-      "domain_slug": "law",
-      "date_posted": "2026-10-22 20:37:28",
-      "skills": [
-        "legal research and analysis",
-        "bluebook citation formatting",
-        "legal writing and editing",
-        "cite-checking",
-        "us legal system knowledge",
-        "written and verbal communication",
-        "attention to detail",
-        "remote collaboration",
-        "feedback and critique",
-        "interpretation and synthesis of complex legal issues"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 80,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 80.0,
-      "pay_unit": "hour",
-      "location_raw": "US-Based (Remote)",
-      "referral_url": "https://jobs.micro1.ai/post/1031bd16-b859-454b-a97c-a3b8ce1c606c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "dc341efb-fab5-4d87-8916-e0f6fdb283fa",
       "title": "Senior Marine Cargo and Draft Surveyor",
       "domain_slug": "other",
@@ -9441,62 +9132,6 @@
       "referral_url": "https://jobs.micro1.ai/post/fd986cf9-2c5e-4945-ba63-da6b5b9e06d4?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "0e78e401-56d5-423c-8b26-bcf85bab25ff",
-      "title": "Junior Lawyer ",
-      "domain_slug": "law",
-      "date_posted": "2026-10-22 18:24:54",
-      "skills": [
-        "legal document review",
-        "bluebook citation",
-        "legal writing and editing",
-        "legal analysis",
-        "cite-checking",
-        "attention to detail",
-        "remote collaboration",
-        "clear written and verbal communication",
-        "quality assurance",
-        "summarizing complex legal concepts"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 80,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 80.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/0e78e401-56d5-423c-8b26-bcf85bab25ff?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "dc2ca458-5a54-4d0a-971b-3e9aff15a123",
-      "title": "Law Student",
-      "domain_slug": "law",
-      "date_posted": "2026-10-22 18:11:19",
-      "skills": [
-        "legal research",
-        "legal writing",
-        "bluebook citation formatting",
-        "cite-checking",
-        "editorial review",
-        "us legal system knowledge",
-        "analytical reasoning",
-        "written communication",
-        "verbal communication",
-        "attention to detail"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 80,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 80.0,
-      "pay_unit": "hour",
-      "location_raw": "US-based (Remote)",
-      "referral_url": "https://jobs.micro1.ai/post/dc2ca458-5a54-4d0a-971b-3e9aff15a123?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "eacb1c2b-82a3-4395-87cb-168ccf8adcf8",
       "title": "US Macroeconomist",
       "domain_slug": "finance",
@@ -9523,31 +9158,6 @@
       "pay_unit": "hour",
       "location_raw": "United States (Remote)",
       "referral_url": "https://jobs.micro1.ai/post/eacb1c2b-82a3-4395-87cb-168ccf8adcf8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "b96124bf-0f96-4673-8d17-98a921e907ab",
-      "title": "Domain Researcher, Finance (M&A)",
-      "domain_slug": "finance",
-      "date_posted": "2026-10-22 01:30:51",
-      "skills": [
-        "Financial Research",
-        "Enterprise AI",
-        "Benchmarking",
-        "Agentic Finance Workflows"
-      ],
-      "hourly_min": 6,
-      "hourly_max": 8,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 800000,
-        "min": 400000
-      },
-      "pay_min": 400000.0,
-      "pay_max": 800000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/b96124bf-0f96-4673-8d17-98a921e907ab?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "44e3c54b-c818-43f9-aa68-5d692cdcb257",
@@ -9800,56 +9410,6 @@
       "referral_url": "https://jobs.micro1.ai/post/cf33e75a-c1e5-4255-a96c-81f2b7a52947?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "b2aea41e-8dff-41f5-9b92-b199dc0b1bb9",
-      "title": "Domain Researcher, Legal",
-      "domain_slug": "law",
-      "date_posted": "2026-09-22 23:21:14",
-      "skills": [
-        "Legal Research",
-        "Enterprise AI",
-        "Benchmarking",
-        "Agentic Legal Workflows"
-      ],
-      "hourly_min": 7,
-      "hourly_max": 8,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 800000,
-        "min": 400000
-      },
-      "pay_min": 400000.0,
-      "pay_max": 800000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/b2aea41e-8dff-41f5-9b92-b199dc0b1bb9?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "d83eb4ea-612b-4232-a83d-896364625827",
-      "title": "Domain Researcher, Medical",
-      "domain_slug": "medicine",
-      "date_posted": "2026-09-22 23:20:04",
-      "skills": [
-        "Medical/Health Research",
-        "Enterprise AI",
-        "Benchmarking",
-        "Agentic Medical Workflows"
-      ],
-      "hourly_min": 7,
-      "hourly_max": 8,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 800000,
-        "min": 400000
-      },
-      "pay_min": 400000.0,
-      "pay_max": 800000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/d83eb4ea-612b-4232-a83d-896364625827?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "b1316606-46fb-4c3d-a4f9-5a2368e88d70",
       "title": "Associate Forward Deployed Engineer (aFDE)",
       "domain_slug": "software-engineering",
@@ -9869,31 +9429,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/b1316606-46fb-4c3d-a4f9-5a2368e88d70?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "44668e06-3191-4b5f-a41c-b19e05f46eb7",
-      "title": "Forward Deployed Engineer",
-      "domain_slug": "ai-machine-learning",
-      "date_posted": "2026-09-14 22:44:06",
-      "skills": [
-        "Python",
-        "LLM Systems",
-        "ML Infrastructure",
-        "RAG/AI Automation"
-      ],
-      "hourly_min": 250000,
-      "hourly_max": 400000,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 650000,
-        "min": 300000
-      },
-      "pay_min": 300000.0,
-      "pay_max": 650000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote / Travel-required",
-      "referral_url": "https://jobs.micro1.ai/post/44668e06-3191-4b5f-a41c-b19e05f46eb7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "d2321880-8435-45d5-98c6-c8340aae8c9f",
