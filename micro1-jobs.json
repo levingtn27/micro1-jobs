@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T20:30:02Z",
-  "count": 394,
+  "updated_at": "2026-12-26T00:30:04Z",
+  "count": 388,
   "jobs": [
     {
       "job_id": "363c7c09-6789-45a5-b902-fa20fdad54ad",
@@ -6834,112 +6834,6 @@
       "referral_url": "https://jobs.micro1.ai/post/a8a0b814-85d6-413e-9da9-1efc8a4f9576?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "17edfc7b-72f4-4a51-9e8d-7b2d2e58ce21",
-      "title": "Hospitality Worker (Toast POS User)",
-      "domain_slug": "business-operations",
-      "date_posted": "2026-11-26 11:14:32",
-      "skills": [
-        "Toast POS",
-        "Restaurant Operations",
-        "Point of Sale (POS) Systems",
-        "Order & Payment Management"
-      ],
-      "hourly_min": 28,
-      "hourly_max": 92,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 28.0,
-      "pay_max": 92.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/17edfc7b-72f4-4a51-9e8d-7b2d2e58ce21?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "83bbbcf2-f61d-474f-afdc-f9b7168d0ba2",
-      "title": "Formulation Scientist (Consumer & Household Products)",
-      "domain_slug": "sciences-research",
-      "date_posted": "2026-11-26 06:28:57",
-      "skills": [
-        "formulation development",
-        "chemical engineering",
-        "technical writing",
-        "regulatory compliance (consumer products)",
-        "remote collaboration",
-        "household cleaning product expertise",
-        "analytical skills",
-        "problem-solving",
-        "ingredient compatibility assessment",
-        "product performance evaluation"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 90,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 90.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/83bbbcf2-f61d-474f-afdc-f9b7168d0ba2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "209cffd5-91a1-456a-8996-b706f3bb727e",
-      "title": "Polymer Scientist (Plastics & Additives Formulation)",
-      "domain_slug": "sciences-research",
-      "date_posted": "2026-11-26 06:24:30",
-      "skills": [
-        "polymer chemistry",
-        "plastics formulation",
-        "additives formulation",
-        "materials engineering",
-        "performance testing",
-        "technical writing",
-        "scientific communication",
-        "regulatory awareness",
-        "sustainability considerations",
-        "problem-solving"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 100,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 100.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/209cffd5-91a1-456a-8996-b706f3bb727e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "131b694b-e7e3-439d-a097-39ed17a4045c",
-      "title": "Scientist (Natural Sweetener Discovery)",
-      "domain_slug": "sciences-research",
-      "date_posted": "2026-11-26 05:19:52",
-      "skills": [
-        "natural product discovery",
-        "computational chemistry",
-        "cheminformatics",
-        "molecular modeling",
-        "high-throughput screening",
-        "structure elucidation",
-        "data annotation",
-        "dataset curation",
-        "scientific communication",
-        "collaborative teamwork"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/131b694b-e7e3-439d-a097-39ed17a4045c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "313ccd2b-f8ef-4b33-a51b-6aed0715e19e",
       "title": "Imagery Analyst (Drone & Maritime)",
       "domain_slug": "generalist",
@@ -7766,33 +7660,6 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/7d277cc0-9dff-4c17-b08e-2ae37a72c9c8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "897f0ed9-1fec-447a-a48a-7d188823b207",
-      "title": "AI Trainer (Life Sciences)",
-      "domain_slug": "sciences-research",
-      "date_posted": "2026-11-09 16:07:52",
-      "skills": [
-        "Biology",
-        "Mathematics",
-        "Ecology",
-        "Materials Sciences",
-        "Earth",
-        "Climate and Oceans",
-        "Statistics",
-        "AI Training",
-        "Programming Skills"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/897f0ed9-1fec-447a-a48a-7d188823b207?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "0e0727e3-482b-4c4a-a26e-ef8ade369688",
@@ -9125,26 +8992,6 @@
       "referral_url": "https://jobs.micro1.ai/post/761ff1a6-68bf-4e45-8047-41f475c66823?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "6f83d131-cbf2-4817-a66f-99e05104eb47",
-      "title": "Rust Architect / Backend Developer",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-10-24 03:45:03",
-      "skills": [
-        "Rust",
-        "DevOps"
-      ],
-      "hourly_min": null,
-      "hourly_max": null,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": null,
-      "pay_max": null,
-      "pay_unit": null,
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/6f83d131-cbf2-4817-a66f-99e05104eb47?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "dc341efb-fab5-4d87-8916-e0f6fdb283fa",
       "title": "Senior Marine Cargo and Draft Surveyor",
       "domain_slug": "other",
@@ -9311,28 +9158,6 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/1fdcfc88-24fa-4378-9e5a-2ca0ac983f8e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "cf5d4a0d-4d70-4613-8123-c7d7919ea7a4",
-      "title": "Human Data Manager",
-      "domain_slug": "generalist",
-      "date_posted": "2026-10-09 19:18:27",
-      "skills": [
-        "Project Management",
-        "Data Operations",
-        "Quality Analysis",
-        "Human Data"
-      ],
-      "hourly_min": 40,
-      "hourly_max": 55,
-      "monthly_min": "3000.00",
-      "monthly_max": "5000.00",
-      "yearly": null,
-      "pay_min": 3000.0,
-      "pay_max": 5000.0,
-      "pay_unit": "month",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/cf5d4a0d-4d70-4613-8123-c7d7919ea7a4?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "dd0fdcbd-a2f8-4f74-8a93-8e7cf04f2dbe",
@@ -9690,6 +9515,29 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/e511d686-859b-422d-8562-70f7c8257035?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "07d29f55-367b-48a5-a5d8-6f993006d4be",
+      "title": "AI Training Data Contributor (College Students)",
+      "domain_slug": "robotics",
+      "date_posted": "2026-08-03 22:25:04",
+      "skills": [
+        "smartphone video recording",
+        "device compatibility testing",
+        "first-person video capture",
+        "following project guidelines",
+        "attention to detail"
+      ],
+      "hourly_min": 10,
+      "hourly_max": 15,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 10.0,
+      "pay_max": 15.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming.",
+      "referral_url": "https://jobs.micro1.ai/post/07d29f55-367b-48a5-a5d8-6f993006d4be?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "ed7e3327-b2bb-4cc5-8cd1-150b1399bd29",
