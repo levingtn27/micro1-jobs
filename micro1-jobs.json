@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T20:30:03Z",
-  "count": 388,
+  "updated_at": "2026-12-27T00:30:03Z",
+  "count": 384,
   "jobs": [
     {
       "job_id": "363c7c09-6789-45a5-b902-fa20fdad54ad",
@@ -6762,78 +6762,6 @@
       "referral_url": "https://jobs.micro1.ai/post/d6525e77-8a1e-459a-9442-5f4b3edecdac?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "5d3f6960-f04d-4907-a12e-c34782778925",
-      "title": "Lawyer",
-      "domain_slug": "law",
-      "date_posted": "2026-11-27 21:59:34",
-      "skills": [
-        "Contract Drafting",
-        "Contract Redlining",
-        "Contract Negotiation",
-        "NDA's",
-        "MSA's",
-        "DPA's"
-      ],
-      "hourly_min": 75,
-      "hourly_max": 90,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 75.0,
-      "pay_max": 90.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/5d3f6960-f04d-4907-a12e-c34782778925?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "396c070a-ef59-40a1-a540-267475b605f3",
-      "title": "General Counsel",
-      "domain_slug": "law",
-      "date_posted": "2026-11-27 21:42:35",
-      "skills": [
-        "Contract Drafting",
-        "Contract Redlining",
-        "Contract Negotiation",
-        "NDA's",
-        "MSA's",
-        "DPA's"
-      ],
-      "hourly_min": 75,
-      "hourly_max": 90,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 75.0,
-      "pay_max": 90.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/396c070a-ef59-40a1-a540-267475b605f3?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "a8a0b814-85d6-413e-9da9-1efc8a4f9576",
-      "title": "Transactional Attorney",
-      "domain_slug": "law",
-      "date_posted": "2026-11-27 21:24:28",
-      "skills": [
-        "Contract Drafting",
-        "Contract Redlining",
-        "Contract Negotiation",
-        "NDA's",
-        "MSA's",
-        "DPA's"
-      ],
-      "hourly_min": 75,
-      "hourly_max": 90,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 75.0,
-      "pay_max": 90.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/a8a0b814-85d6-413e-9da9-1efc8a4f9576?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "313ccd2b-f8ef-4b33-a51b-6aed0715e19e",
       "title": "Imagery Analyst (Drone & Maritime)",
       "domain_slug": "generalist",
@@ -8962,34 +8890,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote (Worldwide)",
       "referral_url": "https://jobs.micro1.ai/post/3afa60e3-4c33-4a5c-b6af-ca18270cc5b7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "761ff1a6-68bf-4e45-8047-41f475c66823",
-      "title": "Military Aviation SME",
-      "domain_slug": "other",
-      "date_posted": "2026-10-24 07:09:03",
-      "skills": [
-        "military aviation tactics",
-        "mission planning",
-        "weapons systems expertise",
-        "combat operations assessment",
-        "tactical decision-making",
-        "rules of engagement knowledge",
-        "clear written communication",
-        "operational mission experience",
-        "attention to detail",
-        "analytical reasoning"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote (Worldwide)",
-      "referral_url": "https://jobs.micro1.ai/post/761ff1a6-68bf-4e45-8047-41f475c66823?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "dc341efb-fab5-4d87-8916-e0f6fdb283fa",
