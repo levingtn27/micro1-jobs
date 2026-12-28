@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T04:30:05Z",
-  "count": 378,
+  "updated_at": "2026-12-28T08:30:02Z",
+  "count": 371,
   "jobs": [
     {
       "job_id": "363c7c09-6789-45a5-b902-fa20fdad54ad",
@@ -2152,52 +2152,6 @@
       "referral_url": "https://jobs.micro1.ai/post/833d8741-e480-4891-ae2c-e85bc548f1a2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "44744a55-c5df-4bfe-b7ab-1ac951282b56",
-      "title": "Legal Expert (Securities Law)",
-      "domain_slug": "law",
-      "date_posted": "2026-12-11 07:06:38",
-      "skills": [
-        "Securities Regulation",
-        "Private Placements",
-        "Securities Disclosure",
-        "Investment Adviser Compliance",
-        "Securities Enforcement"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote (USA & CANADA Only)",
-      "referral_url": "https://jobs.micro1.ai/post/44744a55-c5df-4bfe-b7ab-1ac951282b56?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "cd6bb76e-d0e4-46ac-a015-ad49a06211c9",
-      "title": "Legal Expert (Bankruptcy Law)",
-      "domain_slug": "law",
-      "date_posted": "2026-12-11 07:01:28",
-      "skills": [
-        "Bankruptcy and Insolvency",
-        "Corporate Restructuring",
-        "Creditor Rights",
-        "Bankruptcy Litigation",
-        "Legal Research and Writing"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote(US & CANADA Only)",
-      "referral_url": "https://jobs.micro1.ai/post/cd6bb76e-d0e4-46ac-a015-ad49a06211c9?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "1030bf90-beb5-45ce-b259-7d2b89f9af25",
       "title": "Legal Expert (Emerging Company & Venture Capital)",
       "domain_slug": "law",
@@ -2219,71 +2173,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote (USA & CANADA Only)",
       "referral_url": "https://jobs.micro1.ai/post/1030bf90-beb5-45ce-b259-7d2b89f9af25?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "6961efd0-741d-404f-ba51-f89adadcfdc4",
-      "title": "Legal Expert (Capital Markets Law)",
-      "domain_slug": "law",
-      "date_posted": "2026-12-11 06:47:36",
-      "skills": [
-        "Public Offerings",
-        "Debt and Equity Financing",
-        "Prospectus Drafting",
-        "Disclosure Requirements",
-        "Legal Research and Writing"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote (USA & CANADA only)",
-      "referral_url": "https://jobs.micro1.ai/post/6961efd0-741d-404f-ba51-f89adadcfdc4?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "61a60978-c3f9-4330-a4b3-85b0f1ec8432",
-      "title": "Legal Expert (Derivatives)",
-      "domain_slug": "law",
-      "date_posted": "2026-12-11 06:36:28",
-      "skills": [
-        "Derivatives Regulation",
-        "ISDA Agreements",
-        "Swaps and Options"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote (USA & Canada Only)",
-      "referral_url": "https://jobs.micro1.ai/post/61a60978-c3f9-4330-a4b3-85b0f1ec8432?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "30823a3e-16c1-4f18-8f48-038aa2625505",
-      "title": "Legal Expert (Commodities Trading Law)",
-      "domain_slug": "law",
-      "date_posted": "2026-12-11 06:31:35",
-      "skills": [
-        "Commodities Regulation",
-        "Physical Commodity Contracts",
-        "Commodity Trading Agreements"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 180,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 180.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/30823a3e-16c1-4f18-8f48-038aa2625505?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "f30d5236-303f-4850-8fd6-dccaf39e27cf",
@@ -6003,28 +5892,6 @@
       "referral_url": "https://jobs.micro1.ai/post/9cf8e9e5-93f8-4ac6-a2f3-c807fd0601ea?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "daac54d5-b42f-4cc5-ae82-5a0da117e3e4",
-      "title": "5-Axis & Mill-Turn CAM Expert",
-      "domain_slug": "applied-engineering",
-      "date_posted": "2026-12-02 01:48:01",
-      "skills": [
-        "Autodesk Fusion",
-        "Fusion 360",
-        "CAM Programming",
-        "5-axis"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/daac54d5-b42f-4cc5-ae82-5a0da117e3e4?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "1d9074a2-6be1-4692-9563-d93b9ff4b8c0",
       "title": "Parking Compliance and Citation Review Specialist",
       "domain_slug": "other",
@@ -7308,28 +7175,6 @@
       "pay_unit": "year",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/868c26da-8821-4c68-afff-778f8e86543c?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "22682b99-ae27-4f3b-be90-188da60d44d2",
-      "title": "Legal Expert (Entertainment Law)",
-      "domain_slug": "law",
-      "date_posted": "2026-11-13 02:43:02",
-      "skills": [
-        "Entertainment Contract Drafting",
-        "Content Licensing",
-        "Talent Agreements",
-        "Copyright Law"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 130,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 130.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/22682b99-ae27-4f3b-be90-188da60d44d2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "7fc07dfa-1d0e-4795-b8b2-805d3d41a48a",
