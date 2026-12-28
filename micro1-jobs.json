@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-28T16:30:04Z",
+  "updated_at": "2026-12-28T20:30:08Z",
   "count": 373,
   "jobs": [
+    {
+      "job_id": "412f709b-b2aa-40e3-9bdc-d026657c0e83",
+      "title": "Video Data Collector (France-based)",
+      "domain_slug": "robotics",
+      "date_posted": "2026-12-28 18:37:04",
+      "skills": [
+        "insta360 x5 camera operation",
+        "insta360 x6 camera operation",
+        "video recording",
+        "metadata management",
+        "data labeling",
+        "privacy and data protection compliance",
+        "attention to detail",
+        "file uploading (large files)",
+        "following procedural instructions",
+        "written communication",
+        "verbal communication",
+        "independent work"
+      ],
+      "hourly_min": 19,
+      "hourly_max": 20,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 19.0,
+      "pay_max": 20.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote, France",
+      "referral_url": "https://jobs.micro1.ai/post/412f709b-b2aa-40e3-9bdc-d026657c0e83?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "02dcb4aa-20c7-42c1-9f15-275f34d97520",
+      "title": "Engineering PhD ",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-12-28 17:51:11",
+      "skills": [
+        "PhD",
+        "Mechanichal Engineering",
+        "Electrical Engineer",
+        "Chemical Engineer"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 95,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 95.0,
+      "pay_unit": "hour",
+      "location_raw": "Fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/02dcb4aa-20c7-42c1-9f15-275f34d97520?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "ffd98004-ff80-4c36-9cf5-0b225fb46f2b",
       "title": "General Counsel",
@@ -1175,26 +1227,6 @@
       "referral_url": "https://jobs.micro1.ai/post/4a0fb935-8233-443f-894a-0df922780fe6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "68933ca6-9136-46b7-b415-6c228a45a7a8",
-      "title": "US Taxpayer - Paid Data  Opportunity",
-      "domain_slug": "generalist",
-      "date_posted": "2026-12-15 06:36:17",
-      "skills": [
-        "TaxPayer",
-        "US"
-      ],
-      "hourly_min": null,
-      "hourly_max": null,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": null,
-      "pay_max": null,
-      "pay_unit": null,
-      "location_raw": "Remote, US only",
-      "referral_url": "https://jobs.micro1.ai/post/68933ca6-9136-46b7-b415-6c228a45a7a8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "b5c8db0a-2baa-44f0-b00b-19d768c5496f",
       "title": "Senior Mechanical Design Engineer — Automotive, Machined Parts and GD&T",
       "domain_slug": "applied-engineering",
@@ -1613,25 +1645,6 @@
       "pay_unit": "hour",
       "location_raw": null,
       "referral_url": "https://jobs.micro1.ai/post/c4f3a7d0-2f70-489a-b7d8-e4a4bb7afc14?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "d3772eed-33ab-404e-b149-772de1d21bf3",
-      "title": "US Taxpayer - Paid Data Sourcing Opportunity",
-      "domain_slug": "generalist",
-      "date_posted": "2026-12-13 22:26:05",
-      "skills": [
-        "Taxpayer"
-      ],
-      "hourly_min": 30,
-      "hourly_max": 70,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 30.0,
-      "pay_max": 70.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US only",
-      "referral_url": "https://jobs.micro1.ai/post/d3772eed-33ab-404e-b149-772de1d21bf3?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "9c08e66a-800a-45e1-9a82-20744fc33a6a",
@@ -2634,6 +2647,29 @@
       "referral_url": "https://jobs.micro1.ai/post/fc08b8a4-7728-4ddd-b6ab-c017d63607d0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "8c03d07d-8be8-4d8b-aa2d-e79e9be6ae53",
+      "title": "AI Project Associate - Graduate",
+      "domain_slug": "other",
+      "date_posted": "2026-12-10 16:06:45",
+      "skills": [
+        "Research",
+        "Communication",
+        "Analysis",
+        "Review",
+        "Documentation"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": null,
+      "pay_max": null,
+      "pay_unit": null,
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/8c03d07d-8be8-4d8b-aa2d-e79e9be6ae53?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "64ecfbe6-a2a6-4068-999a-1791df3eedf8",
       "title": "Photographer – Sony A1 II or a7R VI (Remote, Project-Based)",
       "domain_slug": "arts-design",
@@ -2750,27 +2786,6 @@
       "referral_url": "https://jobs.micro1.ai/post/2e4e5490-4b29-4033-af81-742f034c6509?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "f6a86c2f-7f2e-4dc4-af3e-544bdf67cbee",
-      "title": "Generalist( US Tax Payer)",
-      "domain_slug": "generalist",
-      "date_posted": "2026-12-10 01:48:46",
-      "skills": [
-        "Tax Payer",
-        "Tax 2025",
-        "One-time paid task"
-      ],
-      "hourly_min": 70,
-      "hourly_max": 70,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 70.0,
-      "pay_max": 70.0,
-      "pay_unit": "hour",
-      "location_raw": null,
-      "referral_url": "https://jobs.micro1.ai/post/f6a86c2f-7f2e-4dc4-af3e-544bdf67cbee?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "e034e94a-68ee-4022-a54a-278f25b5b880",
       "title": "Paid Data Sourcing Opportunity for US Taxpayers",
       "domain_slug": "generalist",
@@ -2789,27 +2804,6 @@
       "pay_unit": "hour",
       "location_raw": null,
       "referral_url": "https://jobs.micro1.ai/post/e034e94a-68ee-4022-a54a-278f25b5b880?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "43b499bf-0047-4a67-ac37-a305c8646db7",
-      "title": "Paid Data Sourcing Opportunity for US Taxpayers",
-      "domain_slug": "generalist",
-      "date_posted": "2026-12-09 23:25:38",
-      "skills": [
-        "Taxpayers",
-        "Paid research",
-        "2025 tax"
-      ],
-      "hourly_min": 35,
-      "hourly_max": 70,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 35.0,
-      "pay_max": 70.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, US only",
-      "referral_url": "https://jobs.micro1.ai/post/43b499bf-0047-4a67-ac37-a305c8646db7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "1ced5129-9994-4722-bfb7-44752ea7106e",
@@ -6845,6 +6839,29 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/b9160cd0-6896-4788-9935-596c225594b7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "a0ad851b-9953-4630-a348-334ce7f4234f",
+      "title": "AI Project Associate - Undergraduate",
+      "domain_slug": "other",
+      "date_posted": "2026-11-20 18:09:48",
+      "skills": [
+        "Research",
+        "Communication",
+        "Analysis",
+        "Review",
+        "Documentation"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": null,
+      "pay_max": null,
+      "pay_unit": null,
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/a0ad851b-9953-4630-a348-334ce7f4234f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "32f53086-51ef-4e17-8865-0b8f0bf8a6fa",
