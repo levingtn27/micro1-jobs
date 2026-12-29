@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-29T00:30:07Z",
-  "count": 369,
+  "updated_at": "2026-12-29T04:30:04Z",
+  "count": 370,
   "jobs": [
+    {
+      "job_id": "d08ea0b4-d88b-4655-b041-5a41f8211a05",
+      "title": "Computational Mathematician (Lean 4)",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-12-29 01:48:52",
+      "skills": [
+        "Lean 4",
+        "Python",
+        "MATLAB",
+        "Mathematics",
+        "Programming & Coding"
+      ],
+      "hourly_min": 60,
+      "hourly_max": 120,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 60.0,
+      "pay_max": 120.0,
+      "pay_unit": "hour",
+      "location_raw": "Global, fully remote",
+      "referral_url": "https://jobs.micro1.ai/post/d08ea0b4-d88b-4655-b041-5a41f8211a05?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "522b2d9c-c511-4e01-a15a-862a055620f8",
       "title": "Senior Mechanical Design Engineer, Humanoid, Industrial & Home Robotics (Machined Components)",
