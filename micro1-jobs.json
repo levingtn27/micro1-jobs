@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-28T20:30:08Z",
-  "count": 373,
+  "updated_at": "2026-12-29T00:30:07Z",
+  "count": 369,
   "jobs": [
+    {
+      "job_id": "522b2d9c-c511-4e01-a15a-862a055620f8",
+      "title": "Senior Mechanical Design Engineer, Humanoid, Industrial & Home Robotics (Machined Components)",
+      "domain_slug": "applied-engineering",
+      "date_posted": "2026-12-28 21:43:24",
+      "skills": [
+        "GD&T",
+        "Tolerance Analysis",
+        "Robotics",
+        "SolidWorks",
+        "Humanoid",
+        "Home Robotics"
+      ],
+      "hourly_min": 100,
+      "hourly_max": 200,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 100.0,
+      "pay_max": 200.0,
+      "pay_unit": "hour",
+      "location_raw": "Fully remote. This project is currently available to candidates located outside the European Union.",
+      "referral_url": "https://jobs.micro1.ai/post/522b2d9c-c511-4e01-a15a-862a055620f8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "1321c0ca-8187-4ac0-9393-66582395a6aa",
+      "title": "Forward Deployed Engineer",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-12-28 21:13:59",
+      "skills": [
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "API Integrations",
+        "API Gateway",
+        "MLOps"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 110,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 250000,
+        "min": 150000
+      },
+      "pay_min": 150000.0,
+      "pay_max": 250000.0,
+      "pay_unit": "year",
+      "location_raw": null,
+      "referral_url": "https://jobs.micro1.ai/post/1321c0ca-8187-4ac0-9393-66582395a6aa?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "412f709b-b2aa-40e3-9bdc-d026657c0e83",
       "title": "Video Data Collector (France-based)",
@@ -6430,149 +6482,6 @@
       "referral_url": "https://jobs.micro1.ai/post/0952ff31-a5c7-4487-b369-17d222833679?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "704e63bd-803a-4de2-89ae-2c0d53becb19",
-      "title": "Physician Expert Panel",
-      "domain_slug": "medicine",
-      "date_posted": "2026-11-29 02:54:26",
-      "skills": [
-        "Clinical medicine",
-        "Clinical data review",
-        "Evidence-based medicine",
-        "Written communication",
-        "Verbal communication"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/704e63bd-803a-4de2-89ae-2c0d53becb19?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "63c33e4c-7dac-4da6-a3a8-91e0e09ea5ab",
-      "title": "Endocrinologist",
-      "domain_slug": "medicine",
-      "date_posted": "2026-11-29 02:22:59",
-      "skills": [
-        "Endocrinology",
-        "Clinical data review",
-        "Evidence-based medicine",
-        "Written communication",
-        "Verbal communication"
-      ],
-      "hourly_min": 100,
-      "hourly_max": 150,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 100.0,
-      "pay_max": 150.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/63c33e4c-7dac-4da6-a3a8-91e0e09ea5ab?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "5810f305-bcc1-4b0a-bc20-875b32653220",
-      "title": "Ophthalmologist",
-      "domain_slug": "medicine",
-      "date_posted": "2026-11-29 02:15:23",
-      "skills": [
-        "Ophthalmology",
-        "Clinical data review",
-        "Evidence-based medicine",
-        "Written communication",
-        "Verbal communication"
-      ],
-      "hourly_min": 100,
-      "hourly_max": 150,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 100.0,
-      "pay_max": 150.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/5810f305-bcc1-4b0a-bc20-875b32653220?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "fee3f048-a229-4386-bf43-1890d891cfcd",
-      "title": "Nephrologist",
-      "domain_slug": "medicine",
-      "date_posted": "2026-11-29 02:07:20",
-      "skills": [
-        "Nephrology",
-        "Clinical data review",
-        "Evidence-based medicine",
-        "Written communication",
-        "Verbal communication"
-      ],
-      "hourly_min": 100,
-      "hourly_max": 150,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 100.0,
-      "pay_max": 150.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/fee3f048-a229-4386-bf43-1890d891cfcd?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "226c173d-5c47-48ae-9fe2-5c5d65261f95",
-      "title": "Dermatologist",
-      "domain_slug": "medicine",
-      "date_posted": "2026-11-29 01:59:10",
-      "skills": [
-        "Dermatology",
-        "Clinical data review",
-        "Evidence-based medicine",
-        "Written communication",
-        "Verbal communication"
-      ],
-      "hourly_min": 100,
-      "hourly_max": 150,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 100.0,
-      "pay_max": 150.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/226c173d-5c47-48ae-9fe2-5c5d65261f95?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "d6525e77-8a1e-459a-9442-5f4b3edecdac",
-      "title": "Forward Deployed Engineer",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-11-29 01:59:08",
-      "skills": [
-        "Python",
-        "Docker",
-        "Kubernetes",
-        "CI/CD",
-        "API Integrations",
-        "API Gateway",
-        "MLOps"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 110,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 250000,
-        "min": 150000
-      },
-      "pay_min": 150000.0,
-      "pay_max": 250000.0,
-      "pay_unit": "year",
-      "location_raw": null,
-      "referral_url": "https://jobs.micro1.ai/post/d6525e77-8a1e-459a-9442-5f4b3edecdac?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "396c070a-ef59-40a1-a540-267475b605f3",
       "title": "General Counsel",
       "domain_slug": "law",
@@ -6643,31 +6552,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote (U.S.)",
       "referral_url": "https://jobs.micro1.ai/post/313ccd2b-f8ef-4b33-a51b-6aed0715e19e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "4707b97f-e83a-4eeb-a9a3-45f9805547cd",
-      "title": "Member of Legal Staff, Senior Corporate Counsel",
-      "domain_slug": "law",
-      "date_posted": "2026-11-24 16:20:40",
-      "skills": [
-        "Corporate Law",
-        "M&A",
-        "Cap tables & equity plans",
-        "Corporate records"
-      ],
-      "hourly_min": null,
-      "hourly_max": null,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 575000,
-        "min": 475000
-      },
-      "pay_min": 475000.0,
-      "pay_max": 575000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote - US Only",
-      "referral_url": "https://jobs.micro1.ai/post/4707b97f-e83a-4eeb-a9a3-45f9805547cd?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "fa161b1d-6445-4a93-8f54-4b0cdd2771ca",
@@ -8817,6 +8701,31 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/1fdcfc88-24fa-4378-9e5a-2ca0ac983f8e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "84c0959f-ea1b-4bf3-8783-4d74373bb4b7",
+      "title": "Software Engineer, Platform Engineering",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-10-15 00:04:27",
+      "skills": [
+        "System Design & Software Architecture",
+        "0-to-1 Product Engineering",
+        "Product Thinking & Problem-Solving",
+        "AI-Native Software Development"
+      ],
+      "hourly_min": 8,
+      "hourly_max": 9,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 500000,
+        "min": 300000
+      },
+      "pay_min": 300000.0,
+      "pay_max": 500000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/84c0959f-ea1b-4bf3-8783-4d74373bb4b7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "dd0fdcbd-a2f8-4f74-8a93-8e7cf04f2dbe",
