@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-29T08:30:03Z",
-  "count": 370,
+  "updated_at": "2026-12-29T12:30:06Z",
+  "count": 372,
   "jobs": [
+    {
+      "job_id": "efa0949b-dd67-448b-933a-1c1ab3b5038d",
+      "title": "Paid Photo Contributor Opportunity (Siblings)",
+      "domain_slug": "generalist",
+      "date_posted": "2026-12-29 10:51:31",
+      "skills": [
+        "Selfies",
+        "Video Recordings",
+        "Attention to Detail",
+        "Follow Instructions"
+      ],
+      "hourly_min": 384,
+      "hourly_max": 385,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 384.0,
+      "pay_max": 385.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/efa0949b-dd67-448b-933a-1c1ab3b5038d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "d08ea0b4-d88b-4655-b041-5a41f8211a05",
       "title": "Computational Mathematician (Lean 4)",
@@ -152,6 +174,55 @@
       "pay_unit": "hour",
       "location_raw": "United States, Remote",
       "referral_url": "https://jobs.micro1.ai/post/ffd98004-ff80-4c36-9cf5-0b225fb46f2b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "e7371cd3-4fb3-457d-9593-5cdb698a211f",
+      "title": "Robotics Data Collection Specialist (CA, U.S)",
+      "domain_slug": "robotics",
+      "date_posted": "2026-12-26 12:45:43",
+      "skills": [
+        "recording equipment operation",
+        "data annotation",
+        "attention to detail",
+        "technical documentation",
+        "file uploading",
+        "following protocols",
+        "reporting and communication",
+        "logistics coordination"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 40,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 40.0,
+      "pay_unit": "hour",
+      "location_raw": null,
+      "referral_url": "https://jobs.micro1.ai/post/e7371cd3-4fb3-457d-9593-5cdb698a211f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "f7d162ed-30cb-4ce9-94ea-ce8e24d575ca",
+      "title": "Robotics Data Collection Specialist (California)",
+      "domain_slug": "robotics",
+      "date_posted": "2026-12-26 12:04:40",
+      "skills": [
+        "attention to detail",
+        "technical documentation",
+        "file uploading and management",
+        "field data collection",
+        "video recording equipmenet operation"
+      ],
+      "hourly_min": 20,
+      "hourly_max": 35,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 20.0,
+      "pay_max": 35.0,
+      "pay_unit": "hour",
+      "location_raw": null,
+      "referral_url": "https://jobs.micro1.ai/post/f7d162ed-30cb-4ce9-94ea-ce8e24d575ca?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "363c7c09-6789-45a5-b902-fa20fdad54ad",
@@ -7736,28 +7807,6 @@
       "pay_unit": null,
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/8857fa5a-9199-41bc-b7b5-69df5e3b443e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "716d0624-7779-48c3-a3f9-30e7ceb4298f",
-      "title": "Paid Photo Contributor Opportunity (Siblings)",
-      "domain_slug": "generalist",
-      "date_posted": "2026-11-06 05:12:09",
-      "skills": [
-        "Selfies",
-        "Video Recordings",
-        "Attention to Detail",
-        "Follow Instructions"
-      ],
-      "hourly_min": 384,
-      "hourly_max": 385,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 384.0,
-      "pay_max": 385.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/716d0624-7779-48c3-a3f9-30e7ceb4298f?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "5f5427be-b8f2-4046-b89b-b5987f345812",
