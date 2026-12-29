@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-29T16:30:06Z",
+  "updated_at": "2026-12-29T20:30:03Z",
   "count": 371,
   "jobs": [
+    {
+      "job_id": "9cef3530-59e6-48d3-ac17-eed0f52a75e7",
+      "title": "Research Scientist (PhD) - AI Research Task Reviewer",
+      "domain_slug": "other",
+      "date_posted": "2026-12-29 17:54:53",
+      "skills": [
+        "Scientific Research (PhD-level)",
+        "Scientific Literature Review",
+        "Technical Peer Review and Auditing",
+        "Python (reading and checking code)",
+        "Quantitative Modeling and Data Analysis"
+      ],
+      "hourly_min": 80,
+      "hourly_max": 110,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 80.0,
+      "pay_max": 110.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/9cef3530-59e6-48d3-ac17-eed0f52a75e7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "5bb2dc4b-a2c8-470c-95e2-662884daea6b",
       "title": "Offensive Security SME",
@@ -1938,31 +1961,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/1f9bee1a-cdd2-48f6-998b-9cb431d5d009?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "10fde824-3183-472a-b5e7-e226b783bece",
-      "title": "Management Consultant",
-      "domain_slug": "business-operations",
-      "date_posted": "2026-12-11 21:18:02",
-      "skills": [
-        "Business Strategy",
-        "Problem Solving",
-        "Business Analysis",
-        "Market Research",
-        "Financial Analysis",
-        "Stakeholder Management",
-        "Business Writing"
-      ],
-      "hourly_min": 245,
-      "hourly_max": 280,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 245.0,
-      "pay_max": 280.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/10fde824-3183-472a-b5e7-e226b783bece?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "5c6ebd78-c6bc-455f-9499-62d263b697d0",
