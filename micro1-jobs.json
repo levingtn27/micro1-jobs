@@ -1,7 +1,32 @@
 {
-  "updated_at": "2026-12-31T16:30:02Z",
-  "count": 341,
+  "updated_at": "2026-12-31T20:30:04Z",
+  "count": 342,
   "jobs": [
+    {
+      "job_id": "9b685494-3b59-493b-9182-0a11777f1233",
+      "title": "Senior Fraud Prevention Engineer",
+      "domain_slug": "software-engineering",
+      "date_posted": "2026-12-31 17:53:58",
+      "skills": [
+        "Backend Engineering & System Design",
+        "Fraud Detection & Risk Scoring",
+        "Identity Verification & Account Integrity",
+        "Trust & Safety / Abuse Prevention"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 400000,
+        "min": 250000
+      },
+      "pay_min": 250000.0,
+      "pay_max": 400000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/9b685494-3b59-493b-9182-0a11777f1233?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "9ca50ecf-c07e-4634-bc24-871df24907c3",
       "title": "Senior U.S. Lawyer",
