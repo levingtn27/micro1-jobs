@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T00:30:05Z",
-  "count": 342,
+  "updated_at": "2026-12-31T04:30:03Z",
+  "count": 341,
   "jobs": [
     {
       "job_id": "9ca50ecf-c07e-4634-bc24-871df24907c3",
@@ -82,39 +82,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/9cef3530-59e6-48d3-ac17-eed0f52a75e7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "5bb2dc4b-a2c8-470c-95e2-662884daea6b",
-      "title": "Offensive Security SME",
-      "domain_slug": "cybersecurity",
-      "date_posted": "2026-12-29 16:15:06",
-      "skills": [
-        "penetration testing",
-        "red teaming",
-        "vulnerability assessment",
-        "adversarial tactics, techniques, and procedures (ttps)",
-        "mitre att&ck",
-        "nist",
-        "threat modeling",
-        "risk analysis",
-        "security controls assessment",
-        "security report writing",
-        "technical communication",
-        "stakeholder communication",
-        "remote collaboration",
-        "security frameworks",
-        "documentation review"
-      ],
-      "hourly_min": 50,
-      "hourly_max": 200,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 50.0,
-      "pay_max": 200.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/5bb2dc4b-a2c8-470c-95e2-662884daea6b?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "32d31941-fdf6-40c2-8a43-c83c866d75e9",
