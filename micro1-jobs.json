@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:30:02Z",
+  "updated_at": "2026-12-31T16:30:02Z",
   "count": 341,
   "jobs": [
     {
@@ -1500,7 +1500,7 @@
     },
     {
       "job_id": "c8d7cd3e-29fd-4f75-882f-92274b9012f2",
-      "title": "General Physician",
+      "title": "Primary Care Physician",
       "domain_slug": "medicine",
       "date_posted": "2026-12-15 05:05:19",
       "skills": [
@@ -4992,7 +4992,7 @@
     },
     {
       "job_id": "8fcb7a1b-6c06-4a7f-98e1-e89199ab0f3a",
-      "title": "Clinical / Health Domain Expert",
+      "title": "Clinical/Health Domain Expert",
       "domain_slug": "medicine",
       "date_posted": "2026-12-02 22:18:01",
       "skills": [
