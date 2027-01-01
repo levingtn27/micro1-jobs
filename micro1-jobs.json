@@ -1,7 +1,107 @@
 {
-  "updated_at": "2027-01-01T08:30:08Z",
-  "count": 310,
+  "updated_at": "2027-01-01T12:30:08Z",
+  "count": 313,
   "jobs": [
+    {
+      "job_id": "37a4b151-7e97-4e7e-9102-ae88751c75f2",
+      "title": "Member of Technical Staff, Digital Forensics",
+      "domain_slug": "cybersecurity",
+      "date_posted": "2027-01-01 10:54:29",
+      "skills": [
+        "Digital Forensics & Evidence Analysis",
+        "Incident Investigation & Response",
+        "Defensive Security Research & Tool Development",
+        "AI-Driven Digital Forensics & Incident Response"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 500000,
+        "min": 350000
+      },
+      "pay_min": 350000.0,
+      "pay_max": 500000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/37a4b151-7e97-4e7e-9102-ae88751c75f2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "9dbe689f-8529-4d6d-85be-9001cbef6713",
+      "title": "Member of Technical Staff, Offensive Security & Penetration Testing",
+      "domain_slug": "cybersecurity",
+      "date_posted": "2027-01-01 10:47:24",
+      "skills": [
+        "Penetration Testing & Attack Surface Assessment",
+        "Adversary Simulation & Attack Path Analysis",
+        "Offensive Security Research & Tool Development",
+        "AI-Driven Offensive Security"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 500000,
+        "min": 350000
+      },
+      "pay_min": 350000.0,
+      "pay_max": 500000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/9dbe689f-8529-4d6d-85be-9001cbef6713?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "598af927-3ee1-47a4-ab7c-d39a899688f3",
+      "title": "Member of Technical Staff, Reverse Engineering",
+      "domain_slug": "cybersecurity",
+      "date_posted": "2027-01-01 10:38:29",
+      "skills": [
+        "Reverse Engineering",
+        "Malware Analysis",
+        "Advanced Binary Analysis & Deobfuscation",
+        "AI-Driven Security Research & LLM Evaluation"
+      ],
+      "hourly_min": null,
+      "hourly_max": null,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 500000,
+        "min": 350000
+      },
+      "pay_min": 350000.0,
+      "pay_max": 500000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/598af927-3ee1-47a4-ab7c-d39a899688f3?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "d952b0da-8bd3-464a-8adc-13079785eb00",
+      "title": "Member of Technical Staff, Vulnerability Researcher",
+      "domain_slug": "cybersecurity",
+      "date_posted": "2027-01-01 10:27:33",
+      "skills": [
+        "Vulnerability Research",
+        "Reverse Engineering",
+        "Systems Security & Low-Level Programming",
+        "AI-Driven Vulnerability Research"
+      ],
+      "hourly_min": 7,
+      "hourly_max": 8,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": {
+        "max": 600000,
+        "min": 400000
+      },
+      "pay_min": 400000.0,
+      "pay_max": 600000.0,
+      "pay_unit": "year",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/d952b0da-8bd3-464a-8adc-13079785eb00?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "9b685494-3b59-493b-9182-0a11777f1233",
       "title": "Senior Fraud Prevention Engineer",
@@ -7618,31 +7718,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote - based in Alabama, Alaska, Arkansas, Delaware, Florida, Georgia, Idaho, Indiana, Illinois, Iowa, Kansas, Kentucky, Louisiana, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Mexico, North Carolina, North Dakota, Ohio, Oklahoma, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, West Virginia, Wisconsin, and Wyoming.",
       "referral_url": "https://jobs.micro1.ai/post/0f435bd2-e7f0-4d24-9e32-de34b71c2a97?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "3c61d4a4-ed70-4915-a763-0839b09b8928",
-      "title": "Member of Technical Staff, Vulnerability Researcher",
-      "domain_slug": "cybersecurity",
-      "date_posted": "2026-07-20 16:13:57",
-      "skills": [
-        "Multi-Cloud Exploitation",
-        "Red Teaming",
-        "Strategic Remediation",
-        "Control Validation"
-      ],
-      "hourly_min": 7,
-      "hourly_max": 8,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 400000,
-        "min": 240000
-      },
-      "pay_min": 240000.0,
-      "pay_max": 400000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/3c61d4a4-ed70-4915-a763-0839b09b8928?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "160d69de-5d1f-4ecc-95c2-2cd23b60cea8",
