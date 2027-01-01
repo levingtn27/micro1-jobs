@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T04:30:02Z",
-  "count": 308,
+  "updated_at": "2027-01-01T08:30:08Z",
+  "count": 310,
   "jobs": [
     {
       "job_id": "9b685494-3b59-493b-9182-0a11777f1233",
@@ -6615,6 +6615,28 @@
       "referral_url": "https://jobs.micro1.ai/post/23e1f9ab-ca69-46a4-95a0-f780a96d6cf0?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
+      "job_id": "c619b632-b151-492c-8bf5-02a7728f13d6",
+      "title": "Visual Content Evaluator",
+      "domain_slug": "generalist",
+      "date_posted": "2026-11-04 02:18:14",
+      "skills": [
+        "image evaluation",
+        "visual content",
+        "imagen editing",
+        "constructive feedback"
+      ],
+      "hourly_min": 25,
+      "hourly_max": 45,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 25.0,
+      "pay_max": 45.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/c619b632-b151-492c-8bf5-02a7728f13d6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "job_id": "ab1ebb4a-5a7a-44c3-81e2-226bbcf2ff74",
       "title": "Graphic Designer",
       "domain_slug": "arts-design",
@@ -7197,6 +7219,28 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/1fdcfc88-24fa-4378-9e5a-2ca0ac983f8e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "job_id": "2208e450-8d5c-4f72-9b6e-a70e71c9e049",
+      "title": "Image Evaluation Expert (Visual Arts / Photography)",
+      "domain_slug": "generalist",
+      "date_posted": "2026-10-16 01:35:28",
+      "skills": [
+        "image evaluation",
+        "attention to visual detail",
+        "image editing software",
+        "constructive feedback"
+      ],
+      "hourly_min": 21,
+      "hourly_max": 45,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 21.0,
+      "pay_max": 45.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote, United States",
+      "referral_url": "https://jobs.micro1.ai/post/2208e450-8d5c-4f72-9b6e-a70e71c9e049?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "84c0959f-ea1b-4bf3-8783-4d74373bb4b7",
