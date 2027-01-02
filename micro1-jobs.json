@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T20:30:09Z",
-  "count": 318,
+  "updated_at": "2027-01-02T00:30:03Z",
+  "count": 304,
   "jobs": [
     {
       "job_id": "37a4b151-7e97-4e7e-9102-ae88751c75f2",
@@ -4801,135 +4801,6 @@
       "referral_url": "https://jobs.micro1.ai/post/0e96e70f-4be0-4ee3-8ee5-21d028e2d8bc?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "d4fe336c-9063-4171-889a-726c00db127a",
-      "title": "Protective Coatings Inspector",
-      "domain_slug": "other",
-      "date_posted": "2026-12-03 20:46:08",
-      "skills": [
-        "surface preparation and profile inspection",
-        "dry film thickness and environmental measurements",
-        "holiday and adhesion testing",
-        "coating failure analysis",
-        "inspection reports"
-      ],
-      "hourly_min": 40,
-      "hourly_max": 60,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 40.0,
-      "pay_max": 60.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/d4fe336c-9063-4171-889a-726c00db127a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "15583619-1c91-4492-9a18-3fc0f8d1d654",
-      "title": "Freight Damage Claims Examiner",
-      "domain_slug": "other",
-      "date_posted": "2026-12-03 20:30:28",
-      "skills": [
-        "freight damage claim adjudication (Carmack - OS&D)",
-        "bill of lading and freight bill review",
-        "palletized load photo evidence",
-        "concealed damage and salvage",
-        "written determinations"
-      ],
-      "hourly_min": 40,
-      "hourly_max": 60,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 40.0,
-      "pay_max": 60.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/15583619-1c91-4492-9a18-3fc0f8d1d654?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "3d7c88d3-4730-42a8-9f40-a1bdf3803318",
-      "title": " Elevator and Escalator Adjuster",
-      "domain_slug": "other",
-      "date_posted": "2026-12-03 20:19:24",
-      "skills": [
-        "elevator controller schematics and relay logic",
-        "hoistway door and safety circuits",
-        "hydraulic elevator circuits",
-        "fault diagnosis from logs and photos",
-        "service reports"
-      ],
-      "hourly_min": 40,
-      "hourly_max": 60,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 40.0,
-      "pay_max": 60.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/3d7c88d3-4730-42a8-9f40-a1bdf3803318?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "90d85253-97f4-4a31-bb5c-11352ae7fe38",
-      "title": "GRC Engineer",
-      "domain_slug": "cybersecurity",
-      "date_posted": "2026-12-03 17:40:42",
-      "skills": [
-        "grc platforms (drata",
-        "compliance automation",
-        "network security",
-        "security awareness training",
-        "regulatory compliance",
-        "security framework implementation"
-      ],
-      "hourly_min": null,
-      "hourly_max": null,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 300000,
-        "min": 250000
-      },
-      "pay_min": 250000.0,
-      "pay_max": 300000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote (US)",
-      "referral_url": "https://jobs.micro1.ai/post/90d85253-97f4-4a31-bb5c-11352ae7fe38?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "915f8f0e-567a-49c0-aa3a-f2f37f325644",
-      "title": "Senior Book Editor",
-      "domain_slug": "other",
-      "date_posted": "2026-12-03 16:54:25",
-      "skills": [
-        "manuscript editing",
-        "line editing",
-        "copyediting",
-        "editorial feedback",
-        "narrative structure analysis",
-        "english grammar",
-        "literary style",
-        "content restructuring",
-        "editorial guidelines development",
-        "remote collaboration",
-        "written communication",
-        "verbal communication",
-        "quality control",
-        "stakeholder communication",
-        "market alignment analysis"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/915f8f0e-567a-49c0-aa3a-f2f37f325644?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "d3577355-f4c1-4efa-853e-a87063455423",
       "title": "Computational Neuroscientist ",
       "domain_slug": "medicine",
@@ -4954,94 +4825,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/d3577355-f4c1-4efa-853e-a87063455423?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "eaee6e74-1609-46df-ad41-8ac0bf5f7bd7",
-      "title": "Workflows and Integrations (SWE)",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-12-03 15:38:08",
-      "skills": [
-        "claims",
-        "billing",
-        "invoicing",
-        "payment reconciliation",
-        "logistics",
-        "shipping",
-        "WMS",
-        "TMS",
-        "Backend",
-        "Python",
-        "Rust",
-        "Typescript",
-        "AI training"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, anywhere in the world",
-      "referral_url": "https://jobs.micro1.ai/post/eaee6e74-1609-46df-ad41-8ac0bf5f7bd7?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "bd135bc3-c23e-4498-93f7-ea6d620a6fd8",
-      "title": "Large Codebases and Frameworks (SWE)",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-12-03 15:29:59",
-      "skills": [
-        "Large Codebase",
-        "Frameworks",
-        "Codebases",
-        "Python",
-        "Open Source maintainer",
-        "systems engineer",
-        "LLMs",
-        "compiler engineer",
-        "infrastructure engineer",
-        "developer tools engineer",
-        "open source",
-        "CI/CD",
-        "debugging",
-        "performance profiling"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote, anywhere in the world",
-      "referral_url": "https://jobs.micro1.ai/post/bd135bc3-c23e-4498-93f7-ea6d620a6fd8?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "6d21038d-2c8a-4ad9-afd8-080ab4c72f36",
-      "title": " Security Engineer – AI & Autonomous Security Operations",
-      "domain_slug": "cybersecurity",
-      "date_posted": "2026-12-03 14:51:43",
-      "skills": [
-        "typescript",
-        "threat intelligence analysis",
-        "security automation",
-        "offensive/defensive security"
-      ],
-      "hourly_min": null,
-      "hourly_max": null,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 350000,
-        "min": 250000
-      },
-      "pay_min": 250000.0,
-      "pay_max": 350000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/6d21038d-2c8a-4ad9-afd8-080ab4c72f36?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "823d82cc-fdf0-4c6d-9c21-d14241c38f2e",
@@ -5086,34 +4869,6 @@
       "pay_unit": "hour",
       "location_raw": "Global, fully remote",
       "referral_url": "https://jobs.micro1.ai/post/d159c27a-f44c-47eb-b915-86d23e3dd028?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "ff24bfd0-7ba8-431a-851a-3b7ae37c54dc",
-      "title": "Inpatient Medical Coder",
-      "domain_slug": "medicine",
-      "date_posted": "2026-12-03 03:15:08",
-      "skills": [
-        "icd-10-cm coding",
-        "icd-10-pcs coding",
-        "drg assignment",
-        "ehr systems",
-        "medical documentation review",
-        "ahima or aapc certification (ccs or cic)",
-        "quality assurance in medical coding",
-        "medical record auditing",
-        "written and verbal communication",
-        "attention to detail"
-      ],
-      "hourly_min": 20,
-      "hourly_max": 70,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 20.0,
-      "pay_max": 70.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/ff24bfd0-7ba8-431a-851a-3b7ae37c54dc?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "bcac5ab4-8e27-4dc4-9970-8a25d2c10b47",
@@ -5240,34 +4995,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote - South Korea & Ukraine",
       "referral_url": "https://jobs.micro1.ai/post/c5c48b8d-33a9-42e5-a42b-e2eca63b1050?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "bba4fe71-5914-4d83-9d18-b2eb19bcffd6",
-      "title": "National Security Analysis Expert – U.S. & Allied Government",
-      "domain_slug": "other",
-      "date_posted": "2026-12-02 05:20:12",
-      "skills": [
-        "intelligence analysis",
-        "program management",
-        "organizational decision-making",
-        "cybersecurity",
-        "strategic planning",
-        "scenario evaluation",
-        "written communication",
-        "feedback delivery",
-        "national security expertise",
-        "interagency coordination"
-      ],
-      "hourly_min": 80,
-      "hourly_max": 170,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 80.0,
-      "pay_max": 170.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/bba4fe71-5914-4d83-9d18-b2eb19bcffd6?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "daac54d5-b42f-4cc5-ae82-5a0da117e3e4",
@@ -6376,26 +6103,6 @@
       "referral_url": "https://jobs.micro1.ai/post/0e0727e3-482b-4c4a-a26e-ef8ade369688?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
-      "job_id": "5f4dd97e-3976-4203-b1c7-9415a9305a98",
-      "title": "AI Trainer (SWE)",
-      "domain_slug": "software-engineering",
-      "date_posted": "2026-11-09 15:50:52",
-      "skills": [
-        "Software Engineering",
-        "AI training"
-      ],
-      "hourly_min": 60,
-      "hourly_max": 120,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 60.0,
-      "pay_max": 120.0,
-      "pay_unit": "hour",
-      "location_raw": "Global, fully remote",
-      "referral_url": "https://jobs.micro1.ai/post/5f4dd97e-3976-4203-b1c7-9415a9305a98?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "job_id": "1f738cfe-c245-4f5c-991e-eb3bedc55705",
       "title": "AI Trainer (ML Engineering)",
       "domain_slug": "ai-machine-learning",
@@ -7211,82 +6918,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote - US/Canada preferred; UK and Latin America also considered",
       "referral_url": "https://jobs.micro1.ai/post/644f3f12-c2a2-4fb9-8652-57263a807c5e?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "ab040b63-3e78-47d4-87b5-319193171cc2",
-      "title": "Member of Technical Staff, Model Training (infra & platform)",
-      "domain_slug": "sciences-research",
-      "date_posted": "2026-10-27 21:36:34",
-      "skills": [
-        "Distributed ML Training Infrastructure",
-        "GPU Performance & Inference Optimization",
-        "Distributed Systems & Platform Architecture",
-        "Technical Leadership & System Ownership"
-      ],
-      "hourly_min": 7,
-      "hourly_max": 8,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 1800000,
-        "min": 600000
-      },
-      "pay_min": 600000.0,
-      "pay_max": 1800000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/ab040b63-3e78-47d4-87b5-319193171cc2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "cfaf2d70-673a-4edb-aeba-558fcf33eb9a",
-      "title": "Member of Technical Staff, Model Training (applied research)",
-      "domain_slug": "sciences-research",
-      "date_posted": "2026-10-27 21:33:18",
-      "skills": [
-        "Model Training & Adaptation",
-        "Multimodal AI",
-        "Robotics & Agent Learning",
-        "Applied ML Evaluation",
-        "Inference Optimization & Model Deployment"
-      ],
-      "hourly_min": 7,
-      "hourly_max": 8,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 1800000,
-        "min": 600000
-      },
-      "pay_min": 600000.0,
-      "pay_max": 1800000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/cfaf2d70-673a-4edb-aeba-558fcf33eb9a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "0a40f373-eb85-4269-a115-07d75e7e59a2",
-      "title": "Member of Technical Staff, Model Training (post-training research)",
-      "domain_slug": "sciences-research",
-      "date_posted": "2026-10-27 21:28:43",
-      "skills": [
-        "Reinforcement Learning & Optimization",
-        "Post-Training Algorithms",
-        "Training Data Strategy & Curriculum Learning",
-        "ML Research & Experimental Design"
-      ],
-      "hourly_min": 7,
-      "hourly_max": 8,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": {
-        "max": 1800000,
-        "min": 600000
-      },
-      "pay_min": 600000.0,
-      "pay_max": 1800000.0,
-      "pay_unit": "year",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/0a40f373-eb85-4269-a115-07d75e7e59a2?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "f0a479de-d301-42c3-93ec-b68b0074ce6e",
