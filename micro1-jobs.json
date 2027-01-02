@@ -1,7 +1,30 @@
 {
-  "updated_at": "2027-01-02T12:30:03Z",
+  "updated_at": "2027-01-02T16:30:04Z",
   "count": 304,
   "jobs": [
+    {
+      "job_id": "7303c656-e35c-45d6-a71e-a1b19a79e17d",
+      "title": "Funds Attorney",
+      "domain_slug": "law",
+      "date_posted": "2027-01-02 15:35:19",
+      "skills": [
+        "Limited Partnerships",
+        "Contract Negotiation",
+        "Contract Drafting",
+        "Redline",
+        "Fund Formation"
+      ],
+      "hourly_min": 90,
+      "hourly_max": 110,
+      "monthly_min": null,
+      "monthly_max": null,
+      "yearly": null,
+      "pay_min": 90.0,
+      "pay_max": 110.0,
+      "pay_unit": "hour",
+      "location_raw": "Remote",
+      "referral_url": "https://jobs.micro1.ai/post/7303c656-e35c-45d6-a71e-a1b19a79e17d?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
     {
       "job_id": "37a4b151-7e97-4e7e-9102-ae88751c75f2",
       "title": "Member of Technical Staff, Digital Forensics",
@@ -5088,28 +5111,6 @@
       "pay_unit": "hour",
       "location_raw": "Remote",
       "referral_url": "https://jobs.micro1.ai/post/f350c584-3826-4835-986f-9bca48ed208a?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "job_id": "cdedef83-de80-4201-a659-7a88496f1212",
-      "title": "Investment Funds Attorney",
-      "domain_slug": "law",
-      "date_posted": "2026-12-01 01:28:07",
-      "skills": [
-        "Fund Management",
-        "Fund Formation",
-        "Contract Redlining",
-        "Contract Negotiations"
-      ],
-      "hourly_min": 90,
-      "hourly_max": 110,
-      "monthly_min": null,
-      "monthly_max": null,
-      "yearly": null,
-      "pay_min": 90.0,
-      "pay_max": 110.0,
-      "pay_unit": "hour",
-      "location_raw": "Remote",
-      "referral_url": "https://jobs.micro1.ai/post/cdedef83-de80-4201-a659-7a88496f1212?referralCode=e1b5c4f0-aaa5-4d6b-a6e7-5dd6ab2ae21c&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "job_id": "9e71c046-bf91-4a80-a3a5-084703ed068b",
